@@ -1,0 +1,577 @@
+{
+ "Communicating branch of median nerve with ulnar nerve": {
+  "display": "Communicating branch of median nerve with ulnar nerve",
+  "latin": "Ramus communicans cum nervo ulnari",
+  "note": "TA98 term under median nerve; correct."
+ },
+ "Iliopectineal bursa": {
+  "display": "Iliopectineal bursa",
+  "latin": "Bursa iliopectinea",
+  "note": "Correct TA term."
+ },
+ "Lateral lacunar node": {
+  "display": "Lateral lacunar node",
+  "latin": "Nodus lacunaris lateralis",
+  "note": "TA98 lists medial/intermediate/lateral lacunar nodes; correct."
+ },
+ "Posterior tibial node": {
+  "display": "Posterior tibial node",
+  "latin": "Nodus tibialis posterior",
+  "note": "Correct TA term."
+ },
+ "Subpyloric nodes": {
+  "display": "Subpyloric nodes",
+  "latin": "Nodi subpylorici",
+  "note": "Correct TA term."
+ },
+ "Ulnar recurrent artery": {
+  "display": "Ulnar recurrent artery",
+  "latin": "Arteria recurrens ulnaris",
+  "note": "Correct TA term."
+ },
+ "Artery of central sulcus": {
+  "display": "Artery of central sulcus",
+  "latin": "Arteria sulci centralis",
+  "note": "Correct TA98 MCA cortical branch."
+ },
+ "Branch to angular gyrus": {
+  "display": "Branch to angular gyrus",
+  "latin": "Ramus gyri angularis",
+  "note": "Correct TA98 MCA terminal branch."
+ },
+ "Cingulate gyrus and sulcus (Middle posterior part)": {
+  "display": "Cingulate gyrus and sulcus (middle-posterior part)",
+  "note": "Faithful rendering of Destrieux G_and_S_cingul-Mid-Post; no TA equivalent for the subdivision."
+ },
+ "Coracobrachial bursa": {
+  "display": "Coracobrachial bursa",
+  "latin": "Bursa musculi coracobrachialis",
+  "note": "Correct TA98 term."
+ },
+ "Distal phalanx of first finger of foot": {
+  "display": "Distal phalanx of great toe",
+  "note": "TA: great toe (hallux) [I]; same bone."
+ },
+ "Distal phalanx of fourth finger of hand": {
+  "display": "Distal phalanx of ring finger",
+  "note": "TA: ring finger [IV]; same bone."
+ },
+ "Distal phalanx of third finger of foot": {
+  "display": "Distal phalanx of third toe",
+  "note": "TA: third toe [III]; same bone."
+ },
+ "Inferior vein of left ventricle (//Posterior '')": {
+  "display": "Inferior vein of left ventricle (posterior vein of left ventricle)",
+  "note": "Correctly resolves the import artifact; giving both names covers TA2/TA98 synonymy without committing to one."
+ },
+ "Insula (Subcentral gyrus and ant. and post. sulci)": {
+  "display": "Subcentral gyrus and anterior and posterior subcentral sulci",
+  "note": "Correct: Destrieux G_and_S_subcentral is the central (Rolandic) operculum, not insular cortex; the 'Insula' prefix and parent are wrong. Reparenting recommended."
+ },
+ "Lat_Fis-ant-Vertical": {
+  "display": "Ascending ramus of lateral sulcus",
+  "latin": "Ramus ascendens sulci lateralis",
+  "note": "Destrieux anterior vertical ramus = TA ascending ramus of lateral sulcus; TA98 Latin added."
+ },
+ "Lateral occipital gyrus (Middle occipital gyrus)": {
+  "display": "Middle occipital gyrus (lateral occipital gyrus)",
+  "note": "Matches Destrieux G_occipital_middle wording; same structure."
+ },
+ "Lower first premolar": {
+  "display": "Mandibular first premolar",
+  "note": "Standard dental term; same tooth."
+ },
+ "Lower second molar tooth": {
+  "display": "Mandibular second molar",
+  "note": "Standard dental term; same tooth."
+ },
+ "Medial occipitotemporal gyrus (Parahippocampal)": {
+  "display": "Parahippocampal gyrus",
+  "latin": "Gyrus parahippocampalis",
+  "note": "Destrieux G_oc-temp_med-Parahip is the parahippocampal gyrus; TA Latin correct."
+ },
+ "Middle cerebral artery (M3-segment)": {
+  "display": "Middle cerebral artery (M3 segment)",
+  "note": "Formatting only."
+ },
+ "Middle phalanx of fifth finger of hand": {
+  "display": "Middle phalanx of little finger",
+  "note": "TA: little finger [V]."
+ },
+ "Middle phalanx of second finger of foot": {
+  "display": "Middle phalanx of second toe",
+  "note": "TA: second toe [II]."
+ },
+ "Middle phalanx of third finger of hand": {
+  "display": "Middle phalanx of middle finger",
+  "note": "TA: middle finger [III]."
+ },
+ "Node of ligamentum arteriosum": {
+  "display": "Node of ligamentum arteriosum",
+  "latin": "Nodus ligamenti arteriosi",
+  "note": "Correct TA98 anterior mediastinal node."
+ },
+ "Orbital sulci (H-shaped orbital sulci)": {
+  "display": "Orbital sulci (H-shaped)",
+  "note": "Display fine. 'Sulci orbitales' covers all orbital sulci, including the lateral orbital sulcus that is a separate sibling mesh here, so it does not match this subset exactly; Latin withheld."
+ },
+ "Posterior parietal artery": {
+  "display": "Posterior parietal artery",
+  "latin": "Arteria parietalis posterior",
+  "note": "Correct TA98 MCA branch."
+ },
+ "Precentral sulcus (Superior part)": {
+  "display": "Precentral sulcus (superior part)",
+  "note": "Case normalization; matches sibling 'inferior part'."
+ },
+ "Proximal phalanx of fifth finger of hand": {
+  "display": "Proximal phalanx of little finger",
+  "note": "TA: little finger [V]."
+ },
+ "Proximal phalanx of fourth finger of foot": {
+  "display": "Proximal phalanx of fourth toe",
+  "note": "TA: fourth toe [IV]."
+ },
+ "Proximal phalanx of second finger of hand": {
+  "display": "Proximal phalanx of index finger",
+  "note": "TA: index finger [II]."
+ },
+ "Straight gyrus (Gyrus rectus)": {
+  "display": "Straight gyrus (gyrus rectus)",
+  "latin": "Gyrus rectus",
+  "note": "Correct."
+ },
+ "Sulcus interm_prim-Jensen": {
+  "display": "Intermediate sulcus of Jensen",
+  "note": "Correct expansion of Destrieux code (sulcus intermedius primus of Jensen). Parent 'Interlobar sulci' is wrong; it lies in the inferior parietal lobule."
+ },
+ "Tendon sheath of extensor digiti minimi manus": {
+  "display": "Tendon sheath of extensor digiti minimi",
+  "latin": "Vagina tendinis musculi extensoris digiti minimi",
+  "note": "Dropping 'manus' is right because the muscle exists only in the forearm and hand. Kept 'Tendon sheath' instead of 'Tendinous sheath' so it matches the sibling labels (e.g. 'Tendon sheath of extensors carpi radialis'). Both are acceptable English."
+ },
+ "Trochanteric bursa of gluteus medius muscle": {
+  "display": "Trochanteric bursa of gluteus medius",
+  "note": "Same structure; TA plural noted. Latin withheld because the mesh is singular."
+ },
+ "Upper first molar tooth": {
+  "display": "Maxillary first molar",
+  "note": "Standard dental term."
+ },
+ "Upper medial incisor": {
+  "display": "Maxillary central incisor",
+  "note": "Standard dental term; medial incisor = central incisor."
+ },
+ "Vertebra C3": {
+  "display": "Third cervical vertebra (C3)",
+  "note": "Clear, standard."
+ },
+ "Vertebra C7": {
+  "display": "Seventh cervical vertebra (C7; vertebra prominens)",
+  "latin": "Vertebra prominens",
+  "note": "Correct TA name for C7."
+ },
+ "Vertebra L3": {
+  "display": "Third lumbar vertebra (L3)",
+  "note": "Clear, standard."
+ },
+ "Vertebra T1": {
+  "display": "First thoracic vertebra (T1)",
+  "note": "Clear, standard."
+ },
+ "Vertebra T12": {
+  "display": "Twelfth thoracic vertebra (T12)",
+  "note": "Clear, standard."
+ },
+ "Vertebra T4": {
+  "display": "Fourth thoracic vertebra (T4)",
+  "note": "Clear, standard."
+ },
+ "Vertebra T7": {
+  "display": "Seventh thoracic vertebra (T7)",
+  "note": "Clear, standard."
+ },
+ "Canal for vertebral artery": {
+  "display": "Groove for vertebral artery",
+  "latin": "Sulcus arteriae vertebralis",
+  "note": "On the typical atlas posterior arch it is a groove (TA sulcus arteriae vertebralis). A canal exists only with a ponticulus posticus."
+ },
+ "Mandibular symphysis": {
+  "display": "Mandibular symphysis",
+  "latin": "Symphysis mandibulae",
+  "note": "Correct TA term."
+ },
+ "Posterior obturator tubercle": {
+  "display": "Posterior obturator tubercle",
+  "latin": "Tuberculum obturatorium posterius",
+  "note": "Correct TA term."
+ },
+ "Third trochanter": {
+  "display": "Third trochanter",
+  "latin": "Trochanter tertius",
+  "note": "Listed in TA98 as a variant."
+ },
+ "Nervous system & Sense organs": {
+  "display": "Nervous system and sense organs",
+  "note": "Formatting only."
+ },
+ "Abdominal part of pectoralis major muscle": {
+  "display": "Abdominal part of pectoralis major muscle",
+  "latin": "Pars abdominalis musculi pectoralis majoris",
+  "note": "TA98 lists pars abdominalis under m. pectoralis major; genitive expansion is grammatically correct."
+ },
+ "Anterior tibial node": {
+  "display": "Anterior tibial node",
+  "latin": "Nodus tibialis anterior",
+  "note": "Exact TA term."
+ },
+ "Medial lacunar node": {
+  "display": "Medial lacunar node",
+  "latin": "Nodus lacunaris medialis",
+  "note": "Exact TA term (external iliac nodes)."
+ },
+ "Artery of precentral sulcus": {
+  "display": "Artery of precentral sulcus",
+  "latin": "Arteria sulci precentralis",
+  "note": "Correct TA term. Re-parenting note is valid: in TA it belongs to the terminal/cortical part, not the insular (M2) branches."
+ },
+ "Cingulate gyrus (Posteroventral part)": {
+  "display": "Cingulate gyrus (posteroventral part)",
+  "note": "Destrieux G_cingul-Post-ventral (isthmus region). Only case is normalized; meaning kept."
+ },
+ "Cingulate gyrus and sulcus (Posterior dorsal part)": {
+  "display": "Cingulate gyrus and sulcus (posterodorsal part)",
+  "note": "Same parcel, same meaning. Destrieux calls it gyrus only (G_cingul-Post-dorsal), but the source wording is kept to preserve meaning."
+ },
+ "Distal phalanx of fifth finger of foot": {
+  "display": "Distal phalanx of fifth toe (little toe)",
+  "note": "TA English: little toe [V]. Correct digit."
+ },
+ "Distal phalanx of first finger of hand": {
+  "display": "Distal phalanx of thumb",
+  "note": "Thumb [I]; correct."
+ },
+ "Distal phalanx of second finger of foot": {
+  "display": "Distal phalanx of second toe",
+  "note": "Correct."
+ },
+ "Distal phalanx of third finger of hand": {
+  "display": "Distal phalanx of middle finger",
+  "note": "Middle finger [III]; correct."
+ },
+ "Frenula capsulae": {
+  "display": "Retinacula of hip joint capsule (frenula capsulae)",
+  "note": "Parent is the hip joint. The frenula/retinacula are the Weitbrecht folds along the femoral neck. The original term stays in parentheses. Latin left blank because the exact TA status is uncertain."
+ },
+ "Insular branches of middle cerebral artery (M2-segment)": {
+  "display": "Insular branches of middle cerebral artery (M2 segment)",
+  "latin": "Rami insulares",
+  "note": "Formatting fix only; Rami insulares is the TA term."
+ },
+ "Lat_Fis-post": {
+  "display": "Posterior ramus of lateral sulcus",
+  "latin": "Ramus posterior sulci lateralis",
+  "note": "Destrieux Lat_Fis-post equals the TA ramus posterior of the lateral sulcus."
+ },
+ "Middle cerebral artery (M1-segment)": {
+  "display": "Middle cerebral artery (M1 segment)",
+  "note": "Formatting fix only; M1 = sphenoid part."
+ },
+ "Middle genicular artery": {
+  "display": "Middle genicular artery",
+  "latin": "Arteria media genus",
+  "note": "Exact TA term."
+ },
+ "Middle phalanx of fourth finger of foot": {
+  "display": "Middle phalanx of fourth toe",
+  "note": "Correct."
+ },
+ "Middle phalanx of second finger of hand": {
+  "display": "Middle phalanx of index finger",
+  "note": "Index finger [II]; correct."
+ },
+ "Occipitotemporal sulcus (Lateral part)": {
+  "display": "Occipitotemporal sulcus (lateral part)",
+  "note": "Case normalized; meaning kept."
+ },
+ "Orbital sulci (Lateral Orbital sulcus)": {
+  "display": "Lateral orbital sulcus",
+  "note": "Redundant prefix removed; same structure."
+ },
+ "Proximal phalanx of fifth finger of foot": {
+  "display": "Proximal phalanx of fifth toe (little toe)",
+  "note": "Correct."
+ },
+ "Posterior temporal branch": {
+  "display": "Posterior temporal branch",
+  "latin": "Ramus temporalis posterior",
+  "note": "TA MCA terminal-part branch; correct."
+ },
+ "Prefrontal artery": {
+  "display": "Prefrontal artery",
+  "latin": "Arteria prefrontalis",
+  "note": "Correct TA term. The re-parenting note is valid."
+ },
+ "Proximal phalanx of first finger of foot": {
+  "display": "Proximal phalanx of great toe",
+  "note": "Great toe [I]; correct."
+ },
+ "Proximal phalanx of fourth finger of hand": {
+  "display": "Proximal phalanx of ring finger",
+  "note": "Ring finger [IV]; correct."
+ },
+ "Proximal phalanx of third finger of foot": {
+  "display": "Proximal phalanx of third toe",
+  "note": "Correct."
+ },
+ "Subcutaneous acromial bursa": {
+  "display": "Subcutaneous acromial bursa",
+  "latin": "Bursa subcutanea acromialis",
+  "note": "Exact TA term."
+ },
+ "Superior temporal gyrus (Lateral part)": {
+  "display": "Superior temporal gyrus (lateral part)",
+  "note": "Case normalized; Destrieux G_temp_sup-Lateral."
+ },
+ "Tendon sheath of extensors carpi radialis": {
+  "display": "Tendon sheath of extensor carpi radialis longus and brevis",
+  "latin": "Vagina tendinum musculorum extensorum carpi radialium",
+  "note": "A single sheath in the 2nd dorsal compartment for both muscles. The Latin matches TA98."
+ },
+ "Upper second molar tooth": {
+  "display": "Upper second molar",
+  "note": "Same tooth. Consistent with the premolar labels, as long as the other molar labels are also changed."
+ },
+ "Vertebra C4": {
+  "display": "Fourth cervical vertebra (C4)",
+  "note": "Correct; keep the same pattern for all vertebrae."
+ },
+ "Vertebra L1": {
+  "display": "First lumbar vertebra (L1)",
+  "note": "Correct."
+ },
+ "Vertebra L4": {
+  "display": "Fourth lumbar vertebra (L4)",
+  "note": "Correct."
+ },
+ "Vertebra T10": {
+  "display": "Tenth thoracic vertebra (T10)",
+  "note": "Correct."
+ },
+ "Vertebra T2": {
+  "display": "Second thoracic vertebra (T2)",
+  "note": "Correct."
+ },
+ "Vertebra T5": {
+  "display": "Fifth thoracic vertebra (T5)",
+  "note": "Correct."
+ },
+ "Vertebra T8": {
+  "display": "Eighth thoracic vertebra (T8)",
+  "note": "Correct."
+ },
+ "External occipital crest": {
+  "display": "External occipital crest",
+  "latin": "Crista occipitalis externa",
+  "note": "Exact TA term; host is the occipital bone."
+ },
+ "Middle clinoid process": {
+  "display": "Middle clinoid process",
+  "latin": "Processus clinoideus medius",
+  "note": "Exact TA term; host is the sphenoid."
+ },
+ "Pyramidal lobe": {
+  "display": "Pyramidal lobe",
+  "latin": "Lobus pyramidalis",
+  "note": "Exact TA term; host is the thyroid."
+ },
+ "Trochlear spine": {
+  "display": "Trochlear spine",
+  "latin": "Spina trochlearis",
+  "note": "Exact TA term; host is the frontal bone."
+ },
+ "Sense organs": {
+  "display": "Sense organs",
+  "latin": "Organa sensuum",
+  "note": "TA group term."
+ },
+ "Accessory parotid gland": {
+  "display": "Accessory parotid gland",
+  "latin": "Glandula parotidea accessoria",
+  "note": "Correct TA term and Latin."
+ },
+ "Fibular node": {
+  "display": "Fibular node",
+  "latin": "Nodus fibularis",
+  "note": "TA98 node of the lower limb, in the anterior tibial/fibular group; Latin correct."
+ },
+ "Intermediate lacunar node": {
+  "display": "Intermediate lacunar node",
+  "latin": "Nodus lacunaris intermedius",
+  "note": "TA98 external iliac (lacunar) node; parent in the data matches."
+ },
+ "Retropyloric nodes": {
+  "display": "Retropyloric nodes",
+  "latin": "Nodi retropylorici",
+  "note": "Correct TA98 term."
+ },
+ "Suprapyloric node": {
+  "display": "Suprapyloric node",
+  "latin": "Nodus suprapyloricus",
+  "note": "Correct TA98 term (singular in TA98)."
+ },
+ "Anterior temporal branch": {
+  "display": "Anterior temporal branch of middle cerebral artery",
+  "latin": "Ramus temporalis anterior",
+  "note": "The data's parent is the MCA, and the MCA's anterior temporal branch is Ramus temporalis anterior in TA98. Naming the parent avoids confusion with the PCA's anterior temporal branches (Rami temporales anteriores)."
+ },
+ "Cingulate gyrus and sulcus (Middle anterior part)": {
+  "display": "Cingulate gyrus and sulcus (middle anterior part)",
+  "note": "Destrieux parcel with no TA equivalent. Lowercasing the qualifier is only cosmetic and keeps the meaning."
+ },
+ "Cingulate sulcus (Marginal part)": {
+  "display": "Marginal part of cingulate sulcus",
+  "note": "TA98 lists the marginal branch/part of the cingulate sulcus. Same structure, in TA phrasing. Latin omitted because the exact TA form (ramus vs pars) is uncertain."
+ },
+ "Cruciform part of fibrous sheath of digit of hand": {
+  "display": "Cruciform part of fibrous sheath of digit of hand",
+  "latin": "Pars cruciformis vaginae fibrosae",
+  "note": "Matches the TA98 entry under the fibrous sheaths of the digits of the hand."
+ },
+ "Distal phalanx of fifth finger of hand": {
+  "display": "Distal phalanx of little finger (fifth digit)",
+  "note": "TA English digit name; the digit number is kept, so no meaning is lost."
+ },
+ "Distal phalanx of fourth finger of foot": {
+  "display": "Distal phalanx of fourth toe",
+  "note": "'Finger of foot' is a nonstandard artifact. TA English says toe."
+ },
+ "Distal phalanx of second finger of hand": {
+  "display": "Distal phalanx of index finger (second digit)",
+  "note": "TA digit name with the number kept."
+ },
+ "Lat_Fis-ant-Horizont": {
+  "display": "Anterior horizontal ramus of lateral sulcus",
+  "note": "Correct reading of the Destrieux code. This is the standard textbook term (TA: anterior ramus of the lateral sulcus), and it separates the pars orbitalis from the pars triangularis. Replacing a raw code is a clear improvement."
+ },
+ "Lateral frontobasal artery": {
+  "display": "Lateral frontobasal artery",
+  "latin": "Arteria frontobasalis lateralis",
+  "note": "Correct TA98 cortical branch of the MCA (synonym: lateral orbitofrontal artery). Its parent in the data is 'Prefrontal artery', which is a hierarchy issue and not a label issue."
+ },
+ "Lower first molar tooth": {
+  "display": "Mandibular first molar",
+  "note": "Standard dental and anatomical wording for the same tooth."
+ },
+ "Lower medial incisor": {
+  "display": "Mandibular central incisor",
+  "note": "Medial incisor and central incisor are the same tooth; 'central' is the standard English term."
+ },
+ "Middle phalanx of fifth finger of foot": {
+  "display": "Middle phalanx of little toe (fifth digit)",
+  "note": "Accepted with a small change. '(fifth toe)' after 'little toe' is redundant, so I used '(fifth digit)' to match the hand-digit labels."
+ },
+ "Middle phalanx of fourth finger of hand": {
+  "display": "Middle phalanx of ring finger (fourth digit)",
+  "note": "TA digit name with the number kept."
+ },
+ "Middle phalanx of third finger of foot": {
+  "display": "Middle phalanx of third toe",
+  "note": "TA English uses toe."
+ },
+ "Node of arch of azygos vein": {
+  "display": "Node of arch of azygos vein",
+  "latin": "Nodus arcus venae azygos",
+  "note": "Correct TA98 term."
+ },
+ "Orbital gyri (Frontomarginal gyrus and sulcus)": {
+  "display": "Frontomarginal gyrus and sulcus",
+  "note": "Destrieux G_and_S_frontomargin is at the frontal pole, separate from the orbital gyri. The 'Orbital gyri' prefix was misleading."
+ },
+ "Paracentral gyrus and sulcus": {
+  "display": "Paracentral lobule and sulcus",
+  "note": "Matches both the Destrieux label (G_and_S_paracentral, 'paracentral lobule and sulcus') and TA's 'paracentral lobule'."
+ },
+ "Proximal phalanx of first finger of hand": {
+  "display": "Proximal phalanx of thumb",
+  "note": "TA: thumb [I]. Unambiguous."
+ },
+ "Proximal phalanx of second finger of foot": {
+  "display": "Proximal phalanx of second toe",
+  "note": "TA English uses toe."
+ },
+ "Proximal phalanx of third finger of hand": {
+  "display": "Proximal phalanx of middle finger (third digit)",
+  "note": "TA digit name with the number kept."
+ },
+ "Subfacial prepatellar bursa": {
+  "display": "Subfascial prepatellar bursa",
+  "latin": "Bursa subfascialis prepatellaris",
+  "note": "Genuine typo ('subfacial'). Corrected spelling and Latin match TA98."
+ },
+ "Temporo-occipital branch": {
+  "display": "Temporo-occipital branch of middle cerebral artery",
+  "latin": "Ramus temporooccipitalis",
+  "note": "The data's parent is MCA M3, and TA98 lists Ramus temporooccipitalis as an MCA terminal branch. Naming the artery helps the label stand alone."
+ },
+ "Tendon sheath of tibialis anterior": {
+  "display": "Tendon sheath of tibialis anterior",
+  "latin": "Vagina tendinis musculi tibialis anterioris",
+  "note": "Correct TA98 term."
+ },
+ "Upper canine": {
+  "display": "Maxillary canine",
+  "note": "Standard wording for the same tooth."
+ },
+ "Upper lateral incisor": {
+  "display": "Maxillary lateral incisor",
+  "note": "Standard wording for the same tooth."
+ },
+ "Upper second premolar": {
+  "display": "Maxillary second premolar",
+  "note": "Standard wording for the same tooth."
+ },
+ "Vertebra C5": {
+  "display": "Fifth cervical vertebra (C5)",
+  "note": "Full name with the abbreviation kept. Same structure."
+ },
+ "Vertebra L2": {
+  "display": "Second lumbar vertebra (L2)",
+  "note": "Full name with the abbreviation kept."
+ },
+ "Vertebra L5": {
+  "display": "Fifth lumbar vertebra (L5)",
+  "note": "Full name with the abbreviation kept."
+ },
+ "Vertebra T11": {
+  "display": "Eleventh thoracic vertebra (T11)",
+  "note": "Full name with the abbreviation kept."
+ },
+ "Vertebra T3": {
+  "display": "Third thoracic vertebra (T3)",
+  "note": "Full name with the abbreviation kept."
+ },
+ "Vertebra T6": {
+  "display": "Sixth thoracic vertebra (T6)",
+  "note": "Full name with the abbreviation kept."
+ },
+ "Vertebra T9": {
+  "display": "Ninth thoracic vertebra (T9)",
+  "note": "Full name with the abbreviation kept."
+ },
+ "Internal occipital crest": {
+  "display": "Internal occipital crest",
+  "latin": "Crista occipitalis interna",
+  "note": "Correct TA term; host in the data is the occipital bone."
+ },
+ "Supra-orbital notch": {
+  "display": "Supra-orbital notch",
+  "latin": "Incisura supraorbitalis",
+  "note": "Correct TA term (alternative: foramen supraorbitale); host is the frontal bone."
+ },
+ "Superior deep lateral nodes": {
+  "display": "Superior deep lateral cervical nodes",
+  "latin": "Nodi profundi superiores",
+  "note": "The data's parent is the lateral cervical nodes, so adding 'cervical' keeps the meaning and lets the label stand alone. The Latin is the TA98 form under the lateral cervical nodes."
+ }
+}

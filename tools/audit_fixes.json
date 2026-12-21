@@ -1,0 +1,1455 @@
+{
+ "records": [
+  {
+   "src": "Accessory nerve (XI)",
+   "field": "parent",
+   "value": "Cranial nerves",
+   "was": "Cervical nerves"
+  },
+  {
+   "src": "Superior lateral brachial cutaneous nerve",
+   "field": "latin",
+   "value": "Nervus cutaneus brachii lateralis superior",
+   "was": "Nervus cutaneus lateralis posterioris femoris"
+  },
+  {
+   "src": "Superior subscapular nerve",
+   "field": "parent",
+   "value": "Branches of posterior cord of brachial plexus",
+   "was": "Branches of posterior part of lumbar plexus"
+  },
+  {
+   "src": "Anterior root of spinal nerve",
+   "field": "layer",
+   "value": "nervous.nerves",
+   "was": "nervous.meninges"
+  },
+  {
+   "src": "Posterior root of spinal nerve",
+   "field": "layer",
+   "value": "nervous.nerves",
+   "was": "nervous.meninges"
+  },
+  {
+   "src": "Cauda equina",
+   "field": "layer",
+   "value": "nervous.nerves",
+   "was": "nervous.meninges"
+  },
+  {
+   "src": "Nerve to quadratus femoris muscle",
+   "field": "layer",
+   "value": "nervous.nerves",
+   "was": "nervous.meninges"
+  },
+  {
+   "src": "Cochlear nerve",
+   "field": "side",
+   "value": "R",
+   "was": "mid"
+  },
+  {
+   "src": "Common plantar digital branches of medial plantar nerve",
+   "field": "side",
+   "value": "R",
+   "was": "mid"
+  },
+  {
+   "src": "Orbital part of  inferior frontal gyrus",
+   "field": "parent",
+   "value": "Frontal lobe",
+   "was": "Inferior frontal sulcus"
+  },
+  {
+   "src": "Nucleus of oculomotor nerve",
+   "field": "latin",
+   "value": "Nucleus nervi oculomotorii",
+   "was": "Nucleus nervi oculomotorius"
+  },
+  {
+   "src": "Medial reticulospinal tract",
+   "field": "latin",
+   "value": "Tractus reticulospinalis medialis",
+   "was": "Tractus reticulospinalis medialis tractus"
+  },
+  {
+   "src": "Anterior root of posterior femoral cutaneous nerve",
+   "field": "latin",
+   "value": "Radix anterior nervi cutanei posterioris femoris",
+   "was": "Radix anterior nervi cutanei femoris"
+  },
+  {
+   "src": "Transverse frontopolar gyrus and sulcus*",
+   "field": "latin",
+   "value": "Gyrus et sulcus frontopolaris transversus",
+   "was": "Gyrus et sulcus transversus frontopolar"
+  },
+  {
+   "src": "Spinal dura",
+   "field": "latin",
+   "value": "Dura mater spinalis",
+   "was": "Dura spinalis"
+  },
+  {
+   "src": "Mamillary body",
+   "field": "name",
+   "value": "Mammillary body",
+   "was": "Mamillary body"
+  },
+  {
+   "src": "Iliocostalis colli muscle",
+   "field": "side",
+   "value": "L",
+   "was": "mid"
+  },
+  {
+   "src": "Iliotibial tract",
+   "field": "layer",
+   "value": "muscular.fascia",
+   "was": "muscular.muscles"
+  },
+  {
+   "src": "Iliotibial tract",
+   "field": "parent",
+   "value": "Fascia lata",
+   "was": "Tensor fasciae latae"
+  },
+  {
+   "src": "Inferior tarsus",
+   "field": "layer",
+   "value": "nervous.senses",
+   "was": "muscular.muscles"
+  },
+  {
+   "src": "Inferior tarsus",
+   "field": "parent",
+   "value": "Accessory visual structures",
+   "was": "Extra-ocular muscles"
+  },
+  {
+   "src": "Superior tarsus",
+   "field": "layer",
+   "value": "nervous.senses",
+   "was": "muscular.muscles"
+  },
+  {
+   "src": "Superior tarsus",
+   "field": "parent",
+   "value": "Accessory visual structures",
+   "was": "Extra-ocular muscles"
+  },
+  {
+   "src": "Lateral patellar retinaculum",
+   "field": "layer",
+   "value": "joints.ligaments",
+   "was": "muscular.muscles"
+  },
+  {
+   "src": "Medial patellar retinaculum",
+   "field": "layer",
+   "value": "joints.ligaments",
+   "was": "muscular.muscles"
+  },
+  {
+   "src": "Tendinous arch of levator ani",
+   "field": "layer",
+   "value": "muscular.fascia",
+   "was": "muscular.muscles"
+  },
+  {
+   "src": "Rotatores",
+   "field": "parent",
+   "value": "Transversospinal muscles",
+   "was": "Rotatores"
+  },
+  {
+   "src": "Levator nasolabialis",
+   "field": "name",
+   "value": "Levator labii superioris alaeque nasi",
+   "was": "Levator nasolabialis"
+  },
+  {
+   "src": "Levator nasolabialis",
+   "field": "latin",
+   "value": "Musculus levator labii superioris alaeque nasi",
+   "was": "Levator nasolabialis"
+  },
+  {
+   "src": "Deep head of pronator teres",
+   "field": "name",
+   "value": "Ulnar head of pronator teres",
+   "was": "Deep head of pronator teres"
+  },
+  {
+   "src": "Deep head of pronator teres",
+   "field": "latin",
+   "value": "Caput ulnare musculi pronatoris teretis",
+   "was": "Caput profundum pronatoris teretis"
+  },
+  {
+   "src": "Superficial head of pronator teres",
+   "field": "name",
+   "value": "Humeral head of pronator teres",
+   "was": "Superficial head of pronator teres"
+  },
+  {
+   "src": "Superficial head of pronator teres",
+   "field": "latin",
+   "value": "Caput humerale musculi pronatoris teretis",
+   "was": "Caput superficiale pronatoris teretis"
+  },
+  {
+   "src": "Obliquus inferior capitis muscle",
+   "field": "name",
+   "value": "Obliquus capitis inferior muscle",
+   "was": "Obliquus inferior capitis muscle"
+  },
+  {
+   "src": "Obliquus inferior capitis muscle",
+   "field": "latin",
+   "value": "Musculus obliquus capitis inferior",
+   "was": "Musculus obliquus inferior capitis"
+  },
+  {
+   "src": "Obliquus superior capitis muscle",
+   "field": "name",
+   "value": "Obliquus capitis superior muscle",
+   "was": "Obliquus superior capitis muscle"
+  },
+  {
+   "src": "Obliquus superior capitis muscle",
+   "field": "latin",
+   "value": "Musculus obliquus capitis superior",
+   "was": "Musculus obliquus superior capitis"
+  },
+  {
+   "src": "Rectus posterior major capitis muscle",
+   "field": "name",
+   "value": "Rectus capitis posterior major muscle",
+   "was": "Rectus posterior major capitis muscle"
+  },
+  {
+   "src": "Rectus posterior major capitis muscle",
+   "field": "latin",
+   "value": "Musculus rectus capitis posterior major",
+   "was": "Musculus rectus posterior major capitis"
+  },
+  {
+   "src": "Rectus posterior minor capitis muscle",
+   "field": "name",
+   "value": "Rectus capitis posterior minor muscle",
+   "was": "Rectus posterior minor capitis muscle"
+  },
+  {
+   "src": "Rectus posterior minor capitis muscle",
+   "field": "latin",
+   "value": "Musculus rectus capitis posterior minor",
+   "was": "Musculus rectus posterior minor capitis"
+  },
+  {
+   "src": "Rectus anterior capitis muscle",
+   "field": "name",
+   "value": "Rectus capitis anterior muscle",
+   "was": "Rectus anterior capitis muscle"
+  },
+  {
+   "src": "Rectus anterior capitis muscle",
+   "field": "latin",
+   "value": "Musculus rectus capitis anterior",
+   "was": "Musculus rectus anterior capitis"
+  },
+  {
+   "src": "Rectus lateralis capitis muscle",
+   "field": "name",
+   "value": "Rectus capitis lateralis muscle",
+   "was": "Rectus lateralis capitis muscle"
+  },
+  {
+   "src": "Rectus lateralis capitis muscle",
+   "field": "latin",
+   "value": "Musculus rectus capitis lateralis",
+   "was": "Musculus rectus lateralis capitis"
+  },
+  {
+   "src": "Lateral crico-arytenoid muscle",
+   "field": "latin",
+   "value": "Musculus cricoarytenoideus lateralis",
+   "was": "Musculus cricoarytendoideus lateralis"
+  },
+  {
+   "src": "Flexor digiti minimi of foot",
+   "field": "latin",
+   "value": "Musculus flexor digiti minimi brevis pedis",
+   "was": "Flexor digiti minimi pedis pedis"
+  },
+  {
+   "src": "Medial head of triceps brachii",
+   "field": "latin",
+   "value": "Caput mediale musculi tricipitis brachii",
+   "was": "Caput mediale musculi tricipitis caput brachii"
+  },
+  {
+   "src": "Subcutaneous bursa of medial malleolus",
+   "field": "latin",
+   "value": "Bursa subcutanea malleoli medialis",
+   "was": "Bursa subcutanea malleoli"
+  },
+  {
+   "src": "Tendon of extensor digitorum longus",
+   "field": "latin",
+   "value": "Tendo musculi extensoris digitorum longi",
+   "was": "Tendon extensoris digitorum longi"
+  },
+  {
+   "src": "Tendon sheath of flexor digitorum longus",
+   "field": "latin",
+   "value": "Vagina tendinum musculi flexoris digitorum pedis longi",
+   "was": "Vagina tendinis flexoris digitorum longus"
+  },
+  {
+   "src": "Superficial investing cervical fascia",
+   "field": "latin",
+   "value": "Lamina superficialis fasciae cervicalis",
+   "was": "Fascia investiens superficialis colli lamina"
+  },
+  {
+   "src": "Flexor retinaculum of ankle",
+   "field": "latin",
+   "value": "Retinaculum musculorum flexorum pedis",
+   "was": "Retinaculum flexorium tali"
+  },
+  {
+   "src": "Inferior extensor retinaculum of ankle",
+   "field": "latin",
+   "value": "Retinaculum musculorum extensorum inferius",
+   "was": "Retinaculum extensorium inferius tali"
+  },
+  {
+   "src": "Superior extensor retinaculum of ankle",
+   "field": "latin",
+   "value": "Retinaculum musculorum extensorum superius",
+   "was": "Retinaculum extensorium superius tali"
+  },
+  {
+   "src": "Extensor retinaculum of wrist",
+   "field": "latin",
+   "value": "Retinaculum musculorum extensorum",
+   "was": "Retinaculum extensorium carpi"
+  },
+  {
+   "src": "Flexor retinaculum of wrist",
+   "field": "latin",
+   "value": "Retinaculum musculorum flexorum",
+   "was": "Retinaculum flexorium carpi"
+  },
+  {
+   "src": "Abductor pollicis brevis",
+   "field": "latin",
+   "value": "Musculus abductor pollicis brevis",
+   "was": "Abductor brevis pollicis"
+  },
+  {
+   "src": "Abductor pollicis longus",
+   "field": "latin",
+   "value": "Musculus abductor pollicis longus",
+   "was": "Abductor longus pollicis"
+  },
+  {
+   "src": "Extensor carpi radialis brevis",
+   "field": "latin",
+   "value": "Musculus extensor carpi radialis brevis",
+   "was": "Extensor radialis brevis carpi"
+  },
+  {
+   "src": "Extensor carpi radialis longus",
+   "field": "latin",
+   "value": "Musculus extensor carpi radialis longus",
+   "was": "Extensor radialis longus carpi"
+  },
+  {
+   "src": "Extensor digitorum brevis",
+   "field": "latin",
+   "value": "Musculus extensor digitorum brevis",
+   "was": "Extensor brevis digitorum"
+  },
+  {
+   "src": "Extensor digitorum longus",
+   "field": "latin",
+   "value": "Musculus extensor digitorum longus",
+   "was": "Extensor longus digitorum"
+  },
+  {
+   "src": "Extensor hallucis brevis",
+   "field": "latin",
+   "value": "Musculus extensor hallucis brevis",
+   "was": "Extensor brevis hallucis"
+  },
+  {
+   "src": "Extensor hallucis longus",
+   "field": "latin",
+   "value": "Musculus extensor hallucis longus",
+   "was": "Extensor longus hallucis"
+  },
+  {
+   "src": "Extensor pollicis brevis",
+   "field": "latin",
+   "value": "Musculus extensor pollicis brevis",
+   "was": "Extensor brevis pollicis"
+  },
+  {
+   "src": "Extensor pollicis longus",
+   "field": "latin",
+   "value": "Musculus extensor pollicis longus",
+   "was": "Extensor longus pollicis"
+  },
+  {
+   "src": "Flexor carpi radialis",
+   "field": "latin",
+   "value": "Musculus flexor carpi radialis",
+   "was": "Flexor radialis carpi"
+  },
+  {
+   "src": "Flexor digitorum brevis",
+   "field": "latin",
+   "value": "Musculus flexor digitorum brevis",
+   "was": "Flexor brevis digitorum"
+  },
+  {
+   "src": "Flexor digitorum profundus",
+   "field": "latin",
+   "value": "Musculus flexor digitorum profundus",
+   "was": "Flexor profundus digitorum"
+  },
+  {
+   "src": "Flexor hallucis longus",
+   "field": "latin",
+   "value": "Musculus flexor hallucis longus",
+   "was": "Flexor longus hallucis"
+  },
+  {
+   "src": "Flexor pollicis longus",
+   "field": "latin",
+   "value": "Musculus flexor pollicis longus",
+   "was": "Flexor longus pollicis"
+  },
+  {
+   "src": "Humeral head of extensor carpi ulnaris",
+   "field": "latin",
+   "value": "Caput humerale musculi extensoris carpi ulnaris",
+   "was": "Caput humerale extensoris ulnaris carpi"
+  },
+  {
+   "src": "Ulnar head of extensor carpi ulnaris",
+   "field": "latin",
+   "value": "Caput ulnare musculi extensoris carpi ulnaris",
+   "was": "Caput ulnare extensoris ulnaris carpi"
+  },
+  {
+   "src": "Humeral head of flexor carpi ulnaris",
+   "field": "latin",
+   "value": "Caput humerale musculi flexoris carpi ulnaris",
+   "was": "Caput humerale flexoris ulnaris carpi"
+  },
+  {
+   "src": "Ulnar head of flexor carpi ulnaris",
+   "field": "latin",
+   "value": "Caput ulnare musculi flexoris carpi ulnaris",
+   "was": "Caput ulnare flexoris ulnaris carpi"
+  },
+  {
+   "src": "Humero-ulnar head of flexor digitorum superficialis",
+   "field": "latin",
+   "value": "Caput humeroulnare musculi flexoris digitorum superficialis",
+   "was": "Caput humeroulnare flexoris superficialis digitorum"
+  },
+  {
+   "src": "Radial head of flexor digitorum superficialis",
+   "field": "latin",
+   "value": "Caput radiale musculi flexoris digitorum superficialis",
+   "was": "Caput radiale flexoris superficialis digitorum"
+  },
+  {
+   "src": "Deep head of flexor pollicis brevis",
+   "field": "latin",
+   "value": "Caput profundum musculi flexoris pollicis brevis",
+   "was": "Caput profundum flexoris brevis pollicis"
+  },
+  {
+   "src": "Superficial head of flexor pollicis brevis",
+   "field": "latin",
+   "value": "Caput superficiale musculi flexoris pollicis brevis",
+   "was": "Caput superficiale flexoris brevis pollicis"
+  },
+  {
+   "src": "Lateral head of flexor hallucis brevis",
+   "field": "latin",
+   "value": "Caput laterale musculi flexoris hallucis brevis",
+   "was": "Caput laterale flexoris brevis hallucis"
+  },
+  {
+   "src": "Medial head of flexor hallucis brevis",
+   "field": "latin",
+   "value": "Caput mediale musculi flexoris hallucis brevis",
+   "was": "Caput mediale flexoris brevis hallucis"
+  },
+  {
+   "src": "Tendon sheath of extensor carpi ulnaris",
+   "field": "latin",
+   "value": "Vagina tendinis musculi extensoris carpi ulnaris",
+   "was": "Vagina tendinis extensoris ulnaris carpi"
+  },
+  {
+   "src": "Tendon sheath of extensor digitorum longus",
+   "field": "latin",
+   "value": "Vagina tendinum musculi extensoris digitorum pedis longi",
+   "was": "Vagina tendinum extensoris longi digitorum"
+  },
+  {
+   "src": "Tendon sheath of extensor hallucis longus",
+   "field": "latin",
+   "value": "Vagina tendinis musculi extensoris hallucis longi",
+   "was": "Vagina tendinis extensoris longi hallucis"
+  },
+  {
+   "src": "Tendon sheath of flexor carpi radialis",
+   "field": "latin",
+   "value": "Vagina tendinis musculi flexoris carpi radialis",
+   "was": "Vagina tendinis flexoris radialis carpi"
+  },
+  {
+   "src": "Tendon sheath of flexor hallucis longus",
+   "field": "latin",
+   "value": "Vagina tendinis musculi flexoris hallucis longi",
+   "was": "Vagina tendinis flexoris longi hallucis"
+  },
+  {
+   "src": "Tendon sheath of flexor pollicis longus",
+   "field": "latin",
+   "value": "Vagina tendinis musculi flexoris pollicis longi",
+   "was": "Vagina tendinis flexoris longi pollicis"
+  },
+  {
+   "src": "Vermiform appendix",
+   "field": "parent",
+   "value": "Large intestine",
+   "was": "Colon"
+  },
+  {
+   "src": "Meso-appendix",
+   "field": "parent",
+   "value": "Peritoneal structures",
+   "was": "Mesocolon"
+  },
+  {
+   "src": "Superior segmental bronchus of left lung (BVI)",
+   "field": "latin",
+   "value": "Bronchus segmentalis superior pulmonis sinistri (BVI)",
+   "was": "Bronchus segmentalis superior pulmonis sinistri(bvi)"
+  },
+  {
+   "src": "Bucinator node",
+   "field": "name",
+   "value": "Buccinator node",
+   "was": "Bucinator node"
+  },
+  {
+   "src": "Bucinator node",
+   "field": "latin",
+   "value": "Nodus buccinatorius",
+   "was": "Nodus bucinatorius"
+  },
+  {
+   "src": "Prepericardial nodes",
+   "field": "latin",
+   "value": "Nodi prepericardiaci",
+   "was": "Nodi prepericadiaci"
+  },
+  {
+   "src": "Right gastric nodes",
+   "field": "latin",
+   "value": "Nodi gastrici dextri",
+   "was": "Nodi gastrici dextri caudales"
+  },
+  {
+   "src": "Left lobe of thymus",
+   "field": "latin",
+   "value": "Lobus sinister thymi",
+   "was": "Lobus thymi sinistri"
+  },
+  {
+   "src": "Right lobe of thymus",
+   "field": "latin",
+   "value": "Lobus dexter thymi",
+   "was": "Lobus thymi dextri"
+  },
+  {
+   "src": "Anterior axillary nodes",
+   "field": "latin",
+   "value": "Nodi axillares anteriores",
+   "was": "Nodi axillares anteriores nodi pectorales"
+  },
+  {
+   "src": "Infraclavicular nodes",
+   "field": "latin",
+   "value": "Nodi infraclaviculares",
+   "was": "Nodi infraclaviculares nodi deltopectorales"
+  },
+  {
+   "src": "Lateral axillary nodes",
+   "field": "latin",
+   "value": "Nodi axillares laterales",
+   "was": "Nodi axillares lat\u00e9rales nodi humerales"
+  },
+  {
+   "src": "Posterior axillary nodes",
+   "field": "latin",
+   "value": "Nodi axillares posteriores",
+   "was": "Nodi axillares posteriores nodi subscapulares"
+  },
+  {
+   "src": "Inferior deep lateral cervical nodes",
+   "field": "latin",
+   "value": "Nodi cervicales laterales profundi inferiores",
+   "was": "Nodi cervicales lat\u00e9rales profundi inferiores"
+  },
+  {
+   "src": "Lateral aortic nodes",
+   "field": "latin",
+   "value": "Nodi aortici laterales",
+   "was": "Nodi aortici lat\u00e9rales"
+  },
+  {
+   "src": "Lateral caval nodes",
+   "field": "latin",
+   "value": "Nodi cavales laterales",
+   "was": "Nodi cavales lat\u00e9rales"
+  },
+  {
+   "src": "Lateral common iliac nodes",
+   "field": "latin",
+   "value": "Nodi iliaci communes laterales",
+   "was": "Nodi iliaci communes lat\u00e9rales"
+  },
+  {
+   "src": "Lateral pericardial nodes",
+   "field": "latin",
+   "value": "Nodi pericardiaci laterales",
+   "was": "Nodi pericardiaci lat\u00e9rales"
+  },
+  {
+   "src": "Lateral sacral nodes",
+   "field": "latin",
+   "value": "Nodi sacrales laterales",
+   "was": "Nodi sacrales lat\u00e9rales"
+  },
+  {
+   "src": "Lateral vesical nodes",
+   "field": "latin",
+   "value": "Nodi vesicales laterales",
+   "was": "Nodi vesicales lat\u00e9rales"
+  },
+  {
+   "src": "Superficial lateral cervical nodes",
+   "field": "latin",
+   "value": "Nodi cervicales laterales superficiales",
+   "was": "Nodi cervicales lat\u00e9rales superficiales"
+  },
+  {
+   "src": "Paratracheal cervical nodes",
+   "field": "latin",
+   "value": "Nodi paratracheales colli",
+   "was": "Nodi paratrach\u00e9ales colli"
+  },
+  {
+   "src": "Intermediate lumbar nodes",
+   "field": "parent",
+   "value": "Parietal abdominal lymph nodes",
+   "was": "Visceral abdominal lymph nodes"
+  },
+  {
+   "src": "Pretracheal nodes",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Interscapular region",
+   "field": "latin",
+   "value": "Regio interscapularis",
+   "was": "Interscapulare regionis"
+  },
+  {
+   "src": "Lateral retromalleolar region",
+   "field": "latin",
+   "value": "Regio retromalleolaris lateralis",
+   "was": "Regio retromalleolaris lateralis regio"
+  },
+  {
+   "src": "Medial retromalleolar region",
+   "field": "latin",
+   "value": "Regio retromalleolaris medialis",
+   "was": "Regio retromalleolaris medialis regio"
+  },
+  {
+   "src": "Nail plate (foot)",
+   "field": "latin",
+   "value": "Lamina unguis (pedis)",
+   "was": "Lamina unguis (pedites)"
+  },
+  {
+   "src": "Submental triangle",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Anal region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Urogenital region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Epigastric region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Hypogastric region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Umbilical region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Umbilicus",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Presternal region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Philtrum",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Tubercle of upper lip",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Mentolabial sulcus",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Mental region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Oral region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Nasal region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Frontal region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Occipital region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Sacral region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Vertebral region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Posterior region of neck",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Interscapular region",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "????????",
+   "field": "parent",
+   "value": "Cardiac veins",
+   "was": "Coronary sinus"
+  },
+  {
+   "src": "?x",
+   "field": "parent",
+   "value": "Maxillary artery",
+   "was": "Artery of pterygoid canal"
+  },
+  {
+   "src": "Anterior division of retromandibular vein",
+   "field": "latin",
+   "value": "Divisio anterior venae retromandibularis",
+   "was": "Divisio anterior venae mandibularis"
+  },
+  {
+   "src": "Anterior intercavernous sinus",
+   "field": "parent",
+   "value": "Cavernous sinus",
+   "was": "Basilar venous plexus"
+  },
+  {
+   "src": "Posterior intercavernous sinus",
+   "field": "parent",
+   "value": "Cavernous sinus",
+   "was": "Basilar venous plexus"
+  },
+  {
+   "src": "Anterior interventricular artery",
+   "field": "latin",
+   "value": "Ramus interventricularis anterior arteriae coronariae sinistrae",
+   "was": "Arteria interventricularis ant. arteriae coronariae sinistrae"
+  },
+  {
+   "src": "Ascending branch of left colic artery",
+   "field": "latin",
+   "value": "Ramus ascendens arteriae colicae sinistrae",
+   "was": "Ramus ascendens arteriae"
+  },
+  {
+   "src": "Coeliac trunk",
+   "field": "latin",
+   "value": "Truncus coeliacus",
+   "was": "Truncus coeiiacus"
+  },
+  {
+   "src": "External carotid artery",
+   "field": "latin",
+   "value": "Arteria carotis externa",
+   "was": "Carotis externa"
+  },
+  {
+   "src": "Internal carotid artery",
+   "field": "latin",
+   "value": "Arteria carotis interna",
+   "was": "Carotis interna"
+  },
+  {
+   "src": "Left common carotid artery",
+   "field": "latin",
+   "value": "Arteria carotis communis sinistra",
+   "was": "Carotis communis sinistra"
+  },
+  {
+   "src": "Right common carotid artery",
+   "field": "latin",
+   "value": "Arteria carotis communis dextra",
+   "was": "Carotis communis dextra"
+  },
+  {
+   "src": "External pudendal veins",
+   "field": "latin",
+   "value": "Venae pudendae externae",
+   "was": "Venae pudendales extemae"
+  },
+  {
+   "src": "Frontal branch of superficial temporal artery",
+   "field": "latin",
+   "value": "Ramus frontalis arteriae temporalis superficialis",
+   "was": "Ramus fontale arteriae temporalis superficialis"
+  },
+  {
+   "src": "Frontal branches of callosomarginal artery",
+   "field": "latin",
+   "value": "Rami frontales arteriae callosomarginalis",
+   "was": "Rami frontales arteriae callosomarginal"
+  },
+  {
+   "src": "Hepatic veins",
+   "field": "parent",
+   "value": "Inferior vena cava (abdominal part)",
+   "was": "Inferior vena cava (thoracic part)"
+  },
+  {
+   "src": "Inferior pancreaticoduodenal artery",
+   "field": "latin",
+   "value": "Arteria pancreaticoduodenalis inferior",
+   "was": "Arteria pancreaticoduodenalis"
+  },
+  {
+   "src": "Inferior phrenic artery",
+   "field": "side",
+   "value": "R",
+   "was": "mid"
+  },
+  {
+   "src": "Inferior sagittal sinus",
+   "field": "parent",
+   "value": "Straight sinus",
+   "was": "Confluence of sinuses"
+  },
+  {
+   "src": "Inferior thyroid artery",
+   "field": "latin",
+   "value": "Arteria thyroidea inferior",
+   "was": "Arteria thyreoidea inferior arteria thyroidea inferior"
+  },
+  {
+   "src": "Inferior vein of left ventricle (//Posterior '')",
+   "field": "name",
+   "value": "Inferior vein of left ventricle",
+   "was": "Inferior vein of left ventricle (posterior vein of left ventricle)"
+  },
+  {
+   "src": "Lateral circumflex femoral veins",
+   "field": "latin",
+   "value": "Venae circumflexae femoris laterales",
+   "was": "Venae circumflexae lat\u00e9rales"
+  },
+  {
+   "src": "Medial circumflex femoral veins",
+   "field": "latin",
+   "value": "Venae circumflexae femoris mediales",
+   "was": "Venae circumflexae mediales"
+  },
+  {
+   "src": "Lateral occipital artery",
+   "field": "parent",
+   "value": "Posterior cerebral artery",
+   "was": "Medial occipital artery"
+  },
+  {
+   "src": "Lateral plantar veins",
+   "field": "latin",
+   "value": "Venae plantares laterales",
+   "was": "Venae plantares lat\u00e9rales"
+  },
+  {
+   "src": "Lateral sacral veins",
+   "field": "latin",
+   "value": "Venae sacrales laterales",
+   "was": "Venae sacrales lat\u00e9rales"
+  },
+  {
+   "src": "Left renal artery",
+   "field": "latin",
+   "value": "Arteria renalis sinistra",
+   "was": "Arteria renum sinistra"
+  },
+  {
+   "src": "Right renal artery",
+   "field": "latin",
+   "value": "Arteria renalis dextra",
+   "was": "Arteria renum dextra"
+  },
+  {
+   "src": "Medial vein of right lung",
+   "field": "latin",
+   "value": "Vena medialis pulmonis dextri",
+   "was": "Vena medialis pulmonalis dextri"
+  },
+  {
+   "src": "Musculophrenic artery",
+   "field": "latin",
+   "value": "Arteria musculophrenica",
+   "was": "Arteria musculoohrenica"
+  },
+  {
+   "src": "Orbitofrontal branches of anterior cerebral artery",
+   "field": "latin",
+   "value": "Rami orbitofrontales arteriae cerebri anterioris",
+   "was": "Rami orbitofrontales arteriae cerebri anterior"
+  },
+  {
+   "src": "Palmar carpal branch of radial artery",
+   "field": "latin",
+   "value": "Ramus carpalis palmaris arteriae radialis",
+   "was": "Ramus carpeus palmaris arteriae"
+  },
+  {
+   "src": "Parietal branches of middle cerebral artery",
+   "field": "latin",
+   "value": "Rami parietales arteriae cerebri mediae",
+   "was": "Rami pari\u00e9tales arteriae mediae cerebri"
+  },
+  {
+   "src": "Parieto-occipital artery",
+   "field": "latin",
+   "value": "Ramus parietooccipitalis arteriae cerebri posterioris",
+   "was": "Arteria paritooccipitale"
+  },
+  {
+   "src": "Posterior division of internal iliac artery",
+   "field": "latin",
+   "value": "Divisio posterior arteriae iliacae internae",
+   "was": "Divisio posterior arteriae iliacae internaecus"
+  },
+  {
+   "src": "Posterior leaflet of left atrioventricular valve",
+   "field": "parent",
+   "value": "Left atrioventricular valve",
+   "was": "Right atrioventricular valve"
+  },
+  {
+   "src": "Descending branch of lateral circumflex femoral artery",
+   "field": "side",
+   "value": "R",
+   "was": "mid"
+  },
+  {
+   "src": "Middle cardiac vein",
+   "field": "latin",
+   "value": "Vena cardiaca media",
+   "was": "Vena media cordis interventricularis inferior"
+  },
+  {
+   "src": "Septal branches of anterior interventricular artery",
+   "field": "latin",
+   "value": "Rami interventriculares septales rami interventricularis anterioris arteriae coronariae sinistrae",
+   "was": "Rami sept. art. Intervent. ant. sept. arteriae coron. sinis."
+  },
+  {
+   "src": "Posterior lateral nasal branches of sphenopalatine artery.",
+   "field": "latin",
+   "value": "Arteriae nasales posteriores laterales",
+   "was": "Rami nasales lat\u00e9rales posteriores arteriae sphenopalatinae"
+  },
+  {
+   "src": "Recurrent interosseous artery",
+   "field": "parent",
+   "value": "Posterior interosseous artery",
+   "was": "Common interosseous artery"
+  },
+  {
+   "src": "Retromandibular vein",
+   "field": "parent",
+   "value": "Common facial vein",
+   "was": "Anterior division of retromandibular vein"
+  },
+  {
+   "src": "Superior mesenteric artery",
+   "field": "latin",
+   "value": "Arteria mesenterica superior",
+   "was": "Arteria mesenteries superior"
+  },
+  {
+   "src": "Transverse cervical artery",
+   "field": "latin",
+   "value": "Arteria transversa cervicis",
+   "was": "Arteria transversa colli arteria transversa cervicis"
+  },
+  {
+   "src": "Articular capsules of metatarsophalangeal joints",
+   "field": "latin",
+   "value": "Capsulae articulares articulationum metatarsophalangearum",
+   "was": "Capsulae articulareae articulationes glenohumerae"
+  },
+  {
+   "src": "Posterior cruciate ligament",
+   "field": "latin",
+   "value": "Ligamentum cruciatum posterius",
+   "was": "Ligamentum decussatum posterius"
+  },
+  {
+   "src": "Articular capsule of acromioclavicular joint",
+   "field": "latin",
+   "value": "Capsula articularis articulationis acromioclavicularis",
+   "was": "Capsula articularis articularis acromioclavicularis"
+  },
+  {
+   "src": "Articular capsule of glenohumeral joint",
+   "field": "latin",
+   "value": "Capsula articularis articulationis glenohumeralis",
+   "was": "Capsula articularis articulatio glenohumeralis"
+  },
+  {
+   "src": "Articular capsule of superior tibiofibular joint",
+   "field": "latin",
+   "value": "Capsula articularis articulationis tibiofibularis",
+   "was": "Capsula articularis articularis tibiofibularis superior"
+  },
+  {
+   "src": "Articular capsules of distal interphalangeal joints of foot",
+   "field": "latin",
+   "value": "Capsulae articulares articulationum interphalangearum distalium pedis",
+   "was": "Capsulae articulares distali art. interphalangelorum pedis"
+  },
+  {
+   "src": "Articular capsules of distal interphalangeal joints",
+   "field": "latin",
+   "value": "Capsulae articulares articulationum interphalangearum distalium manus",
+   "was": "Capsulae articulareae articulationes interphalangeae distalis"
+  },
+  {
+   "src": "Articular capsules of proximal interphalangeal joints of foot",
+   "field": "latin",
+   "value": "Capsulae articulares articulationum interphalangearum proximalium pedis",
+   "was": "Capsulae articulares art. interphalangelorum prox. pedis"
+  },
+  {
+   "src": "Articular capsules of proximal interphalangeal joints",
+   "field": "latin",
+   "value": "Capsulae articulares articulationum interphalangearum proximalium manus",
+   "was": "Capsulae articulareae art. interphalangeae proximalis"
+  },
+  {
+   "src": "Anterior meniscotibial ligament (Lateral meniscus)",
+   "field": "latin",
+   "value": "Ligamentum meniscotibiale anterius menisci lateralis",
+   "was": "Ligamentum meniscotibiale anterior (Meniscus lateral)"
+  },
+  {
+   "src": "Anterior meniscotibial ligament (Medial meniscus)",
+   "field": "latin",
+   "value": "Ligamentum meniscotibiale anterius menisci medialis",
+   "was": "Ligamentum meniscotibiale anterior (Meniscus medial)"
+  },
+  {
+   "src": "Posterior meniscotibial ligament (Lateral meniscus)",
+   "field": "latin",
+   "value": "Ligamentum meniscotibiale posterius menisci lateralis",
+   "was": "Ligamentum meniscotibiale posterior (Meniscus lateral)"
+  },
+  {
+   "src": "Posterior meniscotibial ligament (Medial meniscus)",
+   "field": "latin",
+   "value": "Ligamentum meniscotibiale posterius menisci medialis",
+   "was": "Ligamentum meniscotibiale posterior (Meniscus medial)"
+  },
+  {
+   "src": "Interclavicular ligament",
+   "field": "side",
+   "value": "",
+   "was": "R"
+  },
+  {
+   "src": "Ulnopisiform ligament",
+   "field": "side",
+   "value": "R",
+   "was": "mid"
+  },
+  {
+   "src": "Intra-articular ligament of head of rib",
+   "field": "side",
+   "value": "L",
+   "was": "mid"
+  },
+  {
+   "src": "Dorsal ulnocarpal ligament",
+   "field": "parent",
+   "value": "Radiocarpal joint",
+   "was": "Intercarpal joints"
+  },
+  {
+   "src": "Radial collateral ligament of wrist joint",
+   "field": "parent",
+   "value": "Radiocarpal joint",
+   "was": "Intercarpal joints"
+  },
+  {
+   "src": "Ulnar collateral ligament of wrist joint",
+   "field": "parent",
+   "value": "Radiocarpal joint",
+   "was": "Intercarpal joints"
+  },
+  {
+   "src": "Sinus of frontal bone",
+   "field": "name",
+   "value": "Frontal sinus",
+   "was": "Sinus of frontal bone"
+  },
+  {
+   "src": "Sinus of frontal bone",
+   "field": "latin",
+   "value": "Sinus frontalis",
+   "was": "Sinus ossis frontalis"
+  },
+  {
+   "src": "Sinus of sphenoid bone",
+   "field": "name",
+   "value": "Sphenoidal sinus",
+   "was": "Sinus of sphenoid bone"
+  },
+  {
+   "src": "Sinus of sphenoid bone",
+   "field": "latin",
+   "value": "Sinus sphenoidalis",
+   "was": "Sinus ossis sphenoidei"
+  },
+  {
+   "src": "Bucinator",
+   "field": "name",
+   "value": "Buccinator",
+   "was": "Bucinator"
+  },
+  {
+   "src": "Scapular spinal part of deltoid muscle",
+   "field": "name",
+   "value": "Spinal part of deltoid muscle",
+   "was": "Scapular spinal part of deltoid muscle"
+  }
+ ],
+ "attachments": {
+  "_doc": "Muscle attachment corrections from the verified anatomist audit (2026-12-20). Keys are attachment source names without the side letter; suffix digits kept. kind = corrected kind; muscles = names the patch belongs to ([] = unlink, patch sits on the wrong bone in the source).",
+  "Ascending part of trapezius muscle.o": {
+   "kind": "insertion",
+   "muscles": [
+    "Descending part of trapezius muscle"
+   ]
+  },
+  "Ascending part of trapezius muscle.e": {
+   "kind": "origin",
+   "muscles": [
+    "Descending part of trapezius muscle"
+   ]
+  },
+  "Descending part of trapezius muscle.o": {
+   "kind": "insertion",
+   "muscles": [
+    "Transverse part of trapezius muscle",
+    "Ascending part of trapezius muscle"
+   ]
+  },
+  "Transverse part of trapezius muscle.o": {
+   "kind": "insertion"
+  },
+  "Pronator teres.o": {
+   "muscles": [
+    "Humeral head of pronator teres"
+   ]
+  },
+  "External abdominal oblique muscle.o4": {
+   "kind": "insertion"
+  },
+  "External abdominal oblique muscle.o5": {
+   "kind": "insertion"
+  },
+  "Extensor carpi ulnaris.o": {
+   "muscles": [
+    "Ulnar head of extensor carpi ulnaris"
+   ]
+  },
+  "Extensor carpi ulnaris.e": {
+   "muscles": []
+  },
+  "Flexor digitorum superficialis.o": {
+   "muscles": [
+    "Radial head of flexor digitorum superficialis"
+   ]
+  },
+  "Erector spinae.o": {
+   "muscles": [
+    "Iliocostalis lumborum muscle",
+    "Longissimus thoracis muscle"
+   ]
+  },
+  "Internal abdominal oblique muscle.o": {
+   "kind": "insertion"
+  },
+  "Internal abdominal oblique muscle.o1": {
+   "kind": "insertion"
+  },
+  "Internal abdominal oblique muscle.o2": {
+   "kind": "insertion"
+  },
+  "Internal abdominal oblique muscle.o4": {
+   "kind": "insertion"
+  },
+  "Lateral head of flexor hallucis brevis.o1": {
+   "muscles": []
+  },
+  "Latissimus dorsi muscle.e": {
+   "kind": "origin"
+  },
+  "Long plantar ligament.o1": {
+   "muscles": []
+  },
+  "Longus capitis muscle.o": {
+   "kind": "insertion"
+  },
+  "Nasalis muscle.o": {
+   "muscles": []
+  },
+  "Adductor pollicis.e": {
+   "kind": "origin",
+   "muscles": [
+    "Oblique head of adductor pollicis"
+   ]
+  },
+  "Adductor pollicis.e1": {
+   "kind": "insertion"
+  },
+  "Obliquus inferior capitis muscle.e": {
+   "kind": "origin"
+  },
+  "Obliquus inferior capitis muscle.o": {
+   "kind": "insertion"
+  },
+  "Obliquus superior capitis muscle.o": {
+   "kind": "insertion"
+  },
+  "Pectoralis minor muscle.o": {
+   "kind": "insertion"
+  },
+  "Pectoralis minor muscle.e": {
+   "kind": "origin"
+  },
+  "Pectoralis minor muscle.e1": {
+   "kind": "origin"
+  },
+  "Pectoralis minor muscle.e2": {
+   "kind": "origin"
+  },
+  "Procerus muscle.o": {
+   "muscles": []
+  },
+  "Rectus abdominis muscle.o": {
+   "kind": "insertion"
+  },
+  "Rectus posterior major capitis muscle.o": {
+   "kind": "insertion"
+  },
+  "Rectus posterior major capitis muscle.e": {
+   "kind": "origin"
+  },
+  "Rectus posterior minor capitis muscle.o": {
+   "kind": "insertion"
+  },
+  "Rectus posterior minor capitis muscle.e": {
+   "kind": "origin"
+  },
+  "Rectus anterior capitis muscle.o": {
+   "kind": "insertion"
+  },
+  "Rectus anterior capitis muscle.e": {
+   "kind": "origin"
+  },
+  "Rectus lateralis capitis muscle.o": {
+   "kind": "insertion"
+  },
+  "Scalenus anterior muscle.o": {
+   "kind": "insertion"
+  },
+  "Scalenus anterior muscle.e": {
+   "kind": "origin"
+  },
+  "Scalenus anterior muscle.e1": {
+   "kind": "origin"
+  },
+  "Scalenus anterior muscle.e2": {
+   "kind": "origin"
+  },
+  "Scalenus medius muscle.o": {
+   "kind": "insertion"
+  },
+  "Scalenus medius muscle.e": {
+   "kind": "origin"
+  },
+  "Scalenus medius muscle.e1": {
+   "kind": "origin"
+  },
+  "Scalenus posterior muscle.e": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.o": {
+   "kind": "insertion"
+  },
+  "Serratus anterior muscle.e": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e1": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e2": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e3": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e4": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e5": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e6": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e7": {
+   "kind": "origin"
+  },
+  "Serratus anterior muscle.e8": {
+   "kind": "origin"
+  },
+  "Short head of biceps femoris.e": {
+   "kind": "origin"
+  },
+  "Subclavius muscle.o": {
+   "kind": "insertion"
+  },
+  "Lateral pterygoid muscle.o": {
+   "muscles": [
+    "Inferior head of lateral pterygoid muscle"
+   ]
+  },
+  "Lateral pterygoid muscle.o1": {
+   "muscles": [
+    "Inferior head of lateral pterygoid muscle"
+   ]
+  },
+  "Thyrohyoid muscle.o": {
+   "kind": "insertion"
+  },
+  "Thyrohyoid muscle.e": {
+   "kind": "origin"
+  }
+ },
+ "new_groups": {
+  "Left atrioventricular valve": {
+   "latin": "Valva atrioventricularis sinistra",
+   "like": "Right atrioventricular valve"
+  }
+ }
+}

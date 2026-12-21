@@ -1,0 +1,10 @@
+# Z-Anatomy download (rebuild instructions in README)
+source/
+# Blender export and intermediates
+build/
+# packaged app
+dist/
+node_modules/
+app/dist/
+.DS_Store
+.claude/settings.local.json
