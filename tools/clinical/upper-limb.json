@@ -1,0 +1,1559 @@
+{
+  "muscles": [
+    {
+      "of": [
+        "Trapezius muscle"
+      ],
+      "origin": "Superior nuchal line, external occipital protuberance, nuchal ligament, spinous processes of C7-T12",
+      "insertion": "Lateral third of clavicle, acromion, spine of scapula",
+      "action": "Elevates, retracts, depresses and upwardly rotates scapula",
+      "nerve": [
+        {
+          "name": "Accessory nerve (CN XI)",
+          "link": "Accessory nerve (XI)"
+        }
+      ],
+      "clinical": "Test by shrugging against resistance. Accessory nerve injury in the posterior triangle (e.g. lymph node biopsy) causes a drooping shoulder and difficulty abducting above 90 degrees."
+    },
+    {
+      "of": [
+        "Descending part of trapezius muscle"
+      ],
+      "origin": "Superior nuchal line, external occipital protuberance, nuchal ligament",
+      "insertion": "Lateral third of clavicle",
+      "action": "Elevates scapula; upwardly rotates scapula with ascending part",
+      "nerve": [
+        {
+          "name": "Accessory nerve (CN XI)",
+          "link": "Accessory nerve (XI)"
+        }
+      ],
+      "clinical": "Tested by shrugging the shoulder against resistance."
+    },
+    {
+      "of": [
+        "Transverse part of trapezius muscle"
+      ],
+      "origin": "Spinous processes and supraspinous ligaments around C7-T3",
+      "insertion": "Acromion and spine of scapula",
+      "action": "Retracts scapula",
+      "nerve": [
+        {
+          "name": "Accessory nerve (CN XI)",
+          "link": "Accessory nerve (XI)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Ascending part of trapezius muscle"
+      ],
+      "origin": "Lower thoracic spinous processes to T12",
+      "insertion": "Medial end of spine of scapula",
+      "action": "Depresses scapula; upwardly rotates scapula with descending part",
+      "nerve": [
+        {
+          "name": "Accessory nerve (CN XI)",
+          "link": "Accessory nerve (XI)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Latissimus dorsi muscle"
+      ],
+      "origin": "Spinous processes of T7-T12, thoracolumbar fascia, iliac crest, lower 3-4 ribs",
+      "insertion": "Floor of intertubercular sulcus of humerus",
+      "action": "Extends, adducts and medially rotates humerus; pulls trunk up toward arms in climbing",
+      "nerve": [
+        {
+          "name": "Thoracodorsal nerve",
+          "roots": "C6, C7, C8",
+          "link": "Thoracodorsal nerve"
+        }
+      ],
+      "clinical": "Weakness impairs pull-ups and pushing up from a chair or on crutches. Common source of muscle flaps, e.g. breast reconstruction."
+    },
+    {
+      "of": [
+        "Levator scapulae"
+      ],
+      "origin": "Transverse processes of C1-C4",
+      "insertion": "Medial border of scapula above root of spine, including superior angle",
+      "action": "Elevates scapula; tilts glenoid cavity inferiorly",
+      "nerve": [
+        {
+          "name": "Dorsal scapular nerve",
+          "roots": "C5",
+          "link": "Dorsal scapular nerve"
+        },
+        {
+          "name": "Cervical nerves",
+          "roots": "C3, C4",
+          "link": "Cervical nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Rhomboid major muscle"
+      ],
+      "origin": "Spinous processes of T2-T5",
+      "insertion": "Medial border of scapula from spine to inferior angle",
+      "action": "Retracts scapula; rotates glenoid cavity inferiorly; fixes scapula to thoracic wall",
+      "nerve": [
+        {
+          "name": "Dorsal scapular nerve",
+          "roots": "C4, C5",
+          "link": "Dorsal scapular nerve"
+        }
+      ],
+      "clinical": "Test by squeezing the shoulder blades together. With denervation, the scapula sits farther from the midline."
+    },
+    {
+      "of": [
+        "Rhomboid minor muscle"
+      ],
+      "origin": "Nuchal ligament and spinous processes of C7-T1",
+      "insertion": "Medial border of scapula at root of spine",
+      "action": "Retracts scapula; rotates glenoid cavity inferiorly; fixes scapula to thoracic wall",
+      "nerve": [
+        {
+          "name": "Dorsal scapular nerve",
+          "roots": "C4, C5",
+          "link": "Dorsal scapular nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Serratus anterior muscle"
+      ],
+      "origin": "Lateral surfaces of ribs 1-8",
+      "insertion": "Anterior surface of medial border of scapula",
+      "action": "Protracts scapula and holds it against thoracic wall; upwardly rotates scapula",
+      "nerve": [
+        {
+          "name": "Long thoracic nerve",
+          "roots": "C5, C6, C7",
+          "link": "Long thoracic nerve"
+        }
+      ],
+      "clinical": "Paralysis causes medial winging, seen when pushing against a wall, and loss of abduction above 90 degrees."
+    },
+    {
+      "of": [
+        "Pectoralis major muscle"
+      ],
+      "origin": "Medial half of clavicle; sternum, costal cartilages 1-6, external oblique aponeurosis",
+      "insertion": "Lateral lip of intertubercular sulcus of humerus",
+      "action": "Adducts and medially rotates humerus; clavicular head flexes; sternocostal head extends from flexed position",
+      "nerve": [
+        {
+          "name": "Lateral pectoral nerve",
+          "roots": "C5, C6, C7",
+          "link": "Lateral pectoral nerve"
+        },
+        {
+          "name": "Medial pectoral nerve",
+          "roots": "C8, T1",
+          "link": "Medial pectoral nerve"
+        }
+      ],
+      "clinical": "Tendon ruptures classically during bench press, with loss of the anterior axillary fold. Congenital absence occurs in Poland syndrome."
+    },
+    {
+      "of": [
+        "Clavicular head of pectoralis major muscle"
+      ],
+      "origin": "Anterior surface of medial half of clavicle",
+      "insertion": "Lateral lip of intertubercular sulcus of humerus",
+      "action": "Flexes, adducts and medially rotates humerus",
+      "nerve": [
+        {
+          "name": "Lateral pectoral nerve",
+          "roots": "C5, C6",
+          "link": "Lateral pectoral nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Sternocostal head of pectoralis major muscle"
+      ],
+      "origin": "Anterior surface of sternum and costal cartilages 1-6",
+      "insertion": "Lateral lip of intertubercular sulcus of humerus",
+      "action": "Adducts and medially rotates humerus; extends it from flexed position",
+      "nerve": [
+        {
+          "name": "Lateral pectoral nerve",
+          "roots": "C7",
+          "link": "Lateral pectoral nerve"
+        },
+        {
+          "name": "Medial pectoral nerve",
+          "roots": "C8, T1",
+          "link": "Medial pectoral nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Abdominal part of pectoralis major muscle"
+      ],
+      "origin": "Aponeurosis of external oblique",
+      "insertion": "Lateral lip of intertubercular sulcus of humerus",
+      "action": "Adducts and medially rotates humerus; extends it from flexed position",
+      "nerve": [
+        {
+          "name": "Lateral pectoral nerve",
+          "roots": "C7",
+          "link": "Lateral pectoral nerve"
+        },
+        {
+          "name": "Medial pectoral nerve",
+          "roots": "C8, T1",
+          "link": "Medial pectoral nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Pectoralis minor muscle"
+      ],
+      "origin": "Ribs 3-5 near costal cartilages",
+      "insertion": "Coracoid process of scapula",
+      "action": "Draws scapula anteriorly and inferiorly against thoracic wall",
+      "nerve": [
+        {
+          "name": "Medial pectoral nerve",
+          "roots": "C8, T1",
+          "link": "Medial pectoral nerve"
+        }
+      ],
+      "clinical": "Landmark dividing the axillary artery into three parts. The neurovascular bundle can be compressed beneath its tendon in hyperabduction."
+    },
+    {
+      "of": [
+        "Subclavius muscle"
+      ],
+      "origin": "Junction of rib 1 and its costal cartilage",
+      "insertion": "Inferior surface of middle third of clavicle",
+      "action": "Anchors and depresses clavicle",
+      "nerve": [
+        {
+          "name": "Nerve to subclavius",
+          "roots": "C5, C6",
+          "link": "Subclavian nerve"
+        }
+      ],
+      "clinical": "Cushions the subclavian vessels and brachial plexus from a fractured clavicle."
+    },
+    {
+      "of": [
+        "Deltoid muscle"
+      ],
+      "origin": "Lateral third of clavicle, acromion, spine of scapula",
+      "insertion": "Deltoid tuberosity of humerus",
+      "action": "Abducts arm beyond first 15 degrees; anterior part flexes and medially rotates; posterior part extends and laterally rotates",
+      "nerve": [
+        {
+          "name": "Axillary nerve",
+          "roots": "C5, C6",
+          "link": "Axillary nerve"
+        }
+      ],
+      "clinical": "Wasting flattens the shoulder contour after axillary nerve injury. Common site for intramuscular injection."
+    },
+    {
+      "of": [
+        "Clavicular part of deltoid muscle"
+      ],
+      "origin": "Lateral third of clavicle",
+      "insertion": "Deltoid tuberosity of humerus",
+      "action": "Flexes and medially rotates arm",
+      "nerve": [
+        {
+          "name": "Axillary nerve",
+          "roots": "C5, C6",
+          "link": "Axillary nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Acromial part of deltoid muscle"
+      ],
+      "origin": "Lateral margin and superior surface of acromion",
+      "insertion": "Deltoid tuberosity of humerus",
+      "action": "Abducts arm beyond first 15 degrees",
+      "nerve": [
+        {
+          "name": "Axillary nerve",
+          "roots": "C5, C6",
+          "link": "Axillary nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Spinal part of deltoid muscle"
+      ],
+      "origin": "Spine of scapula",
+      "insertion": "Deltoid tuberosity of humerus",
+      "action": "Extends and laterally rotates arm",
+      "nerve": [
+        {
+          "name": "Axillary nerve",
+          "roots": "C5, C6",
+          "link": "Axillary nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Supraspinatus muscle"
+      ],
+      "origin": "Supraspinous fossa of scapula",
+      "insertion": "Superior facet of greater tubercle of humerus",
+      "action": "Initiates abduction (first 15 degrees) and assists deltoid; stabilizes humeral head",
+      "nerve": [
+        {
+          "name": "Suprascapular nerve",
+          "roots": "C5, C6",
+          "link": "Suprascapular nerve"
+        }
+      ],
+      "clinical": "Most commonly torn rotator cuff tendon, often after subacromial impingement. Tests: empty can (Jobe) and drop arm."
+    },
+    {
+      "of": [
+        "Infraspinatus muscle"
+      ],
+      "origin": "Infraspinous fossa of scapula",
+      "insertion": "Middle facet of greater tubercle of humerus",
+      "action": "Laterally rotates arm; stabilizes humeral head",
+      "nerve": [
+        {
+          "name": "Suprascapular nerve",
+          "roots": "C5, C6",
+          "link": "Suprascapular nerve"
+        }
+      ],
+      "clinical": "Tested by resisted external rotation with the elbow at the side. Isolated wasting suggests nerve compression at the spinoglenoid notch."
+    },
+    {
+      "of": [
+        "Teres minor muscle"
+      ],
+      "origin": "Middle part of lateral border of scapula",
+      "insertion": "Inferior facet of greater tubercle of humerus",
+      "action": "Laterally rotates arm; stabilizes humeral head",
+      "nerve": [
+        {
+          "name": "Axillary nerve",
+          "roots": "C5, C6",
+          "link": "Axillary nerve"
+        }
+      ],
+      "clinical": "The rotator cuff muscle supplied by the axillary nerve. Hornblower sign suggests a tear."
+    },
+    {
+      "of": [
+        "Subscapularis muscle"
+      ],
+      "origin": "Subscapular fossa",
+      "insertion": "Lesser tubercle of humerus",
+      "action": "Medially rotates and adducts arm; stabilizes humeral head",
+      "nerve": [
+        {
+          "name": "Upper subscapular nerve",
+          "roots": "C5, C6",
+          "link": "Superior subscapular nerve"
+        },
+        {
+          "name": "Lower subscapular nerve",
+          "roots": "C5, C6",
+          "link": "Inferior subscapular nerve"
+        }
+      ],
+      "clinical": "Only rotator cuff muscle that inserts on the lesser tubercle. Tests: lift-off and belly press."
+    },
+    {
+      "of": [
+        "Teres major muscle"
+      ],
+      "origin": "Posterior surface of inferior angle of scapula",
+      "insertion": "Medial lip of intertubercular sulcus of humerus",
+      "action": "Adducts and medially rotates arm; assists extension",
+      "nerve": [
+        {
+          "name": "Lower subscapular nerve",
+          "roots": "C5, C6",
+          "link": "Inferior subscapular nerve"
+        }
+      ],
+      "clinical": "Not a rotator cuff muscle. Its lower border marks where the axillary artery becomes the brachial artery."
+    },
+    {
+      "of": [
+        "Biceps brachii muscle"
+      ],
+      "origin": "Long head: supraglenoid tubercle; short head: coracoid process",
+      "insertion": "Radial tuberosity and bicipital aponeurosis",
+      "action": "Supinates forearm; flexes elbow, most strongly when supinated; weakly flexes shoulder",
+      "nerve": [
+        {
+          "name": "Musculocutaneous nerve",
+          "roots": "C5, C6",
+          "link": "Musculocutaneous nerve"
+        }
+      ],
+      "clinical": "Biceps reflex tests C5-C6. Rupture of the long head tendon gives the Popeye deformity; Speed and Yergason tests assess tendinopathy."
+    },
+    {
+      "of": [
+        "Long head of biceps brachii"
+      ],
+      "origin": "Supraglenoid tubercle of scapula",
+      "insertion": "Radial tuberosity and bicipital aponeurosis",
+      "action": "Supinates forearm; flexes elbow; weakly flexes shoulder",
+      "nerve": [
+        {
+          "name": "Musculocutaneous nerve",
+          "roots": "C5, C6",
+          "link": "Musculocutaneous nerve"
+        }
+      ],
+      "clinical": "Tendon runs in the intertubercular sulcus. Rupture gives the Popeye deformity."
+    },
+    {
+      "of": [
+        "Short head of biceps brachii"
+      ],
+      "origin": "Tip of coracoid process of scapula",
+      "insertion": "Radial tuberosity and bicipital aponeurosis",
+      "action": "Supinates forearm; flexes elbow; weakly flexes shoulder",
+      "nerve": [
+        {
+          "name": "Musculocutaneous nerve",
+          "roots": "C5, C6",
+          "link": "Musculocutaneous nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Brachialis muscle"
+      ],
+      "origin": "Distal half of anterior surface of humerus",
+      "insertion": "Coronoid process and tuberosity of ulna",
+      "action": "Flexes elbow in all forearm positions",
+      "nerve": [
+        {
+          "name": "Musculocutaneous nerve",
+          "roots": "C5, C6",
+          "link": "Musculocutaneous nerve"
+        },
+        {
+          "name": "Radial nerve (small lateral part)",
+          "roots": "C7",
+          "link": "Radial nerve"
+        }
+      ],
+      "clinical": "Main flexor of the elbow."
+    },
+    {
+      "of": [
+        "Coracobrachialis muscle"
+      ],
+      "origin": "Tip of coracoid process of scapula",
+      "insertion": "Middle third of medial surface of humerus",
+      "action": "Flexes and adducts arm",
+      "nerve": [
+        {
+          "name": "Musculocutaneous nerve",
+          "roots": "C5, C6, C7",
+          "link": "Musculocutaneous nerve"
+        }
+      ],
+      "clinical": "Pierced by the musculocutaneous nerve."
+    },
+    {
+      "of": [
+        "Triceps brachii muscle"
+      ],
+      "origin": "Long head: infraglenoid tubercle; lateral and medial heads: posterior humerus above and below radial groove",
+      "insertion": "Olecranon of ulna",
+      "action": "Extends elbow; long head also extends and adducts arm",
+      "nerve": [
+        {
+          "name": "Radial nerve",
+          "roots": "C6, C7, C8",
+          "link": "Radial nerve"
+        }
+      ],
+      "clinical": "Triceps reflex tests C7 (C6-C8). Usually spared when the radial nerve is injured in the radial groove."
+    },
+    {
+      "of": [
+        "Long head of triceps brachii"
+      ],
+      "origin": "Infraglenoid tubercle of scapula",
+      "insertion": "Olecranon of ulna",
+      "action": "Extends elbow; extends and adducts arm",
+      "nerve": [
+        {
+          "name": "Radial nerve",
+          "roots": "C6, C7, C8",
+          "link": "Radial nerve"
+        }
+      ],
+      "clinical": "Separates the quadrangular space (axillary nerve) from the triangular space."
+    },
+    {
+      "of": [
+        "Lateral head of triceps brachii"
+      ],
+      "origin": "Posterior humerus above radial groove",
+      "insertion": "Olecranon of ulna",
+      "action": "Extends elbow; strongest against resistance",
+      "nerve": [
+        {
+          "name": "Radial nerve",
+          "roots": "C6, C7, C8",
+          "link": "Radial nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Medial head of triceps brachii"
+      ],
+      "origin": "Posterior humerus below radial groove",
+      "insertion": "Olecranon of ulna",
+      "action": "Extends elbow; active in all extension",
+      "nerve": [
+        {
+          "name": "Radial nerve",
+          "roots": "C6, C7, C8",
+          "link": "Radial nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Anconeus muscle"
+      ],
+      "origin": "Lateral epicondyle of humerus",
+      "insertion": "Lateral surface of olecranon and upper posterior ulna",
+      "action": "Assists elbow extension; stabilizes elbow; abducts ulna during pronation",
+      "nerve": [
+        {
+          "name": "Radial nerve",
+          "roots": "C7, C8",
+          "link": "Radial nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Humeral head of pronator teres"
+      ],
+      "origin": "Medial epicondyle of humerus (common flexor origin) and adjacent supracondylar ridge",
+      "insertion": "Middle of lateral surface of radius",
+      "action": "Pronates forearm; flexes elbow",
+      "nerve": [
+        {
+          "name": "Median nerve",
+          "roots": "C6, C7",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Median nerve passes between the two heads and may be compressed here (pronator syndrome)."
+    },
+    {
+      "of": [
+        "Ulnar head of pronator teres"
+      ],
+      "origin": "Coronoid process of ulna",
+      "insertion": "Middle of lateral surface of radius",
+      "action": "Pronates forearm",
+      "nerve": [
+        {
+          "name": "Median nerve",
+          "roots": "C6, C7",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Median nerve passes between the two heads and may be compressed here (pronator syndrome)."
+    },
+    {
+      "of": [
+        "Flexor carpi radialis"
+      ],
+      "origin": "Medial epicondyle of humerus (common flexor origin)",
+      "insertion": "Base of 2nd metacarpal",
+      "action": "Flexes and abducts wrist",
+      "nerve": [
+        {
+          "name": "Median nerve",
+          "roots": "C6, C7",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Radial pulse is felt just lateral to its tendon. Common flexor origin is the site of golfer's elbow (medial epicondylitis)."
+    },
+    {
+      "of": [
+        "Palmaris longus muscle"
+      ],
+      "origin": "Medial epicondyle of humerus (common flexor origin)",
+      "insertion": "Flexor retinaculum and palmar aponeurosis",
+      "action": "Flexes wrist; tenses palmar aponeurosis",
+      "nerve": [
+        {
+          "name": "Median nerve",
+          "roots": "C7, C8",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Absent in about 15% of people. Its tendon is a common graft and a landmark for the median nerve at the wrist."
+    },
+    {
+      "of": [
+        "Humeral head of flexor carpi ulnaris"
+      ],
+      "origin": "Medial epicondyle of humerus (common flexor origin)",
+      "insertion": "Pisiform, hook of hamate, base of 5th metacarpal",
+      "action": "Flexes and adducts wrist",
+      "nerve": [
+        {
+          "name": "Ulnar nerve",
+          "roots": "C7, C8, T1",
+          "link": "Ulnar nerve"
+        }
+      ],
+      "clinical": "Ulnar nerve enters the forearm between the two heads, a site of cubital tunnel compression."
+    },
+    {
+      "of": [
+        "Ulnar head of flexor carpi ulnaris"
+      ],
+      "origin": "Olecranon and posterior border of ulna",
+      "insertion": "Pisiform, hook of hamate, base of 5th metacarpal",
+      "action": "Flexes and adducts wrist",
+      "nerve": [
+        {
+          "name": "Ulnar nerve",
+          "roots": "C7, C8, T1",
+          "link": "Ulnar nerve"
+        }
+      ],
+      "clinical": "Ulnar nerve enters the forearm between the two heads, a site of cubital tunnel compression."
+    },
+    {
+      "of": [
+        "Humero-ulnar head of flexor digitorum superficialis"
+      ],
+      "origin": "Medial epicondyle of humerus (common flexor origin) and coronoid process of ulna",
+      "insertion": "Sides of middle phalanges of digits 2-5",
+      "action": "Flexes PIP joints of digits 2-5; assists MCP and wrist flexion",
+      "nerve": [
+        {
+          "name": "Median nerve",
+          "roots": "C7, C8, T1",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Tested by flexing one finger at the PIP joint while the others are held extended."
+    },
+    {
+      "of": [
+        "Radial head of flexor digitorum superficialis"
+      ],
+      "origin": "Upper half of anterior border of radius",
+      "insertion": "Sides of middle phalanges of digits 2-5",
+      "action": "Flexes PIP joints of digits 2-5; assists MCP and wrist flexion",
+      "nerve": [
+        {
+          "name": "Median nerve",
+          "roots": "C7, C8, T1",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Tested by flexing one finger at the PIP joint while the others are held extended."
+    },
+    {
+      "of": [
+        "Flexor digitorum profundus"
+      ],
+      "origin": "Upper three quarters of medial and anterior ulna; interosseous membrane",
+      "insertion": "Palmar bases of distal phalanges of digits 2-5",
+      "action": "Flexes DIP joints of digits 2-5; assists PIP, MCP and wrist flexion",
+      "nerve": [
+        {
+          "name": "Anterior interosseous nerve (lateral half)",
+          "roots": "C8, T1",
+          "link": "Anterior interosseous nerve of forearm"
+        },
+        {
+          "name": "Ulnar nerve (medial half)",
+          "roots": "C8, T1",
+          "link": "Ulnar nerve"
+        }
+      ],
+      "clinical": "Only flexor of the DIP joints. Avulsion of its tendon is jersey finger, most often the ring finger."
+    },
+    {
+      "of": [
+        "Flexor pollicis longus"
+      ],
+      "origin": "Anterior surface of radius and interosseous membrane",
+      "insertion": "Palmar base of distal phalanx of thumb",
+      "action": "Flexes IP joint of thumb; assists MCP flexion",
+      "nerve": [
+        {
+          "name": "Anterior interosseous nerve",
+          "roots": "C8, T1",
+          "link": "Anterior interosseous nerve of forearm"
+        }
+      ],
+      "clinical": "Weakness with index FDP loss prevents making an OK sign (anterior interosseous nerve lesion)."
+    },
+    {
+      "of": [
+        "Pronator quadratus"
+      ],
+      "origin": "Distal quarter of anterior ulna",
+      "insertion": "Distal quarter of anterior radius",
+      "action": "Pronates forearm; binds radius and ulna together",
+      "nerve": [
+        {
+          "name": "Anterior interosseous nerve",
+          "roots": "C8, T1",
+          "link": "Anterior interosseous nerve of forearm"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Brachioradialis muscle"
+      ],
+      "origin": "Upper two thirds of lateral supracondylar ridge of humerus",
+      "insertion": "Lateral surface of distal radius, just above styloid process",
+      "action": "Flexes elbow, most effectively in mid-pronation",
+      "nerve": [
+        {
+          "name": "Radial nerve",
+          "roots": "C5, C6",
+          "link": "Radial nerve"
+        }
+      ],
+      "clinical": "Brachioradialis reflex tests C5-C6. An elbow flexor supplied by the nerve of the extensors."
+    },
+    {
+      "of": [
+        "Extensor carpi radialis longus"
+      ],
+      "origin": "Lateral supracondylar ridge of humerus",
+      "insertion": "Dorsal base of 2nd metacarpal",
+      "action": "Extends and abducts wrist",
+      "nerve": [
+        {
+          "name": "Radial nerve",
+          "roots": "C6, C7",
+          "link": "Radial nerve"
+        }
+      ],
+      "clinical": "Spared in posterior interosseous nerve palsy, so wrist extension persists but deviates radially."
+    },
+    {
+      "of": [
+        "Extensor carpi radialis brevis"
+      ],
+      "origin": "Lateral epicondyle of humerus (common extensor origin)",
+      "insertion": "Dorsal base of 3rd metacarpal",
+      "action": "Extends and abducts wrist",
+      "nerve": [
+        {
+          "name": "Deep branch of radial nerve",
+          "roots": "C7, C8",
+          "link": "Deep branch of radial nerve"
+        }
+      ],
+      "clinical": "Tendon most often involved in tennis elbow (lateral epicondylitis)."
+    },
+    {
+      "of": [
+        "Extensor digitorum"
+      ],
+      "origin": "Lateral epicondyle of humerus (common extensor origin)",
+      "insertion": "Extensor expansions of digits 2-5, reaching middle and distal phalanges",
+      "action": "Extends digits 2-5, mainly at MCP joints; assists wrist extension",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ],
+      "clinical": "Rupture or avulsion of the terminal extensor tendon at the DIP joint causes mallet finger."
+    },
+    {
+      "of": [
+        "Extensor digiti minimi"
+      ],
+      "origin": "Lateral epicondyle of humerus (common extensor origin)",
+      "insertion": "Extensor expansion of 5th digit",
+      "action": "Extends 5th digit; assists wrist extension",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Humeral head of extensor carpi ulnaris"
+      ],
+      "origin": "Lateral epicondyle of humerus (common extensor origin)",
+      "insertion": "Dorsal base of 5th metacarpal",
+      "action": "Extends and adducts wrist",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Ulnar head of extensor carpi ulnaris"
+      ],
+      "origin": "Posterior border of ulna",
+      "insertion": "Dorsal base of 5th metacarpal",
+      "action": "Extends and adducts wrist",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Supinator"
+      ],
+      "origin": "Lateral epicondyle of humerus, radial collateral and annular ligaments, supinator crest of ulna",
+      "insertion": "Lateral, posterior and anterior surfaces of proximal third of radius",
+      "action": "Supinates forearm",
+      "nerve": [
+        {
+          "name": "Deep branch of radial nerve",
+          "roots": "C7, C8",
+          "link": "Deep branch of radial nerve"
+        }
+      ],
+      "clinical": "Deep branch of the radial nerve can be compressed as it enters under the arcade of Frohse."
+    },
+    {
+      "of": [
+        "Abductor pollicis longus"
+      ],
+      "origin": "Posterior surfaces of ulna and radius, interosseous membrane",
+      "insertion": "Base of 1st metacarpal",
+      "action": "Abducts and extends thumb at CMC joint",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ],
+      "clinical": "With extensor pollicis brevis, inflamed in De Quervain tenosynovitis (Finkelstein test)."
+    },
+    {
+      "of": [
+        "Extensor pollicis brevis"
+      ],
+      "origin": "Posterior surface of radius and interosseous membrane",
+      "insertion": "Dorsal base of proximal phalanx of thumb",
+      "action": "Extends thumb at MCP and CMC joints",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ],
+      "clinical": "Forms the anterior border of the anatomical snuffbox with abductor pollicis longus."
+    },
+    {
+      "of": [
+        "Extensor pollicis longus"
+      ],
+      "origin": "Posterior surface of middle third of ulna and interosseous membrane",
+      "insertion": "Dorsal base of distal phalanx of thumb",
+      "action": "Extends thumb at IP, MCP and CMC joints",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ],
+      "clinical": "Forms the posterior border of the anatomical snuffbox. Its tendon may rupture after distal radius fracture."
+    },
+    {
+      "of": [
+        "Extensor indicis"
+      ],
+      "origin": "Posterior surface of distal third of ulna and interosseous membrane",
+      "insertion": "Extensor expansion of 2nd digit",
+      "action": "Extends index finger independently; assists wrist extension",
+      "nerve": [
+        {
+          "name": "Posterior interosseous nerve",
+          "roots": "C7, C8",
+          "link": "Posterior interosseous nerve of forearm"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Abductor pollicis brevis"
+      ],
+      "origin": "Flexor retinaculum, tubercles of scaphoid and trapezium",
+      "insertion": "Lateral side of base of proximal phalanx of thumb",
+      "action": "Abducts thumb",
+      "nerve": [
+        {
+          "name": "Recurrent branch of median nerve",
+          "roots": "C8, T1",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Best test of median motor function in the hand; weak and wasted in advanced carpal tunnel syndrome."
+    },
+    {
+      "of": [
+        "Superficial head of flexor pollicis brevis"
+      ],
+      "origin": "Flexor retinaculum and tubercle of trapezium",
+      "insertion": "Lateral side of base of proximal phalanx of thumb",
+      "action": "Flexes MCP joint of thumb",
+      "nerve": [
+        {
+          "name": "Recurrent branch of median nerve",
+          "roots": "C8, T1",
+          "link": "Median nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Deep head of flexor pollicis brevis"
+      ],
+      "origin": "Trapezoid and capitate",
+      "insertion": "Lateral side of base of proximal phalanx of thumb",
+      "action": "Flexes MCP joint of thumb",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Opponens pollicis muscle"
+      ],
+      "origin": "Flexor retinaculum and tubercle of trapezium",
+      "insertion": "Lateral side of 1st metacarpal",
+      "action": "Opposes thumb by flexing and medially rotating 1st metacarpal",
+      "nerve": [
+        {
+          "name": "Recurrent branch of median nerve",
+          "roots": "C8, T1",
+          "link": "Median nerve"
+        }
+      ],
+      "clinical": "Loss of opposition with thenar wasting gives the ape hand of median nerve injury."
+    },
+    {
+      "of": [
+        "Oblique head of adductor pollicis"
+      ],
+      "origin": "Bases of 2nd and 3rd metacarpals, capitate and adjacent carpals",
+      "insertion": "Medial side of base of proximal phalanx of thumb",
+      "action": "Adducts thumb",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ],
+      "clinical": "Weakness gives a positive Froment sign: the thumb IP joint flexes (flexor pollicis longus) when pinching paper."
+    },
+    {
+      "of": [
+        "Transverse head of adductor pollicis"
+      ],
+      "origin": "Anterior surface of shaft of 3rd metacarpal",
+      "insertion": "Medial side of base of proximal phalanx of thumb",
+      "action": "Adducts thumb",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ],
+      "clinical": "Weakness gives a positive Froment sign: the thumb IP joint flexes (flexor pollicis longus) when pinching paper."
+    },
+    {
+      "of": [
+        "Abductor digiti minimi of hand"
+      ],
+      "origin": "Pisiform",
+      "insertion": "Medial side of base of proximal phalanx of 5th digit",
+      "action": "Abducts 5th digit; assists MCP flexion",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Flexor digiti minimi of hand"
+      ],
+      "origin": "Hook of hamate and flexor retinaculum",
+      "insertion": "Medial side of base of proximal phalanx of 5th digit",
+      "action": "Flexes MCP joint of 5th digit",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Opponens digiti minimi muscle of hand"
+      ],
+      "origin": "Hook of hamate and flexor retinaculum",
+      "insertion": "Medial border of 5th metacarpal",
+      "action": "Draws 5th metacarpal anteriorly and rotates it, opposing 5th digit to thumb",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Lumbrical muscles of hand"
+      ],
+      "origin": "Tendons of flexor digitorum profundus",
+      "insertion": "Lateral sides of extensor expansions of digits 2-5",
+      "action": "Flex MCP joints and extend IP joints of digits 2-5",
+      "nerve": [
+        {
+          "name": "Median nerve (lateral two)",
+          "roots": "C8, T1",
+          "link": "Median nerve"
+        },
+        {
+          "name": "Deep branch of ulnar nerve (medial two)",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ],
+      "clinical": "Loss of the medial two, together with the interossei, causes clawing of digits 4 and 5 in ulnar nerve injury."
+    },
+    {
+      "of": [
+        "Dorsal interossei muscles of hand"
+      ],
+      "origin": "Adjacent sides of two metacarpals",
+      "insertion": "Bases of proximal phalanges and extensor expansions of digits 2-4",
+      "action": "Abduct digits 2-4 from midline of 3rd digit; assist MCP flexion and IP extension",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ],
+      "clinical": "DAB: dorsal abduct. Test by spreading the fingers against resistance; wasting shows first in the 1st web space."
+    },
+    {
+      "of": [
+        "Palmar interossei muscles"
+      ],
+      "origin": "Palmar surfaces of 2nd, 4th and 5th metacarpals",
+      "insertion": "Bases of proximal phalanges and extensor expansions of digits 2, 4 and 5",
+      "action": "Adduct digits 2, 4 and 5 toward 3rd digit; assist MCP flexion and IP extension",
+      "nerve": [
+        {
+          "name": "Deep branch of ulnar nerve",
+          "roots": "C8, T1",
+          "link": "Deep branch of ulnar nerve"
+        }
+      ],
+      "clinical": "PAD: palmar adduct. Test by gripping a card between extended fingers."
+    }
+  ],
+  "nerves": [
+    {
+      "of": [
+        "Brachial plexus"
+      ],
+      "roots": "C5-T1",
+      "motor": "All upper limb muscles except trapezius; also serratus anterior, rhomboids, pectorals and latissimus dorsi",
+      "sensory": "Most of upper limb, except skin over the shoulder (supraclavicular nerves) and upper medial arm (intercostobrachial nerve)",
+      "injury": "Upper lesion (C5-C6): Erb palsy. Lower lesion (C8-T1): Klumpke palsy. Horner syndrome suggests T1 root avulsion."
+    },
+    {
+      "of": [
+        "Roots of brachial plexus"
+      ],
+      "branchOf": "Brachial plexus",
+      "roots": "C5-T1",
+      "motor": "Direct branches: dorsal scapular nerve (rhomboids, levator scapulae) and long thoracic nerve (serratus anterior)",
+      "injury": "Roots emerge between anterior and middle scalenes. Winged scapula or rhomboid weakness points to a root-level lesion rather than a trunk lesion."
+    },
+    {
+      "of": [
+        "Superior trunk of brachial plexus"
+      ],
+      "branchOf": "Roots of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Direct branches: suprascapular nerve and nerve to subclavius; C5-C6 fibers reach deltoid, biceps, brachialis and rotator cuff",
+      "sensory": "C5-C6 dermatomes: lateral arm, forearm and thumb",
+      "injury": "Erb palsy from forced separation of neck and shoulder (birth traction, fall on shoulder): arm adducted and medially rotated, elbow extended, forearm pronated (waiter's tip)."
+    },
+    {
+      "of": [
+        "Middle trunk of brachial plexus"
+      ],
+      "branchOf": "Roots of brachial plexus",
+      "roots": "C7",
+      "motor": "C7 fibers to triceps, wrist flexors and extensors, and finger extensors",
+      "sensory": "C7 dermatome: middle finger",
+      "injury": "Isolated lesions are rare; weak elbow and finger extension with reduced triceps reflex."
+    },
+    {
+      "of": [
+        "Inferior trunk of brachial plexus"
+      ],
+      "branchOf": "Roots of brachial plexus",
+      "roots": "C8, T1",
+      "motor": "C8-T1 fibers to intrinsic hand muscles and long finger flexors",
+      "sensory": "C8-T1 dermatomes: medial hand, forearm and arm",
+      "injury": "Klumpke palsy from upward traction on arm (birth, grabbing a branch in a fall): intrinsic hand weakness and claw hand, sometimes Horner syndrome. Also compressed by cervical rib or Pancoast tumor."
+    },
+    {
+      "of": [
+        "Anterior division of superior trunk of brachial plexus"
+      ],
+      "branchOf": "Superior trunk of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Joins the lateral cord; fibers to flexor muscles"
+    },
+    {
+      "of": [
+        "Anterior division of middle trunk of brachial plexus"
+      ],
+      "branchOf": "Middle trunk of brachial plexus",
+      "roots": "C7",
+      "motor": "Joins the lateral cord; fibers to flexor muscles"
+    },
+    {
+      "of": [
+        "Anterior division of inferior trunk of brachial plexus"
+      ],
+      "branchOf": "Inferior trunk of brachial plexus",
+      "roots": "C8, T1",
+      "motor": "Continues as the medial cord; fibers to flexor and intrinsic hand muscles"
+    },
+    {
+      "of": [
+        "Posterior division of superior trunk of brachial plexus"
+      ],
+      "branchOf": "Superior trunk of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Joins the posterior cord; fibers to extensor muscles"
+    },
+    {
+      "of": [
+        "Posterior division of middle trunk of brachial plexus"
+      ],
+      "branchOf": "Middle trunk of brachial plexus",
+      "roots": "C7",
+      "motor": "Joins the posterior cord; fibers to extensor muscles"
+    },
+    {
+      "of": [
+        "Posterior division of inferior trunk of brachial plexus"
+      ],
+      "branchOf": "Inferior trunk of brachial plexus",
+      "roots": "C8, T1",
+      "motor": "Joins the posterior cord; fibers to extensor muscles"
+    },
+    {
+      "of": [
+        "Branches of lateral cord of brachial plexus"
+      ],
+      "branchOf": "Brachial plexus",
+      "roots": "C5, C6, C7",
+      "motor": "Lateral pectoral nerve, musculocutaneous nerve, lateral root of median nerve",
+      "sensory": "Lateral forearm; lateral palm and digits via median nerve",
+      "injury": "Weak elbow flexion, supination and forearm pronation, with sensory loss over lateral forearm."
+    },
+    {
+      "of": [
+        "Branches of medial cord of brachial plexus"
+      ],
+      "branchOf": "Brachial plexus",
+      "roots": "C8, T1",
+      "motor": "Medial pectoral nerve, ulnar nerve, medial root of median nerve",
+      "sensory": "Medial arm and forearm; medial hand via ulnar nerve",
+      "injury": "Weakness of all intrinsic hand muscles, median and ulnar, with sensory loss over medial forearm and hand."
+    },
+    {
+      "of": [
+        "Posterior cord of brachial plexus",
+        "Branches of posterior cord of brachial plexus"
+      ],
+      "branchOf": "Brachial plexus",
+      "roots": "C5-T1",
+      "motor": "Upper and lower subscapular, thoracodorsal, axillary and radial nerves",
+      "sensory": "Lateral and posterior arm, posterior forearm, lateral dorsum of hand",
+      "injury": "Combined axillary and radial deficits: weak shoulder abduction and extension of elbow, wrist and fingers."
+    },
+    {
+      "of": [
+        "Dorsal scapular nerve"
+      ],
+      "branchOf": "Roots of brachial plexus",
+      "roots": "C4, C5",
+      "motor": "Rhomboid major and minor, levator scapulae",
+      "injury": "Pierces middle scalene, where it may be compressed: weak scapular retraction and mild winging, with scapula displaced laterally."
+    },
+    {
+      "of": [
+        "Long thoracic nerve"
+      ],
+      "branchOf": "Roots of brachial plexus",
+      "roots": "C5, C6, C7",
+      "motor": "Serratus anterior",
+      "injury": "Mastectomy with axillary dissection, stab wound or traction: winged scapula on pushing against a wall, and inability to abduct above 90 degrees."
+    },
+    {
+      "of": [
+        "Suprascapular nerve"
+      ],
+      "branchOf": "Superior trunk of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Supraspinatus, infraspinatus",
+      "sensory": "Glenohumeral and acromioclavicular joints",
+      "injury": "Compression at suprascapular notch weakens initiation of abduction and external rotation; at spinoglenoid notch only infraspinatus is affected."
+    },
+    {
+      "of": [
+        "Subclavian nerve"
+      ],
+      "branchOf": "Superior trunk of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Subclavius",
+      "sensory": "Sternoclavicular joint"
+    },
+    {
+      "of": [
+        "Lateral pectoral nerve"
+      ],
+      "branchOf": "Branches of lateral cord of brachial plexus",
+      "roots": "C5, C6, C7",
+      "motor": "Pectoralis major, especially clavicular head"
+    },
+    {
+      "of": [
+        "Medial pectoral nerve"
+      ],
+      "branchOf": "Branches of medial cord of brachial plexus",
+      "roots": "C8, T1",
+      "motor": "Pectoralis minor and sternocostal head of pectoralis major"
+    },
+    {
+      "of": [
+        "Superior subscapular nerve"
+      ],
+      "branchOf": "Posterior cord of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Upper part of subscapularis"
+    },
+    {
+      "of": [
+        "Inferior subscapular nerve"
+      ],
+      "branchOf": "Posterior cord of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Lower part of subscapularis, teres major"
+    },
+    {
+      "of": [
+        "Thoracodorsal nerve"
+      ],
+      "branchOf": "Posterior cord of brachial plexus",
+      "roots": "C6, C7, C8",
+      "motor": "Latissimus dorsi",
+      "injury": "At risk in axillary lymph node dissection: weak extension, adduction and medial rotation of arm."
+    },
+    {
+      "of": [
+        "Axillary nerve"
+      ],
+      "branchOf": "Posterior cord of brachial plexus",
+      "roots": "C5, C6",
+      "motor": "Deltoid, teres minor",
+      "sensory": "Skin over lower deltoid (regimental badge area); shoulder joint",
+      "injury": "Surgical neck fracture of humerus or anterior shoulder dislocation: weak abduction beyond 15 degrees, flattened deltoid, numb regimental badge area. Runs through quadrangular space with posterior circumflex humeral artery."
+    },
+    {
+      "of": [
+        "Muscular branches of axillary nerve"
+      ],
+      "branchOf": "Axillary nerve",
+      "roots": "C5, C6",
+      "motor": "Deltoid, teres minor"
+    },
+    {
+      "of": [
+        "Superior lateral brachial cutaneous nerve"
+      ],
+      "branchOf": "Axillary nerve",
+      "roots": "C5, C6",
+      "sensory": "Skin over lower deltoid (regimental badge area)",
+      "injury": "Test sensation here before and after reducing a shoulder dislocation."
+    },
+    {
+      "of": [
+        "Musculocutaneous nerve"
+      ],
+      "branchOf": "Branches of lateral cord of brachial plexus",
+      "roots": "C5, C6, C7",
+      "motor": "Coracobrachialis, biceps brachii, brachialis",
+      "sensory": "Lateral forearm, via lateral antebrachial cutaneous nerve",
+      "injury": "Rarely injured alone: weak elbow flexion and supination, reduced biceps reflex, numb lateral forearm."
+    },
+    {
+      "of": [
+        "Lateral antebrachial cutaneous nerve"
+      ],
+      "branchOf": "Musculocutaneous nerve",
+      "roots": "C5, C6, C7",
+      "sensory": "Lateral forearm",
+      "injury": "May be injured by venipuncture in the lateral cubital fossa near the cephalic vein."
+    },
+    {
+      "of": [
+        "Medial brachial cutaneous nerve"
+      ],
+      "branchOf": "Branches of medial cord of brachial plexus",
+      "roots": "C8, T1",
+      "sensory": "Medial side of distal arm"
+    },
+    {
+      "of": [
+        "Medial antebrachial cutaneous nerve"
+      ],
+      "branchOf": "Branches of medial cord of brachial plexus",
+      "roots": "C8, T1",
+      "sensory": "Medial forearm and skin over distal biceps",
+      "injury": "May be injured by venipuncture near the basilic vein or in cubital tunnel surgery."
+    },
+    {
+      "of": [
+        "Anterior branch of medial antebrachial cutaneous nerve"
+      ],
+      "branchOf": "Medial antebrachial cutaneous nerve",
+      "roots": "C8, T1",
+      "sensory": "Anteromedial forearm to wrist"
+    },
+    {
+      "of": [
+        "Posterior branch of medial antebrachial cutaneous nerve"
+      ],
+      "branchOf": "Medial antebrachial cutaneous nerve",
+      "roots": "C8, T1",
+      "sensory": "Posteromedial forearm"
+    },
+    {
+      "of": [
+        "Radial nerve"
+      ],
+      "branchOf": "Posterior cord of brachial plexus",
+      "roots": "C5-T1",
+      "motor": "Triceps, anconeus, brachioradialis, ECRL, small lateral part of brachialis; remaining forearm extensors and supinator via deep branch",
+      "sensory": "Posterior arm and forearm, inferior lateral arm, lateral dorsum of hand",
+      "injury": "Midshaft humeral fracture or compression in radial groove: wrist and finger drop, numb dorsal first web space, triceps usually spared. Axillary compression (crutches) also weakens triceps."
+    },
+    {
+      "of": [
+        "Muscular branches of radial nerve"
+      ],
+      "branchOf": "Radial nerve",
+      "roots": "C5-T1",
+      "motor": "Triceps, anconeus, brachioradialis, extensor carpi radialis longus, small lateral part of brachialis"
+    },
+    {
+      "of": [
+        "Inferior lateral brachial cutaneous nerve"
+      ],
+      "branchOf": "Radial nerve",
+      "roots": "C5, C6",
+      "sensory": "Inferior lateral arm"
+    },
+    {
+      "of": [
+        "Posterior antebrachial cutaneous nerve"
+      ],
+      "branchOf": "Radial nerve",
+      "roots": "C5, C6, C7, C8",
+      "sensory": "Central strip of posterior forearm"
+    },
+    {
+      "of": [
+        "Deep branch of radial nerve"
+      ],
+      "branchOf": "Radial nerve",
+      "roots": "C6, C7, C8",
+      "motor": "Extensor carpi radialis brevis, supinator; continues as posterior interosseous nerve",
+      "injury": "Radial head fracture or compression at arcade of Frohse: finger and thumb drop with radially deviated wrist extension and no cutaneous loss."
+    },
+    {
+      "of": [
+        "Posterior interosseous nerve of forearm"
+      ],
+      "branchOf": "Deep branch of radial nerve",
+      "roots": "C7, C8",
+      "motor": "Extensor digitorum, extensor digiti minimi, extensor carpi ulnaris, abductor pollicis longus, extensor pollicis longus and brevis, extensor indicis",
+      "sensory": "Wrist joint; no skin",
+      "injury": "Finger and thumb drop without full wrist drop, because ECRL is spared; wrist deviates radially on extension. No cutaneous loss."
+    },
+    {
+      "of": [
+        "Superficial branch of radial nerve"
+      ],
+      "branchOf": "Radial nerve",
+      "roots": "C6, C7, C8",
+      "sensory": "Lateral dorsum of hand and dorsum of lateral 3.5 digits, except nail beds",
+      "injury": "Tight watchband, handcuffs or cast (Wartenberg syndrome): numbness or pain over dorsal first web space without weakness."
+    },
+    {
+      "of": [
+        "Median nerve"
+      ],
+      "branchOf": "Brachial plexus",
+      "roots": "C6, C7, C8, T1",
+      "motor": "Forearm flexors and pronators except FCU and medial half of FDP; in hand, thenar muscles (superficial head of FPB) and lateral two lumbricals",
+      "sensory": "Lateral palm, palmar lateral 3.5 digits and their dorsal tips",
+      "injury": "Carpal tunnel: numb lateral digits, thenar wasting, palm spared (Tinel, Phalen). Supracondylar fracture: also weak pronation and flexion of thumb and lateral digits; index and middle stay extended on making a fist (hand of benediction)."
+    },
+    {
+      "of": [
+        "Muscular branches of median nerve"
+      ],
+      "branchOf": "Median nerve",
+      "roots": "C6, C7, C8, T1",
+      "motor": "Pronator teres, flexor carpi radialis, palmaris longus, flexor digitorum superficialis"
+    },
+    {
+      "of": [
+        "Anterior interosseous nerve of forearm"
+      ],
+      "branchOf": "Median nerve",
+      "roots": "C8, T1",
+      "motor": "Flexor pollicis longus, lateral half of flexor digitorum profundus, pronator quadratus",
+      "sensory": "Wrist joint; no skin",
+      "injury": "Cannot make an OK sign: thumb IP and index DIP joints stay extended on pinch. No cutaneous loss. Seen with supracondylar fracture in children."
+    },
+    {
+      "of": [
+        "Palmar branch of median nerve"
+      ],
+      "branchOf": "Median nerve",
+      "roots": "C6, C7, C8",
+      "sensory": "Central and lateral palm",
+      "injury": "Passes superficial to flexor retinaculum, so palmar sensation is spared in carpal tunnel syndrome."
+    },
+    {
+      "of": [
+        "Ulnar nerve"
+      ],
+      "branchOf": "Branches of medial cord of brachial plexus",
+      "roots": "C8, T1 (often also C7)",
+      "motor": "Flexor carpi ulnaris, medial half of FDP; hypothenar muscles, interossei, medial two lumbricals, adductor pollicis, deep head of FPB",
+      "sensory": "Medial 1.5 digits and adjacent palm and dorsum of hand",
+      "injury": "Medial epicondyle fracture or cubital tunnel: numb medial 1.5 digits, weak finger spread, Froment sign. Clawing of digits 4-5 is worse with wrist lesions, since FDP still works (ulnar paradox)."
+    },
+    {
+      "of": [
+        "Muscular branches of ulnar nerve"
+      ],
+      "branchOf": "Ulnar nerve",
+      "roots": "C8, T1",
+      "motor": "Flexor carpi ulnaris, medial half of flexor digitorum profundus"
+    },
+    {
+      "of": [
+        "Deep branch of ulnar nerve"
+      ],
+      "branchOf": "Ulnar nerve",
+      "roots": "C8, T1",
+      "motor": "Hypothenar muscles, all interossei, medial two lumbricals, adductor pollicis, deep head of flexor pollicis brevis",
+      "injury": "Compressed in ulnar (Guyon) canal or by hook of hamate fracture, e.g. in cyclists: interosseous wasting, clawing and Froment sign without sensory loss if isolated."
+    },
+    {
+      "of": [
+        "Superficial branch of ulnar nerve"
+      ],
+      "branchOf": "Ulnar nerve",
+      "roots": "C8, T1",
+      "motor": "Palmaris brevis",
+      "sensory": "Palmar surface of medial 1.5 digits",
+      "injury": "Compression in ulnar (Guyon) canal: numb palmar medial digits, dorsum of hand spared."
+    },
+    {
+      "of": [
+        "Dorsal branch of ulnar nerve"
+      ],
+      "branchOf": "Ulnar nerve",
+      "roots": "C8, T1",
+      "sensory": "Medial dorsum of hand and proximal dorsum of medial 1.5 digits",
+      "injury": "Arises above the wrist, so dorsal sensation is spared in ulnar canal lesions but lost in elbow lesions."
+    },
+    {
+      "of": [
+        "Palmar branch of ulnar nerve"
+      ],
+      "branchOf": "Ulnar nerve",
+      "roots": "C8, T1",
+      "sensory": "Skin of medial palm"
+    }
+  ]
+}

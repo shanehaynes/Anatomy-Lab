@@ -1,0 +1,891 @@
+{
+  "muscles": [
+    {
+      "of": [
+        "Erector spinae"
+      ],
+      "origin": "Common tendon from posterior iliac crest, posterior sacrum, sacro-iliac ligaments, and sacral and lower lumbar spinous processes",
+      "insertion": "Iliocostalis to ribs and cervical transverse processes; longissimus to ribs, transverse processes and mastoid process; spinalis to spinous processes",
+      "action": "Bilateral: extends vertebral column and head, controls forward flexion eccentrically; unilateral: laterally flexes column",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Columns from lateral to medial: iliocostalis, longissimus, spinalis. Strain and spasm are common causes of acute low back pain."
+    },
+    {
+      "of": [
+        "Iliocostalis muscles"
+      ],
+      "origin": "Common erector spinae tendon and angles of ribs",
+      "insertion": "Angles of ribs and cervical transverse processes (C4-C6)",
+      "action": "Bilateral: extends vertebral column; unilateral: laterally flexes it",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Most lateral column of erector spinae."
+    },
+    {
+      "of": [
+        "Iliocostalis lumborum muscle"
+      ],
+      "origin": "Common erector spinae tendon: sacrum, iliac crest, lumbar and lower thoracic spinous processes",
+      "insertion": "Angles of lower 6 or 7 ribs",
+      "action": "Bilateral: extends lumbar and thoracic spine; unilateral: laterally flexes it",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Iliocostalis thoracis muscle"
+      ],
+      "origin": "Angles of lower 6 ribs",
+      "insertion": "Angles of upper 6 ribs and transverse process of C7",
+      "action": "Bilateral: extends thoracic spine; unilateral: laterally flexes it",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Iliocostalis colli muscle"
+      ],
+      "origin": "Angles of ribs 3-6",
+      "insertion": "Transverse processes of C4-C6",
+      "action": "Bilateral: extends cervical spine; unilateral: laterally flexes it",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Longissimus muscles"
+      ],
+      "origin": "Common erector spinae tendon, and thoracic and lower cervical vertebrae",
+      "insertion": "Ribs, thoracic and cervical transverse processes, and mastoid process",
+      "action": "Bilateral: extends vertebral column and head; unilateral: laterally flexes column and turns face to same side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Intermediate and largest column of erector spinae."
+    },
+    {
+      "of": [
+        "Longissimus thoracis muscle"
+      ],
+      "origin": "Common erector spinae tendon and lumbar transverse processes",
+      "insertion": "Thoracic transverse processes and lower 9 or 10 ribs, between tubercle and angle",
+      "action": "Bilateral: extends vertebral column; unilateral: laterally flexes it",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Longissimus colli muscle"
+      ],
+      "origin": "Transverse processes of upper 4 or 5 thoracic vertebrae",
+      "insertion": "Transverse processes of C2-C6",
+      "action": "Bilateral: extends cervical spine; unilateral: laterally flexes it",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Longissimus capitis muscle"
+      ],
+      "origin": "Transverse processes of upper 4 or 5 thoracic vertebrae and articular processes of lower 3 or 4 cervical vertebrae",
+      "insertion": "Posterior margin of mastoid process",
+      "action": "Bilateral: extends head; unilateral: turns face to same side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Spinalis muscles"
+      ],
+      "origin": "Spinous processes of upper lumbar, lower thoracic and lower cervical vertebrae",
+      "insertion": "Spinous processes of upper thoracic vertebrae and axis; capitis part blends with semispinalis capitis",
+      "action": "Extends vertebral column",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Most medial column of erector spinae."
+    },
+    {
+      "of": [
+        "Spinalis thoracis muscle"
+      ],
+      "origin": "Spinous processes of T11-L2",
+      "insertion": "Spinous processes of upper thoracic vertebrae, about T1-T8",
+      "action": "Extends thoracic spine",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Spinalis colli muscle"
+      ],
+      "origin": "Lower ligamentum nuchae and spinous process of C7",
+      "insertion": "Spinous process of axis (C2)",
+      "action": "Extends cervical spine",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Spinalis capitis muscle"
+      ],
+      "origin": "Lower cervical and upper thoracic vertebrae, usually fused with semispinalis capitis",
+      "insertion": "Occipital bone with semispinalis capitis",
+      "action": "Extends head",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Semispinalis muscles"
+      ],
+      "origin": "Transverse processes of thoracic vertebrae and C7; articular processes of C4-C6",
+      "insertion": "Spinous processes of cervical and upper thoracic vertebrae; occipital bone between superior and inferior nuchal lines",
+      "action": "Bilateral: extends head, cervical and thoracic spine; unilateral: rotates vertebrae to opposite side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Most superficial transversospinal layer, spanning 4-6 segments. The greater occipital nerve (C2) pierces semispinalis capitis."
+    },
+    {
+      "of": [
+        "Semispinalis thoracis muscle"
+      ],
+      "origin": "Transverse processes of T6-T10",
+      "insertion": "Spinous processes of C6-T4",
+      "action": "Bilateral: extends upper thoracic spine; unilateral: rotates it to opposite side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Semispinalis colli muscle"
+      ],
+      "origin": "Transverse processes of upper 5 or 6 thoracic vertebrae",
+      "insertion": "Spinous processes of C2-C5",
+      "action": "Bilateral: extends cervical spine; unilateral: rotates it to opposite side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Multifidus muscles"
+      ],
+      "origin": "Posterior sacrum, posterior superior iliac spine, lumbar mammillary processes, thoracic transverse processes, articular processes of C4-C7",
+      "insertion": "Spinous processes 2-4 segments above, from L5 to C2",
+      "action": "Stabilizes vertebrae; bilateral: extends spine; unilateral: rotates it to opposite side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Middle transversospinal layer, thickest in the lumbar region. Key segmental stabilizer that atrophies in chronic low back pain."
+    },
+    {
+      "of": [
+        "Multifidus lumborum muscle"
+      ],
+      "origin": "Posterior sacrum, posterior superior iliac spine, sacro-iliac ligaments and lumbar mammillary processes",
+      "insertion": "Spinous processes 2-4 segments above",
+      "action": "Stabilizes vertebrae; bilateral: extends spine; unilateral: rotates it to opposite side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Atrophy and fatty change on MRI are associated with chronic low back pain."
+    },
+    {
+      "of": [
+        "Multifidus thoracis muscle"
+      ],
+      "origin": "Transverse processes of thoracic vertebrae",
+      "insertion": "Spinous processes 2-4 segments above",
+      "action": "Stabilizes vertebrae; bilateral: extends spine; unilateral: rotates it to opposite side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Multifidus colli muscle"
+      ],
+      "origin": "Articular processes of C4-C7",
+      "insertion": "Spinous processes 2-4 segments above, up to C2",
+      "action": "Stabilizes vertebrae; bilateral: extends spine; unilateral: rotates it to opposite side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Rotatores"
+      ],
+      "origin": "Transverse processes of vertebrae",
+      "insertion": "Lamina or base of spinous process 1 segment (brevis) or 2 segments (longus) above",
+      "action": "Stabilize vertebrae; assist extension and rotation to opposite side; proprioceptive role",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Deepest transversospinal layer, best developed in the thoracic region."
+    },
+    {
+      "of": [
+        "Interspinales muscles"
+      ],
+      "origin": "Superior surfaces of spinous processes",
+      "insertion": "Inferior surfaces of spinous processes of vertebrae above",
+      "action": "Assist extension of spine; stabilize adjacent vertebrae",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Interspinales colli muscles"
+      ],
+      "origin": "Superior surfaces of cervical spinous processes",
+      "insertion": "Inferior surface of spinous process of vertebra above",
+      "action": "Assist extension of cervical spine; stabilize adjacent vertebrae",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Interspinales thoracis muscles"
+      ],
+      "origin": "Superior surfaces of thoracic spinous processes",
+      "insertion": "Inferior surface of spinous process of vertebra above",
+      "action": "Assist extension of thoracic spine; stabilize adjacent vertebrae",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Variable; usually present only at the upper and lower ends of the thoracic spine."
+    },
+    {
+      "of": [
+        "Interspinales lumborum muscles"
+      ],
+      "origin": "Superior surfaces of lumbar spinous processes",
+      "insertion": "Inferior surface of spinous process of vertebra above",
+      "action": "Assist extension of lumbar spine; stabilize adjacent vertebrae",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Dorsal parts of lateral intertransversarii lumborum muscles"
+      ],
+      "origin": "Accessory processes of lumbar vertebrae",
+      "insertion": "Transverse process of vertebra below",
+      "action": "Assist lateral flexion of lumbar spine; stabilize adjacent vertebrae",
+      "nerve": [
+        {
+          "name": "Anterior rami of lumbar nerves",
+          "link": "Anterior rami of lumbar nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Ventral parts of lateral intertransversarii lumborum muscles"
+      ],
+      "origin": "Transverse processes of lumbar vertebrae",
+      "insertion": "Transverse process of adjacent lumbar vertebra",
+      "action": "Assist lateral flexion of lumbar spine; stabilize adjacent vertebrae",
+      "nerve": [
+        {
+          "name": "Anterior rami of lumbar nerves",
+          "link": "Anterior rami of lumbar nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Splenius muscles"
+      ],
+      "origin": "Lower ligamentum nuchae and spinous processes of C7-T6",
+      "insertion": "Capitis: mastoid process and lateral third of superior nuchal line; cervicis: transverse processes of C1-C3",
+      "action": "Bilateral: extends head and neck; unilateral: laterally flexes neck and turns face to same side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ],
+      "clinical": "Turns the face to the same side, whereas sternocleidomastoid turns it to the opposite side."
+    },
+    {
+      "of": [
+        "Splenius capitis muscle"
+      ],
+      "origin": "Lower half of ligamentum nuchae and spinous processes of C7-T4",
+      "insertion": "Mastoid process and lateral third of superior nuchal line",
+      "action": "Bilateral: extends head and neck; unilateral: laterally flexes neck and turns face to same side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Splenius colli muscle"
+      ],
+      "origin": "Spinous processes of T3-T6",
+      "insertion": "Transverse processes of C1-C3",
+      "action": "Bilateral: extends neck; unilateral: laterally flexes and rotates neck to same side",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Rectus capitis posterior major muscle"
+      ],
+      "origin": "Spinous process of axis (C2)",
+      "insertion": "Lateral part of inferior nuchal line",
+      "action": "Extends head; turns face to same side",
+      "nerve": [
+        {
+          "name": "Suboccipital nerve",
+          "roots": "C1"
+        }
+      ],
+      "clinical": "Superomedial border of the suboccipital triangle, which contains the vertebral artery and suboccipital nerve."
+    },
+    {
+      "of": [
+        "Rectus capitis posterior minor muscle"
+      ],
+      "origin": "Posterior tubercle of atlas (C1)",
+      "insertion": "Medial part of inferior nuchal line",
+      "action": "Extends head",
+      "nerve": [
+        {
+          "name": "Suboccipital nerve",
+          "roots": "C1"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Obliquus capitis inferior muscle"
+      ],
+      "origin": "Spinous process of axis (C2)",
+      "insertion": "Transverse process of atlas (C1)",
+      "action": "Turns face to same side by rotating atlas on axis",
+      "nerve": [
+        {
+          "name": "Suboccipital nerve",
+          "roots": "C1"
+        }
+      ],
+      "clinical": "Inferolateral border of the suboccipital triangle. The greater occipital nerve (C2) curves around its lower border."
+    },
+    {
+      "of": [
+        "Obliquus capitis superior muscle"
+      ],
+      "origin": "Transverse process of atlas (C1)",
+      "insertion": "Occipital bone between superior and inferior nuchal lines",
+      "action": "Extends head and laterally flexes it to same side",
+      "nerve": [
+        {
+          "name": "Suboccipital nerve",
+          "roots": "C1"
+        }
+      ],
+      "clinical": "Superolateral border of the suboccipital triangle."
+    },
+    {
+      "of": [
+        "Serratus posterior superior muscle"
+      ],
+      "origin": "Lower ligamentum nuchae and spinous processes of C7-T3",
+      "insertion": "Superior borders of ribs 2-5",
+      "action": "Elevates ribs 2-5; probably mainly proprioceptive",
+      "nerve": [
+        {
+          "name": "Intercostal nerves",
+          "roots": "T2-T5",
+          "link": "Intercostal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Serratus posterior inferior muscle"
+      ],
+      "origin": "Spinous processes of T11-L2",
+      "insertion": "Inferior borders of ribs 9-12",
+      "action": "Depresses ribs 9-12; probably mainly proprioceptive",
+      "nerve": [
+        {
+          "name": "Intercostal nerves",
+          "roots": "T9-T11",
+          "link": "Intercostal nerves"
+        },
+        {
+          "name": "Subcostal nerve",
+          "roots": "T12"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Levatores costarum"
+      ],
+      "origin": "Transverse processes of C7-T11",
+      "insertion": "Ribs below, between tubercle and angle",
+      "action": "Elevate ribs; assist lateral flexion of spine",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves",
+          "roots": "C8-T11"
+        }
+      ],
+      "clinical": "Unlike the intercostals, supplied by posterior rami."
+    },
+    {
+      "of": [
+        "Levatores breves costarum"
+      ],
+      "origin": "Transverse processes of C7-T11",
+      "insertion": "Rib immediately below, between tubercle and angle",
+      "action": "Elevate ribs; assist lateral flexion of spine",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves",
+          "roots": "C8-T11"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Levatores longi costarum"
+      ],
+      "origin": "Transverse processes of lower thoracic vertebrae",
+      "insertion": "Second rib below, between tubercle and angle",
+      "action": "Elevate ribs; assist lateral flexion of spine",
+      "nerve": [
+        {
+          "name": "Posterior rami of spinal nerves"
+        }
+      ]
+    },
+    {
+      "of": [
+        "External intercostal muscles"
+      ],
+      "origin": "Inferior border of rib above",
+      "insertion": "Superior border of rib below; fibers run anteroinferiorly",
+      "action": "Elevate ribs in inspiration; support intercostal spaces",
+      "nerve": [
+        {
+          "name": "Intercostal nerves",
+          "roots": "T1-T11",
+          "link": "Intercostal nerves"
+        }
+      ],
+      "clinical": "Extend from rib tubercle to costochondral junction, then continue as the external intercostal membrane."
+    },
+    {
+      "of": [
+        "Internal intercostal muscles"
+      ],
+      "origin": "Costal groove of rib above",
+      "insertion": "Superior border of rib below; fibers run inferoposteriorly",
+      "action": "Interosseous part depresses ribs in forced expiration; interchondral part elevates ribs",
+      "nerve": [
+        {
+          "name": "Intercostal nerves",
+          "roots": "T1-T11",
+          "link": "Intercostal nerves"
+        }
+      ],
+      "clinical": "The neurovascular bundle (vein, artery, nerve from top down) runs between internal and innermost layers. Pass needles just above the rib to avoid it."
+    },
+    {
+      "of": [
+        "Innermost intercostal muscles"
+      ],
+      "origin": "Medial edge of costal groove of rib above",
+      "insertion": "Superior border of rib below, on its internal surface",
+      "action": "Act with internal intercostals; support intercostal spaces",
+      "nerve": [
+        {
+          "name": "Intercostal nerves",
+          "roots": "T1-T11",
+          "link": "Intercostal nerves"
+        }
+      ],
+      "clinical": "Separated from the internal intercostals by the intercostal vein, artery and nerve."
+    },
+    {
+      "of": [
+        "Transversus thoracis muscle"
+      ],
+      "origin": "Posterior surface of lower sternum, xiphoid process and adjacent costal cartilages",
+      "insertion": "Internal surfaces of costal cartilages 2-6",
+      "action": "Weakly depresses ribs in expiration",
+      "nerve": [
+        {
+          "name": "Intercostal nerves",
+          "roots": "T2-T6",
+          "link": "Intercostal nerves"
+        }
+      ],
+      "clinical": "Internal thoracic vessels run on its anterior surface, between it and the costal cartilages."
+    },
+    {
+      "of": [
+        "Diaphragm"
+      ],
+      "origin": "Xiphoid process, internal surfaces of lower 6 ribs and costal cartilages, arcuate ligaments, and crura from L1-L3 (right) and L1-L2 (left)",
+      "insertion": "Central tendon",
+      "action": "Contracts and descends to increase thoracic volume; chief muscle of inspiration; raises intra-abdominal pressure",
+      "nerve": [
+        {
+          "name": "Phrenic nerve",
+          "roots": "C3, C4, C5"
+        }
+      ],
+      "clinical": "Openings: IVC T8, esophagus T10, aorta T12. Phrenic palsy raises that dome, with paradoxical rise on inspiration. Central irritation refers pain to the shoulder tip (C3-C5)."
+    },
+    {
+      "of": [
+        "External abdominal oblique muscle"
+      ],
+      "origin": "External surfaces of ribs 5-12",
+      "insertion": "Linea alba, pubic tubercle and anterior half of iliac crest",
+      "action": "Bilateral: flexes trunk and compresses abdomen; unilateral: laterally flexes trunk and rotates it to opposite side",
+      "nerve": [
+        {
+          "name": "Thoracoabdominal nerves",
+          "roots": "T7-T11",
+          "link": "Intercostal nerves"
+        },
+        {
+          "name": "Subcostal nerve",
+          "roots": "T12"
+        }
+      ],
+      "clinical": "Its aponeurosis forms the inguinal ligament and superficial inguinal ring."
+    },
+    {
+      "of": [
+        "Internal abdominal oblique muscle"
+      ],
+      "origin": "Thoracolumbar fascia, anterior two-thirds of iliac crest and fascia deep to lateral inguinal ligament",
+      "insertion": "Inferior borders of ribs 10-12, linea alba, and pubis via conjoint tendon",
+      "action": "Bilateral: flexes trunk and compresses abdomen; unilateral: laterally flexes trunk and rotates it to same side",
+      "nerve": [
+        {
+          "name": "Thoracoabdominal nerves",
+          "roots": "T7-T11",
+          "link": "Intercostal nerves"
+        },
+        {
+          "name": "Subcostal nerve",
+          "roots": "T12"
+        },
+        {
+          "name": "Iliohypogastric nerve",
+          "roots": "L1",
+          "link": "Iliohypogastric nerve"
+        },
+        {
+          "name": "Ilio-inguinal nerve",
+          "roots": "L1",
+          "link": "Ilio-inguinal nerve"
+        }
+      ],
+      "clinical": "Gives rise to the cremaster muscle. Weakening of the conjoint tendon predisposes to direct inguinal hernia."
+    },
+    {
+      "of": [
+        "Transversus abdominis muscle"
+      ],
+      "origin": "Internal surfaces of costal cartilages 7-12, thoracolumbar fascia, iliac crest and fascia deep to lateral inguinal ligament",
+      "insertion": "Linea alba, pubic crest and pecten pubis via conjoint tendon",
+      "action": "Compresses and supports abdominal viscera; raises intra-abdominal pressure",
+      "nerve": [
+        {
+          "name": "Thoracoabdominal nerves",
+          "roots": "T7-T11",
+          "link": "Intercostal nerves"
+        },
+        {
+          "name": "Subcostal nerve",
+          "roots": "T12"
+        },
+        {
+          "name": "Iliohypogastric nerve",
+          "roots": "L1",
+          "link": "Iliohypogastric nerve"
+        },
+        {
+          "name": "Ilio-inguinal nerve",
+          "roots": "L1",
+          "link": "Ilio-inguinal nerve"
+        }
+      ],
+      "clinical": "Abdominal wall nerves run between it and the internal oblique, the target of a transversus abdominis plane (TAP) block."
+    },
+    {
+      "of": [
+        "Rectus abdominis muscle"
+      ],
+      "origin": "Pubic symphysis and pubic crest",
+      "insertion": "Xiphoid process and costal cartilages 5-7",
+      "action": "Flexes trunk; compresses abdomen; tilts pelvis posteriorly",
+      "nerve": [
+        {
+          "name": "Thoracoabdominal nerves",
+          "roots": "T7-T11",
+          "link": "Intercostal nerves"
+        },
+        {
+          "name": "Subcostal nerve",
+          "roots": "T12"
+        }
+      ],
+      "clinical": "Beevor sign: umbilicus moves up on trunk flexion with a cord lesion near T10. Below the arcuate line, no aponeurosis lies behind the muscle, only transversalis fascia."
+    },
+    {
+      "of": [
+        "Pyramidalis muscle"
+      ],
+      "origin": "Anterior pubis and pubic symphysis",
+      "insertion": "Linea alba",
+      "action": "Tenses linea alba",
+      "nerve": [
+        {
+          "name": "Subcostal nerve",
+          "roots": "T12"
+        }
+      ],
+      "clinical": "Absent in about 20% of people."
+    },
+    {
+      "of": [
+        "Quadratus lumborum muscle"
+      ],
+      "origin": "Iliac crest, iliolumbar ligament and transverse process of L5",
+      "insertion": "Rib 12 and transverse processes of L1-L4",
+      "action": "Laterally flexes trunk; bilateral: extends lumbar spine; fixes rib 12 during inspiration",
+      "nerve": [
+        {
+          "name": "Subcostal nerve",
+          "roots": "T12"
+        },
+        {
+          "name": "Anterior rami of lumbar nerves",
+          "roots": "L1-L4",
+          "link": "Anterior rami of lumbar nerves"
+        }
+      ],
+      "clinical": "Forms the posterior abdominal wall behind the kidney, with the lateral arcuate ligament crossing its upper part."
+    },
+    {
+      "of": [
+        "Levator ani"
+      ],
+      "origin": "Body of pubis, tendinous arch of obturator fascia and ischial spine",
+      "insertion": "Perineal body, walls of vagina or prostate, anal canal, anococcygeal ligament and coccyx",
+      "action": "Supports pelvic viscera; resists rises in intra-abdominal pressure; aids urinary and fecal continence",
+      "nerve": [
+        {
+          "name": "Nerve to levator ani",
+          "roots": "S4",
+          "link": "Sacral plexus"
+        },
+        {
+          "name": "Inferior rectal nerve",
+          "roots": "S2-S4",
+          "link": "Pudendal nerve"
+        }
+      ],
+      "clinical": "Injury in childbirth predisposes to pelvic organ prolapse and stress incontinence. The puborectalis sling keeps the anorectal angle and relaxes in defecation."
+    },
+    {
+      "of": [
+        "Pubococcygeus muscle"
+      ],
+      "origin": "Body of pubis and anterior tendinous arch of obturator fascia",
+      "insertion": "Anococcygeal ligament and coccyx",
+      "action": "Supports pelvic viscera; resists rises in intra-abdominal pressure",
+      "nerve": [
+        {
+          "name": "Nerve to levator ani",
+          "roots": "S4",
+          "link": "Sacral plexus"
+        },
+        {
+          "name": "Inferior rectal nerve",
+          "roots": "S2-S4",
+          "link": "Pudendal nerve"
+        }
+      ],
+      "clinical": "Among the parts of levator ani most often torn in vaginal delivery."
+    },
+    {
+      "of": [
+        "Iliococcygeus muscle"
+      ],
+      "origin": "Posterior tendinous arch of obturator fascia and ischial spine",
+      "insertion": "Anococcygeal ligament and coccyx",
+      "action": "Supports pelvic viscera; resists rises in intra-abdominal pressure",
+      "nerve": [
+        {
+          "name": "Nerve to levator ani",
+          "roots": "S4",
+          "link": "Sacral plexus"
+        },
+        {
+          "name": "Inferior rectal nerve",
+          "roots": "S2-S4",
+          "link": "Pudendal nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Pubo-analis muscle"
+      ],
+      "origin": "Body of pubis",
+      "insertion": "Wall of anal canal, between internal and external sphincters",
+      "action": "Elevates anal canal; supports pelvic floor",
+      "nerve": [
+        {
+          "name": "Nerve to levator ani",
+          "roots": "S4",
+          "link": "Sacral plexus"
+        },
+        {
+          "name": "Inferior rectal nerve",
+          "roots": "S2-S4",
+          "link": "Pudendal nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Coccygeus muscle"
+      ],
+      "origin": "Ischial spine",
+      "insertion": "Lateral border of lower sacrum and coccyx",
+      "action": "Supports pelvic viscera; pulls coccyx forward",
+      "nerve": [
+        {
+          "name": "Anterior rami of sacral nerves",
+          "roots": "S4, S5",
+          "link": "Sacral plexus"
+        }
+      ],
+      "clinical": "Lies on the sacrospinous ligament. Forms the pelvic diaphragm with levator ani."
+    },
+    {
+      "of": [
+        "External anal sphincter"
+      ],
+      "origin": "Perineal body anteriorly; encircles anal canal",
+      "insertion": "Anococcygeal ligament and coccyx",
+      "action": "Voluntarily closes anal canal; resists defecation",
+      "nerve": [
+        {
+          "name": "Inferior rectal nerve",
+          "roots": "S2-S4",
+          "link": "Pudendal nerve"
+        }
+      ],
+      "clinical": "Anal wink reflex tests S2-S4 and may be lost in cauda equina syndrome. Fourth-degree perineal tears pass through the sphincters into the rectal mucosa."
+    }
+  ],
+  "nerves": [
+    {
+      "of": [
+        "Intercostal nerves"
+      ],
+      "branchOf": "Thoracic nerves",
+      "roots": "T1-T11",
+      "motor": "Intercostals, transversus thoracis, serratus posterior; T7-T11 also supply anterolateral abdominal wall muscles",
+      "sensory": "Skin of thoracic and abdominal wall in dermatomal bands (T4 nipple, T10 umbilicus); parietal pleura and peritoneum",
+      "injury": "Rib fracture, thoracotomy or chest drain damage: band-like pain or numbness. Herpes zoster gives a painful unilateral dermatomal rash. Block near the rib angle, covering adjacent levels because of overlap."
+    },
+    {
+      "of": [
+        "Sympathetic trunk",
+        "Ganglia of sympathetic trunk"
+      ],
+      "roots": "T1-L2",
+      "motor": "Sympathetic supply to vessels, sweat glands, arrector pili, dilator pupillae, superior tarsal muscle, heart and lungs; splanchnic branches to abdominopelvic viscera",
+      "sensory": "Carries visceral afferents, including cardiac pain to upper thoracic cord segments",
+      "injury": "Interruption of T1 outflow or cervical trunk (e.g. Pancoast tumor): Horner syndrome with ipsilateral ptosis, miosis and facial anhidrosis. Internal carotid dissection injures postganglionic fibers beyond the trunk: painful Horner syndrome, usually with little or no anhidrosis."
+    }
+  ]
+}

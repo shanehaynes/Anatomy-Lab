@@ -384,6 +384,34 @@ export class Viewer {
     return out;
   }
 
+  /** Visible structures lying between the camera and any part of the given ones. */
+  occluders(ids: string[]): string[] {
+    const own = new Set(ids), out = new Set<string>();
+    const cam = this.camera.position;
+    for (const id of ids) {
+      const e = this.entries.get(id);
+      if (!e) continue;
+      const pts = [e.center.clone().add(e.root.position).sub(e.basePos)];
+      for (const m of e.meshes) {
+        const pos = m.geometry.getAttribute('position');
+        for (let i = 0; i < pos.count; i += Math.max(1, Math.floor(pos.count / 40))) pts.push(new THREE.Vector3().fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld));
+      }
+      for (const p of pts) {
+        const dir = p.sub(cam), d = dir.length();
+        this.raycaster.set(cam, dir.normalize());
+        this.raycaster.far = d - 0.002;
+        (this.raycaster as any).firstHitOnly = !this.sectionActive;
+        for (const h of this.raycaster.intersectObjects(this.pickables, false)) {
+          if (this.sectionActive && this.clipPlane.distanceToPoint(h.point) < 0) continue;
+          const hid = this.meshToId.get(h.object);
+          if (hid && !own.has(hid)) out.add(hid);
+        }
+      }
+    }
+    this.raycaster.far = Infinity;
+    return [...out];
+  }
+
   /** First visible surface point of a structure under a viewport pixel (CSS px). */
   pointAt(x: number, y: number, id?: string): THREE.Vector3 | null {
     const W = this.container.clientWidth, H = this.container.clientHeight;
@@ -398,7 +426,14 @@ export class Viewer {
   }
 
   /** Is world point p visible from the camera (not occluded by another visible structure)? */
+  /** Where a point given in rest coordinates now lies, once the structure it sits on has been exploded. */
+  placed(p: THREE.Vector3, ownerId: string): THREE.Vector3 {
+    const e = this.entries.get(ownerId);
+    return e ? p.clone().add(e.root.position).sub(e.basePos) : p.clone();
+  }
+
   isPointVisible(p: THREE.Vector3, ownerId?: string, tol = 0.004): boolean {
+    if (this.sectionActive && this.clipPlane.distanceToPoint(p) < 0) return false; // cut away
     const camPos = this.camera.position;
     const dir = p.clone().sub(camPos);
     const dist = dir.length();
@@ -441,7 +476,7 @@ export class Viewer {
    * The box is measured along the camera's own axes, so a long bone seen side-on fills the height
    * instead of being treated as a sphere; labelRoom (px) is kept free on both sides for labels.
    */
-  frame(ids: string[], animate = true, labelRoom = 0) {
+  frame(ids: string[], animate = true, labelRoom = 0, from?: THREE.Vector3) {
     const box = this.boxOf(ids);
     if (!box) return;
     const c = box.getCenter(new THREE.Vector3());
@@ -449,7 +484,7 @@ export class Viewer {
     // wide enough: label room on both sides; narrow: one label column on the left, structure pushed right
     const twoSided = this.freeArea.w - 2 * labelRoom >= 220;
     const fw = Math.max(110, this.freeArea.w - (twoSided ? 2 : 1) * labelRoom), fh = Math.max(120, this.freeArea.h);
-    const q = this.camera.quaternion;
+    const q = from ? new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(from, new THREE.Vector3(), new THREE.Vector3(0, 1, 0))) : this.camera.quaternion;
     const ax = [new THREE.Vector3(1, 0, 0).applyQuaternion(q), new THREE.Vector3(0, 1, 0).applyQuaternion(q), new THREE.Vector3(0, 0, 1).applyQuaternion(q)];
     const lo = [Infinity, Infinity, Infinity], hi = [-Infinity, -Infinity, -Infinity];
     for (let i = 0; i < 8; i++) {
@@ -466,8 +501,51 @@ export class Viewer {
     this.invalidate();
   }
 
+  /**
+   * The direction to look from so that structures are least buried, or undefined to keep the current one.
+   * Surface points are scored by how deep they lie under other visible anatomy; the current view wins unless
+   * another is clearly better, so the camera does not swing round without reason.
+   */
+  clearestDirection(ids: string[]): THREE.Vector3 | undefined {
+    const pts: THREE.Vector3[] = [];
+    const per = Math.max(6, Math.floor(48 / Math.max(1, ids.length)));
+    for (const id of ids.slice(0, 12)) {
+      const e = this.entries.get(id);
+      const pos = e?.meshes[0]?.geometry.getAttribute('position');
+      if (!e || !pos) continue;
+      for (let i = 0; i < per; i++) pts.push(new THREE.Vector3().fromBufferAttribute(pos, Math.floor((i * pos.count) / per)).applyMatrix4(e.meshes[0].matrixWorld));
+    }
+    if (!pts.length) return undefined;
+    const REACH = 1.2;
+    const score = (d: THREE.Vector3) => {
+      const inward = d.clone().negate();
+      let sum = 0;
+      for (const p of pts) {
+        this.raycaster.set(p.clone().addScaledVector(d, REACH), inward);
+        this.raycaster.far = REACH;
+        (this.raycaster as any).firstHitOnly = true;
+        const hit = this.raycaster.intersectObjects(this.pickables, false)[0];
+        sum += Math.exp(-(hit ? REACH - hit.distance : 0) / 0.015);
+      }
+      this.raycaster.far = Infinity;
+      return sum / pts.length;
+    };
+    const cur = new THREE.Vector3(0, 0, 1).applyQuaternion(this.camera.quaternion);
+    const now = score(cur);
+    let best = now, dir: THREE.Vector3 | undefined;
+    for (const [x, y, z] of [[0, 0, 1], [0, 0, -1], [0.7, 0, 0.7], [-0.7, 0, 0.7], [0.7, 0, -0.7], [-0.7, 0, -0.7], [1, 0, 0], [-1, 0, 0], [0, -0.7, 0.7]]) {
+      const d = new THREE.Vector3(x, y, z).normalize();
+      const s = score(d);
+      if (s > best) { best = s; dir = d; }
+    }
+    return best > now * 1.5 ? dir : undefined;
+  }
+
   private freeArea = { w: 1, h: 1 };
+  /** Called when a command, rather than a drag, picks a new view. */
+  onViewSet: (() => void) | null = null;
   home(animate = true) {
+    this.onViewSet?.();
     // fit the whole figure (≈1.86 m tall, ≈0.9 m arm span at rest) into the area between panels
     const W = this.container.clientWidth || 1, H = this.container.clientHeight || 1;
     const fw = Math.max(200, this.freeArea.w), fh = Math.max(200, this.freeArea.h);
@@ -480,6 +558,7 @@ export class Viewer {
   }
 
   view(dir: 'anterior' | 'posterior' | 'left' | 'right' | 'superior' | 'inferior', animate = true) {
+    this.onViewSet?.();
     const t = new THREE.Vector3();
     this.controls.getTarget(t);
     const d = Math.max(this.controls.distance, 0.25);
@@ -503,7 +582,9 @@ export class Viewer {
       return;
     }
     const b = this.bodyBox;
-    const n = axis === 'axial' ? new THREE.Vector3(0, -1, 0) : axis === 'sagittal' ? new THREE.Vector3(-1, 0, 0) : new THREE.Vector3(0, 0, -1);
+    // the half kept by default leaves the cut face pointing the way radiology shows it: axial from the feet,
+    // coronal from the front, sagittal from the patient's left
+    const n = axis === 'axial' ? new THREE.Vector3(0, 1, 0) : axis === 'sagittal' ? new THREE.Vector3(-1, 0, 0) : new THREE.Vector3(0, 0, -1);
     if (flip) n.negate();
     const lo = axis === 'axial' ? b.min.y : axis === 'sagittal' ? b.min.x : b.min.z;
     const hi = axis === 'axial' ? b.max.y : axis === 'sagittal' ? b.max.x : b.max.z;
@@ -523,18 +604,41 @@ export class Viewer {
     this.invalidate();
   }
 
-  /** Orbit to an oblique view from the removed half so the cut surface faces the camera. */
-  viewCut() {
+  /** Look at the cut surface: obliquely, or square-on as an imaging slice is displayed. */
+  viewCut(squareOn = false) {
     if (!this.sectionActive) return;
+    this.onViewSet?.();
     const n = this.clipPlane.normal.clone().negate();
     const t = new THREE.Vector3();
     this.controls.getTarget(t);
     const heading = this.camera.position.clone().sub(t).projectOnPlane(n);
     if (heading.lengthSq() < 1e-4) heading.set(0.35, 0.25, 0);
+    if (squareOn) {
+      const c = this.clipPlane.projectPoint(new THREE.Vector3(0, axisIsVertical(n) ? 0 : 0.87, -0.02), new THREE.Vector3());
+      const H = this.container.clientHeight || 1, W = this.container.clientWidth || 1;
+      const t2 = Math.tan((this.camera.fov * Math.PI) / 360);
+      const [hw, hh] = axisIsVertical(n) ? [0.36, 0.2] : Math.abs(n.x) > 0.5 ? [0.2, 0.93] : [0.36, 0.93];
+      const dist = Math.max((hh / t2) * (H / Math.max(120, this.freeArea.h)), (hw / t2) * (H / Math.max(120, Math.min(W, this.freeArea.w))));
+      // a hair off vertical keeps "anterior up" defined when looking along the body axis
+      this.controls.setLookAt(c.x + n.x * dist, c.y + n.y * dist, c.z + n.z * dist + (axisIsVertical(n) ? 1e-4 : 0), c.x, c.y, c.z, true);
+      this.invalidate();
+      return;
+    }
     const dir = n.clone().multiplyScalar(0.8).add(heading.normalize().multiplyScalar(0.6)).normalize();
     const p = this.clipPlane.projectPoint(t, new THREE.Vector3());
     const d = THREE.MathUtils.clamp(this.controls.distance, 1.2, 2.6);
     this.controls.setLookAt(p.x + dir.x * d, p.y + dir.y * d, p.z + dir.z * d, p.x, p.y, p.z, true);
+  }
+
+  /** Anatomical directions at the four edges of the screen, as printed on imaging. */
+  screenDirections(): { left: string; right: string; top: string; bottom: string } {
+    const name = (v: THREE.Vector3) => {
+      const a = [Math.abs(v.x), Math.abs(v.y), Math.abs(v.z)];
+      const k = a.indexOf(Math.max(...a));
+      return k === 0 ? (v.x > 0 ? 'L' : 'R') : k === 1 ? (v.y > 0 ? 'S' : 'I') : v.z > 0 ? 'A' : 'P';
+    };
+    const x = new THREE.Vector3(1, 0, 0).applyQuaternion(this.camera.quaternion), y = new THREE.Vector3(0, 1, 0).applyQuaternion(this.camera.quaternion);
+    return { right: name(x), left: name(x.negate()), top: name(y), bottom: name(y.negate()) };
   }
 
   setExplode(f: number, ids: string[] | null) {
@@ -630,6 +734,7 @@ export class Viewer {
   }
 }
 
+const axisIsVertical = (n: THREE.Vector3) => Math.abs(n.y) > 0.5;
 const BLACK = new THREE.Color(0, 0, 0);
 
 const CUT_HEADER = /* glsl */ `uniform vec3 cutColor;\n`;

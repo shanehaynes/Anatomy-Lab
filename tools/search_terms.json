@@ -1,0 +1,1629 @@
+{
+ "aliases": {
+  "Anterior cruciate ligament": [
+   "ACL"
+  ],
+  "Posterior cruciate ligament": [
+   "PCL"
+  ],
+  "Superficial part of tibial collateral ligament": [
+   "MCL",
+   "Medial collateral ligament of knee"
+  ],
+  "Deep part of tibial collateral ligament": [
+   "Deep MCL"
+  ],
+  "Fibular collateral ligament": [
+   "LCL",
+   "Lateral collateral ligament of knee"
+  ],
+  "Anterior talofibular ligament": [
+   "ATFL"
+  ],
+  "Posterior talofibular ligament": [
+   "PTFL"
+  ],
+  "Calcaneofibular ligament": [
+   "CFL"
+  ],
+  "Anterior tibiofibular ligament": [
+   "AITFL",
+   "Anterior inferior tibiofibular ligament"
+  ],
+  "Posterior tibiofibular ligament": [
+   "PITFL",
+   "Posterior inferior tibiofibular ligament"
+  ],
+  "Medial collateral ligament of ankle": [
+   "Deltoid ligament"
+  ],
+  "Plantar calcaneonavicular ligament": [
+   "Spring ligament"
+  ],
+  "Tibiofibular syndesmosis": [
+   "Ankle syndesmosis"
+  ],
+  "Ligament of head of femur": [
+   "Ligamentum teres of femur"
+  ],
+  "Ulnar collateral ligament": [
+   "UCL of elbow",
+   "Medial collateral ligament of elbow",
+   "Tommy John ligament"
+  ],
+  "Radial collateral ligament": [
+   "RCL of elbow"
+  ],
+  "Articular disc of distal radio-ulnar joint": [
+   "Triangular fibrocartilage"
+  ],
+  "Scapholunate interosseous ligament": [
+   "SL ligament"
+  ],
+  "Acromioclavicular joint": [
+   "AC joint"
+  ],
+  "Sternoclavicular joint": [
+   "SC joint"
+  ],
+  "Glenohumeral joint": [
+   "Shoulder joint",
+   "GH joint"
+  ],
+  "Radiocarpal joint": [
+   "Wrist joint"
+  ],
+  "Sacro-iliac joint": [
+   "SI joint"
+  ],
+  "Temporomandibular joint": [
+   "TMJ",
+   "Jaw joint"
+  ],
+  "Metacarpophalangeal joints": [
+   "MCP joints"
+  ],
+  "Metatarsophalangeal joints": [
+   "MTP joints"
+  ],
+  "Ligamenta flava": [
+   "Ligamentum flavum"
+  ],
+  "Pubic symphysis": [
+   "Symphysis pubis"
+  ],
+  "Median cricothyroid ligament": [
+   "Cricothyroid membrane"
+  ],
+  "Infrapatellar fat pad": [
+   "Hoffa fat pad"
+  ],
+  "Transverse humeral ligament": [
+   "Bicipital ligament"
+  ],
+  "Lateral collateral ligament of ankle": [
+   "Lateral ankle ligaments"
+  ],
+  "Intervertebral symphysis": [
+   "Intervertebral discs"
+  ],
+  "Superior transverse scapular ligament": [
+   "Suprascapular ligament"
+  ],
+  "Flexor retinaculum of wrist": [
+   "Transverse carpal ligament"
+  ],
+  "Iliotibial tract": [
+   "IT band",
+   "Iliotibial band",
+   "ITB"
+  ],
+  "Plantar aponeurosis": [
+   "Plantar fascia"
+  ],
+  "Palmar aponeurosis": [
+   "Palmar fascia"
+  ],
+  "Tendon sheath - abd. pollicis longus - ext. pollicis brevis": [
+   "First dorsal compartment"
+  ],
+  "Calcaneal tendon": [
+   "Achilles tendon"
+  ],
+  "Inguinal ligament": [
+   "Poupart ligament"
+  ],
+  "Epicranial aponeurosis": [
+   "Galea aponeurotica"
+  ],
+  "Common tendinous ring": [
+   "Annulus of Zinn"
+  ],
+  "Sternocleidomastoid muscle": [
+   "SCM"
+  ],
+  "Rotator cuff muscles": [
+   "SITS muscles"
+  ],
+  "Latissimus dorsi muscle": [
+   "Lats"
+  ],
+  "Trapezius muscle": [
+   "Traps"
+  ],
+  "Pectoralis major muscle": [
+   "Pecs"
+  ],
+  "Tensor fasciae latae": [
+   "TFL"
+  ],
+  "Facial muscles": [
+   "Muscles of facial expression",
+   "Mimetic muscles"
+  ],
+  "Masticatory muscles": [
+   "Muscles of mastication"
+  ],
+  "Extra-ocular muscles": [
+   "EOMs",
+   "Extraocular muscles"
+  ],
+  "Biceps brachii muscle": [
+   "Biceps"
+  ],
+  "Triceps brachii muscle": [
+   "Triceps"
+  ],
+  "Flexor digitorum profundus": [
+   "FDP"
+  ],
+  "Abductor pollicis longus": [
+   "APL"
+  ],
+  "Extensor pollicis brevis": [
+   "EPB"
+  ],
+  "Extensor pollicis longus": [
+   "EPL"
+  ],
+  "Abductor pollicis brevis": [
+   "APB"
+  ],
+  "Flexor pollicis longus": [
+   "FPL"
+  ],
+  "Flexor carpi radialis": [
+   "FCR"
+  ],
+  "Extensor carpi radialis longus": [
+   "ECRL"
+  ],
+  "Extensor carpi radialis brevis": [
+   "ECRB"
+  ],
+  "Extensor hallucis longus": [
+   "EHL"
+  ],
+  "Flexor hallucis longus": [
+   "FHL"
+  ],
+  "Extensor digitorum longus": [
+   "EDL"
+  ],
+  "Flexor digitorum longus": [
+   "FDL"
+  ],
+  "Posterior crico-arytenoid muscle": [
+   "PCA muscle"
+  ],
+  "Quadratus lumborum muscle": [
+   "QL"
+  ],
+  "Transversus abdominis muscle": [
+   "TVA"
+  ],
+  "Anterior interventricular artery": [
+   "LAD",
+   "Left anterior descending artery"
+  ],
+  "Circumflex artery of heart": [
+   "LCx",
+   "Left circumflex artery"
+  ],
+  "Right coronary artery": [
+   "RCA"
+  ],
+  "Left coronary artery": [
+   "LCA",
+   "Left main coronary artery"
+  ],
+  "Marginal artery": [
+   "Marginal artery of Drummond"
+  ],
+  "Coeliac trunk": [
+   "Celiac trunk",
+   "Celiac artery"
+  ],
+  "Superior mesenteric artery": [
+   "SMA"
+  ],
+  "Inferior mesenteric artery": [
+   "IMA"
+  ],
+  "Aortic arch": [
+   "Arch of aorta"
+  ],
+  "Internal thoracic artery": [
+   "Internal mammary artery",
+   "ITA"
+  ],
+  "Brachiocephalic trunk": [
+   "Innominate artery"
+  ],
+  "Internal carotid artery": [
+   "ICA"
+  ],
+  "External carotid artery": [
+   "ECA"
+  ],
+  "Left common carotid artery": [
+   "CCA"
+  ],
+  "Right common carotid artery": [
+   "CCA"
+  ],
+  "Cerebral arterial circle": [
+   "Circle of Willis"
+  ],
+  "Anterior cerebral artery": [
+   "ACA"
+  ],
+  "Posterior cerebral artery": [
+   "PCA"
+  ],
+  "Anterior communicating artery": [
+   "ACom",
+   "ACoA"
+  ],
+  "Posterior communicating artery": [
+   "PCom",
+   "PCoA"
+  ],
+  "Posterior inferior cerebellar artery": [
+   "PICA"
+  ],
+  "Anterior inferior cerebellar artery": [
+   "AICA"
+  ],
+  "Superior cerebellar artery": [
+   "SCA"
+  ],
+  "Anterior spinal artery": [
+   "ASA"
+  ],
+  "Deep femoral artery": [
+   "Profunda femoris",
+   "Deep artery of thigh"
+  ],
+  "Deep brachial artery": [
+   "Profunda brachii",
+   "Deep artery of arm"
+  ],
+  "Dorsalis pedis artery": [
+   "Dorsal artery of foot"
+  ],
+  "Fibular artery": [
+   "Peroneal artery"
+  ],
+  "Medial circumflex femoral artery": [
+   "MCFA",
+   "MFCA"
+  ],
+  "Lateral circumflex femoral artery": [
+   "LCFA"
+  ],
+  "Superior anorectal artery": [
+   "Superior rectal artery",
+   "Superior hemorrhoidal artery"
+  ],
+  "Gastroduodenal artery": [
+   "GDA"
+  ],
+  "Thoraco-acromial artery": [
+   "Thoracoacromial trunk"
+  ],
+  "Superior vena cava": [
+   "SVC"
+  ],
+  "Inferior vena cava (abdominal part)": [
+   "IVC"
+  ],
+  "Inferior vena cava (thoracic part)": [
+   "IVC"
+  ],
+  "Internal jugular vein": [
+   "IJ",
+   "IJV"
+  ],
+  "External jugular vein": [
+   "EJ",
+   "EJV"
+  ],
+  "Great saphenous vein": [
+   "GSV",
+   "Greater saphenous vein",
+   "Long saphenous vein"
+  ],
+  "Small saphenous vein": [
+   "SSV",
+   "Lesser saphenous vein",
+   "Short saphenous vein"
+  ],
+  "Hepatic portal vein": [
+   "Portal vein"
+  ],
+  "Median cubital vein": [
+   "Antecubital vein"
+  ],
+  "Superior mesenteric vein": [
+   "SMV"
+  ],
+  "Inferior mesenteric vein": [
+   "IMV"
+  ],
+  "Left brachiocephalic vein": [
+   "Left innominate vein"
+  ],
+  "Right brachiocephalic vein": [
+   "Right innominate vein"
+  ],
+  "Left atrioventricular valve": [
+   "Mitral valve",
+   "Bicuspid valve"
+  ],
+  "Right atrioventricular valve": [
+   "Tricuspid valve"
+  ],
+  "Right ventricle": [
+   "RV"
+  ],
+  "Left ventricle": [
+   "LV"
+  ],
+  "Right atrium": [
+   "RA"
+  ],
+  "Left atrium": [
+   "LA"
+  ],
+  "Olfactory nerve (I)": [
+   "CN I",
+   "CN 1"
+  ],
+  "Optic nerve (II)": [
+   "CN II",
+   "CN 2"
+  ],
+  "Oculomotor nerve (III)": [
+   "CN III",
+   "CN 3"
+  ],
+  "Trochlear nerve (IV)": [
+   "CN IV",
+   "CN 4"
+  ],
+  "Trigeminal nerve (V)": [
+   "CN V",
+   "CN 5"
+  ],
+  "Abducens nerve (VI)": [
+   "CN VI",
+   "CN 6"
+  ],
+  "Facial nerve (VII)": [
+   "CN VII",
+   "CN 7"
+  ],
+  "Vestibulocochlear nerve (VIII)": [
+   "CN VIII",
+   "CN 8"
+  ],
+  "Glossopharyngeal nerve (IX)": [
+   "CN IX",
+   "CN 9"
+  ],
+  "Vagus nerve (X)": [
+   "CN X",
+   "CN 10"
+  ],
+  "Accessory nerve (XI)": [
+   "CN XI",
+   "CN 11",
+   "Spinal accessory nerve"
+  ],
+  "Hypoglossal nerve (XII)": [
+   "CN XII",
+   "CN 12"
+  ],
+  "Ophthalmic nerve": [
+   "CN V1",
+   "V1"
+  ],
+  "Maxillary nerve": [
+   "CN V2",
+   "V2"
+  ],
+  "Mandibular nerve": [
+   "CN V3",
+   "V3"
+  ],
+  "Lateral femoral cutaneous nerve": [
+   "LFCN"
+  ],
+  "Common fibular nerve": [
+   "Common peroneal nerve"
+  ],
+  "Deep fibular nerve": [
+   "Deep peroneal nerve"
+  ],
+  "Superficial fibular nerve": [
+   "Superficial peroneal nerve"
+  ],
+  "Anterior interosseous nerve of forearm": [
+   "AIN"
+  ],
+  "Posterior interosseous nerve of forearm": [
+   "PIN"
+  ],
+  "Thoracodorsal nerve": [
+   "Nerve to latissimus dorsi"
+  ],
+  "Superior trunk of brachial plexus": [
+   "Upper trunk"
+  ],
+  "Inferior trunk of brachial plexus": [
+   "Lower trunk"
+  ],
+  "Medial brachial cutaneous nerve": [
+   "Medial cutaneous nerve of arm"
+  ],
+  "Medial antebrachial cutaneous nerve": [
+   "Medial cutaneous nerve of forearm"
+  ],
+  "Lateral antebrachial cutaneous nerve": [
+   "Lateral cutaneous nerve of forearm"
+  ],
+  "Lateral plantar nerve": [
+   "LPN"
+  ],
+  "Medial plantar nerve": [
+   "MPN"
+  ],
+  "Sympathetic trunk": [
+   "Sympathetic chain"
+  ],
+  "Spinal ganglion": [
+   "Dorsal root ganglion",
+   "DRG"
+  ],
+  "Anterior root of spinal nerve": [
+   "Ventral root"
+  ],
+  "Posterior root of spinal nerve": [
+   "Dorsal root"
+  ],
+  "Transverse temporal gyri": [
+   "Heschl gyri"
+  ],
+  "Superior temporal gyrus (lateral part)": [
+   "STG"
+  ],
+  "Central sulcus": [
+   "Fissure of Rolando",
+   "Rolandic fissure"
+  ],
+  "Amygdaloid body": [
+   "Amygdala"
+  ],
+  "Aqueduct of midbrain": [
+   "Cerebral aqueduct",
+   "Aqueduct of Sylvius"
+  ],
+  "Adenohypophysis": [
+   "Anterior pituitary"
+  ],
+  "Neurohypophysis": [
+   "Posterior pituitary"
+  ],
+  "Hypophysis": [
+   "Pituitary gland"
+  ],
+  "Hypophysial fossa": [
+   "Pituitary fossa"
+  ],
+  "Medulla oblongata": [
+   "Medulla"
+  ],
+  "Lateral geniculate body": [
+   "LGN",
+   "Lateral geniculate nucleus"
+  ],
+  "Medial geniculate body": [
+   "MGN",
+   "Medial geniculate nucleus"
+  ],
+  "Base of peduncle": [
+   "Crus cerebri"
+  ],
+  "Nucleus of solitary tract": [
+   "Nucleus tractus solitarius",
+   "NTS"
+  ],
+  "Lentiform nucleus": [
+   "Lenticular nucleus"
+  ],
+  "Accessory nucleus of oculomotor nerve": [
+   "Edinger-Westphal nucleus"
+  ],
+  "Tonsil of cerebellum": [
+   "Cerebellar tonsil"
+  ],
+  "Posterior nucleus of vagus nerve": [
+   "Dorsal motor nucleus of vagus"
+  ],
+  "Straight gyrus (gyrus rectus)": [
+   "Gyrus rectus"
+  ],
+  "Gracile fasciculus": [
+   "Fasciculus gracilis"
+  ],
+  "Cuneate fasciculus": [
+   "Fasciculus cuneatus"
+  ],
+  "Posterior funiculus": [
+   "Dorsal columns"
+  ],
+  "Posterolateral tract": [
+   "Lissauer tract"
+  ],
+  "Anterior horn of spinal cord": [
+   "Ventral horn"
+  ],
+  "Posterior horn of spinal cord": [
+   "Dorsal horn"
+  ],
+  "Auditory tube": [
+   "Eustachian tube",
+   "Pharyngotympanic tube"
+  ],
+  "Tympanic membrane": [
+   "Eardrum"
+  ],
+  "Malleus": [
+   "Hammer"
+  ],
+  "Incus": [
+   "Anvil"
+  ],
+  "Stapes": [
+   "Stirrup"
+  ],
+  "Zonular fibres": [
+   "Zonules of Zinn",
+   "Suspensory ligament of lens"
+  ],
+  "Vitreous body": [
+   "Vitreous humor"
+  ],
+  "Sphincter pupillae": [
+   "Pupillary sphincter"
+  ],
+  "Sclera": [
+   "White of eye"
+  ],
+  "Lacrimal gland": [
+   "Tear gland"
+  ],
+  "Nasolacrimal duct": [
+   "Tear duct"
+  ],
+  "Oesophagus": [
+   "Esophagus",
+   "Gullet"
+  ],
+  "Vermiform appendix": [
+   "Appendix"
+  ],
+  "Bile duct": [
+   "Common bile duct",
+   "CBD"
+  ],
+  "Pancreatic duct": [
+   "Duct of Wirsung"
+  ],
+  "Accessory pancreatic duct": [
+   "Duct of Santorini"
+  ],
+  "Trachea": [
+   "Windpipe"
+  ],
+  "Larynx": [
+   "Voice box"
+  ],
+  "Suprarenal gland": [
+   "Adrenal gland"
+  ],
+  "Parotid duct": [
+   "Stensen duct"
+  ],
+  "Submandibular duct": [
+   "Wharton duct"
+  ],
+  "Ductus deferens": [
+   "Vas deferens"
+  ],
+  "Seminal gland": [
+   "Seminal vesicle"
+  ],
+  "Testis": [
+   "Testicle"
+  ],
+  "Urinary bladder": [
+   "Bladder"
+  ],
+  "Palatine tonsil": [
+   "Tonsil"
+  ],
+  "Uvula of palate": [
+   "Uvula"
+  ],
+  "Right main bronchus": [
+   "Right mainstem bronchus"
+  ],
+  "Left main bronchus": [
+   "Left mainstem bronchus"
+  ],
+  "Pharyngeal lymphoid ring": [
+   "Waldeyer ring"
+  ],
+  "Pineal gland": [
+   "Epiphysis cerebri"
+  ],
+  "Small intestine": [
+   "Small bowel"
+  ],
+  "Patella": [
+   "Kneecap"
+  ],
+  "Clavicle": [
+   "Collarbone"
+  ],
+  "Scapula": [
+   "Shoulder blade"
+  ],
+  "Mandible": [
+   "Jawbone",
+   "Lower jaw"
+  ],
+  "Maxilla": [
+   "Upper jaw"
+  ],
+  "Calcaneus": [
+   "Heel bone"
+  ],
+  "Coccyx": [
+   "Tailbone"
+  ],
+  "Sternum": [
+   "Breastbone"
+  ],
+  "Tibia": [
+   "Shinbone"
+  ],
+  "Femur": [
+   "Thighbone"
+  ],
+  "Zygomatic bone": [
+   "Cheekbone",
+   "Zygoma"
+  ],
+  "Vertebral column": [
+   "Spine",
+   "Backbone"
+  ],
+  "Hip bone": [
+   "Innominate bone",
+   "Os coxae"
+  ],
+  "Scaphoid bone": [
+   "Carpal navicular"
+  ],
+  "Trapezium bone": [
+   "Greater multangular"
+  ],
+  "Inferior nasal concha bone": [
+   "Inferior turbinate"
+  ],
+  "Manubrium of sternum": [
+   "Manubrium"
+  ],
+  "Laryngeal prominence": [
+   "Adam's apple"
+  ],
+  "Sternal angle": [
+   "Angle of Louis"
+  ],
+  "Anterior superior iliac spine": [
+   "ASIS"
+  ],
+  "Anterior inferior iliac spine": [
+   "AIIS"
+  ],
+  "Posterior superior iliac spine": [
+   "PSIS"
+  ],
+  "Posterior inferior iliac spine": [
+   "PIIS"
+  ],
+  "Radial groove": [
+   "Spiral groove",
+   "Groove for radial nerve"
+  ],
+  "Intertubercular sulcus": [
+   "Bicipital groove"
+  ],
+  "Dorsal radial tubercle": [
+   "Lister tubercle"
+  ],
+  "Tubercle of iliotibial tract": [
+   "Gerdy tubercle"
+  ],
+  "Dens axis": [
+   "Odontoid process"
+  ],
+  "Olecranon": [
+   "Point of elbow"
+  ],
+  "Ischial tuberosity": [
+   "Sit bone"
+  ],
+  "Pterygoid canal": [
+   "Vidian canal"
+  ],
+  "Greater tubercle": [
+   "Greater tuberosity of humerus"
+  ],
+  "Lesser tubercle": [
+   "Lesser tuberosity of humerus"
+  ],
+  "External occipital protuberance": [
+   "Inion"
+  ],
+  "Scapular notch": [
+   "Suprascapular notch"
+  ],
+  "Capitulum of humerus": [
+   "Capitellum"
+  ],
+  "Glenoid fossa": [
+   "Glenoid cavity"
+  ],
+  "Radial tuberosity": [
+   "Bicipital tuberosity"
+  ],
+  "Fovea for ligament of head of femur": [
+   "Fovea capitis"
+  ],
+  "Tarsal sinus": [
+   "Sinus tarsi"
+  ],
+  "Lingula of left lung": [
+   "Lingula"
+  ],
+  "Radial foveola": [
+   "Anatomical snuffbox"
+  ],
+  "Umbilicus": [
+   "Belly button",
+   "Navel"
+  ],
+  "Cubital fossa": [
+   "Antecubital fossa"
+  ],
+  "Inguinal region": [
+   "Groin"
+  ],
+  "Epigastric region": [
+   "Epigastrium"
+  ],
+  "Large intestine": [
+   "Large bowel"
+  ],
+  "Hilum of lung": [
+   "Pulmonary hilum"
+  ],
+  "Middle cerebral artery (M1 segment)": [
+   "M1"
+  ],
+  "Extensor digiti minimi": [
+   "EDM"
+  ],
+  "Carpometacarpal joints": [
+   "CMC joints"
+  ],
+  "Tarsometatarsal joints": [
+   "Lisfranc joint"
+  ],
+  "Anterior longitudinal ligament": [
+   "ALL"
+  ],
+  "Posterior longitudinal ligament": [
+   "PLL"
+  ],
+  "Middle meningeal artery": [
+   "MMA"
+  ],
+  "Lateral occipitotemporal gyrus": [
+   "Fusiform gyrus"
+  ],
+  "Infundibular stalk": [
+   "Pituitary stalk"
+  ],
+  "Right gastro-omental vein": [
+   "Right gastroepiploic vein"
+  ],
+  "Left gastro-omental vein": [
+   "Left gastroepiploic vein"
+  ],
+  "Extensor digitorum": [
+   "EDC"
+  ],
+  "Extensor indicis": [
+   "EIP"
+  ]
+ },
+ "related": {
+  "Tibiofibular syndesmosis": [
+   "High ankle sprain"
+  ],
+  "Descending part of iliofemoral ligament": [
+   "Y ligament of Bigelow"
+  ],
+  "Transverse part of iliofemoral ligament": [
+   "Y ligament of Bigelow"
+  ],
+  "Metacarpophalangeal joints": [
+   "Knuckles"
+  ],
+  "Interphalangeal joints of hand": [
+   "PIP and DIP joints"
+  ],
+  "Median cricothyroid ligament": [
+   "Cricothyrotomy site"
+  ],
+  "Flexor retinaculum of wrist": [
+   "Roof of carpal tunnel",
+   "Carpal tunnel"
+  ],
+  "Flexor retinaculum of ankle": [
+   "Roof of tarsal tunnel",
+   "Tarsal tunnel"
+  ],
+  "Palmar aponeurosis": [
+   "Dupuytren contracture"
+  ],
+  "Tendon sheath - abd. pollicis longus - ext. pollicis brevis": [
+   "De Quervain tenosynovitis"
+  ],
+  "Posterior compartment of thigh": [
+   "Hamstrings"
+  ],
+  "Superficial part of posterior compartment of leg": [
+   "Triceps surae",
+   "Calf muscles"
+  ],
+  "Medial compartment of thigh": [
+   "Hip adductors",
+   "Groin muscles"
+  ],
+  "Superficial gluteal muscles": [
+   "Glutes"
+  ],
+  "Infrahyoid muscles": [
+   "Strap muscles"
+  ],
+  "Rectus abdominis muscle": [
+   "Abs",
+   "Six-pack"
+  ],
+  "Humero-ulnar head of flexor digitorum superficialis": [
+   "FDS",
+   "Flexor digitorum superficialis"
+  ],
+  "Radial head of flexor digitorum superficialis": [
+   "FDS",
+   "Flexor digitorum superficialis"
+  ],
+  "Extensor carpi radialis brevis": [
+   "Tennis elbow"
+  ],
+  "Vastus medialis muscle": [
+   "VMO",
+   "Quadriceps",
+   "Quads"
+  ],
+  "Humeral head of flexor carpi ulnaris": [
+   "FCU",
+   "Flexor carpi ulnaris"
+  ],
+  "Ulnar head of flexor carpi ulnaris": [
+   "FCU",
+   "Flexor carpi ulnaris"
+  ],
+  "Humeral head of extensor carpi ulnaris": [
+   "ECU",
+   "Extensor carpi ulnaris"
+  ],
+  "Ulnar head of extensor carpi ulnaris": [
+   "ECU",
+   "Extensor carpi ulnaris"
+  ],
+  "Humeral head of pronator teres": [
+   "Pronator teres"
+  ],
+  "Ulnar head of pronator teres": [
+   "Pronator teres"
+  ],
+  "Posterior crico-arytenoid muscle": [
+   "Vocal cord abductor"
+  ],
+  "Superficial part of masseter": [
+   "Masseter"
+  ],
+  "Deep part of masseter": [
+   "Masseter"
+  ],
+  "Transversus abdominis muscle": [
+   "TrA"
+  ],
+  "Anterior interventricular artery": [
+   "Widowmaker"
+  ],
+  "Abdominal aorta": [
+   "AAA"
+  ],
+  "Internal thoracic artery": [
+   "LIMA"
+  ],
+  "Left common carotid artery": [
+   "Carotid pulse"
+  ],
+  "Right common carotid artery": [
+   "Carotid pulse"
+  ],
+  "Femoral artery": [
+   "SFA",
+   "Superficial femoral artery",
+   "Femoral pulse"
+  ],
+  "Dorsalis pedis artery": [
+   "DP pulse"
+  ],
+  "Posterior tibial artery": [
+   "PT pulse"
+  ],
+  "Radial artery": [
+   "Radial pulse"
+  ],
+  "Brachial artery": [
+   "Blood pressure cuff artery"
+  ],
+  "Distal lateral striate branches": [
+   "Lenticulostriate arteries"
+  ],
+  "Proximal lateral striate branches": [
+   "Lenticulostriate arteries"
+  ],
+  "Superior labial artery": [
+   "Kiesselbach plexus supply",
+   "Epistaxis"
+  ],
+  "Median cubital vein": [
+   "Venipuncture vein"
+  ],
+  "Septal papillary muscle of right ventricle": [
+   "Muscle of Lancisi"
+  ],
+  "Ulnar nerve": [
+   "Funny bone",
+   "Cubital tunnel"
+  ],
+  "Lateral femoral cutaneous nerve": [
+   "Meralgia paresthetica"
+  ],
+  "Common fibular nerve": [
+   "Foot drop"
+  ],
+  "Long thoracic nerve": [
+   "Nerve to serratus anterior",
+   "Winged scapula"
+  ],
+  "Median nerve": [
+   "Carpal tunnel syndrome"
+  ],
+  "Superior trunk of brachial plexus": [
+   "Erb point",
+   "Erb palsy"
+  ],
+  "Inferior trunk of brachial plexus": [
+   "Klumpke palsy"
+  ],
+  "Precentral gyrus": [
+   "Primary motor cortex",
+   "M1 cortex"
+  ],
+  "Postcentral gyrus": [
+   "Primary somatosensory cortex",
+   "S1 cortex"
+  ],
+  "Transverse temporal gyri": [
+   "Primary auditory cortex"
+  ],
+  "Triangular part of inferior frontal gyrus": [
+   "Broca area"
+  ],
+  "Opercular part of inferior frontal gyrus": [
+   "Broca area"
+  ],
+  "Superior temporal gyrus (lateral part)": [
+   "Wernicke area"
+  ],
+  "Calcarine sulcus": [
+   "Primary visual cortex"
+  ],
+  "Corpus striatum": [
+   "Basal ganglia"
+  ],
+  "Tonsil of cerebellum": [
+   "Chiari malformation"
+  ],
+  "Gracile fasciculus": [
+   "Dorsal column"
+  ],
+  "Cuneate fasciculus": [
+   "Dorsal column"
+  ],
+  "Lateral corticospinal tract": [
+   "Pyramidal tract",
+   "CST"
+  ],
+  "Spinal dura": [
+   "Thecal sac",
+   "Dura mater"
+  ],
+  "Cranial dura": [
+   "Dura mater"
+  ],
+  "Pharynx": [
+   "Throat"
+  ],
+  "Major salivary glands": [
+   "Salivary glands"
+  ],
+  "Free taenia": [
+   "Taenia coli"
+  ],
+  "Posterior segment of liver (I)": [
+   "Caudate lobe segment"
+  ],
+  "Greater omentum": [
+   "Policeman of the abdomen"
+  ],
+  "Talus": [
+   "Ankle bone"
+  ],
+  "Hip bone": [
+   "Pelvis"
+  ],
+  "Ribs": [
+   "Rib cage"
+  ],
+  "Mental protuberance": [
+   "Chin prominence"
+  ],
+  "Tibial tuberosity": [
+   "Osgood-Schlatter"
+  ],
+  "Pars interarticularis of vertebral arch": [
+   "Pars defect",
+   "Spondylolysis"
+  ],
+  "Porta hepatis": [
+   "Hilum of liver"
+  ],
+  "Uncinate process of vertebra": [
+   "Luschka joint"
+  ],
+  "Medial epicondyle of humerus": [
+   "Golfer's elbow",
+   "Common flexor origin"
+  ],
+  "Lateral epicondyle of humerus": [
+   "Common extensor origin",
+   "Tennis elbow",
+   "Lateral epicondylitis"
+  ],
+  "Hypoglossal canal": [
+   "CN XII foramen"
+  ],
+  "Foramen rotundum": [
+   "V2 foramen"
+  ],
+  "Foramen ovale": [
+   "V3 foramen"
+  ],
+  "Foramen spinosum": [
+   "Middle meningeal artery foramen"
+  ],
+  "Popliteal fossa": [
+   "Back of knee"
+  ],
+  "Hypogastric region": [
+   "Suprapubic region"
+  ],
+  "Mammary region": [
+   "Breast"
+  ],
+  "Right lobe of thymus": [
+   "Thymus gland"
+  ],
+  "Left lobe of thymus": [
+   "Thymus gland"
+  ],
+  "Pectoral region": [
+   "Chest"
+  ],
+  "Posterior ramus of lateral sulcus": [
+   "Sylvian fissure",
+   "Lateral fissure"
+  ],
+  "Ascending ramus of lateral sulcus": [
+   "Sylvian fissure",
+   "Lateral fissure"
+  ],
+  "Anterior horizontal ramus of lateral sulcus": [
+   "Sylvian fissure",
+   "Lateral fissure"
+  ],
+  "Lateral spinothalamic tract": [
+   "STT"
+  ],
+  "Anterior corticospinal tract": [
+   "CST"
+  ],
+  "Anterior spinothalamic tract": [
+   "STT"
+  ],
+  "Articular disc of distal radio-ulnar joint": [
+   "TFCC"
+  ],
+  "Palmar radio-ulnar ligament": [
+   "TFCC"
+  ],
+  "Dorsal radio-ulnar ligament": [
+   "TFCC"
+  ],
+  "Ulnolunate ligament": [
+   "TFCC"
+  ],
+  "Ulnotriquetral ligament": [
+   "TFCC"
+  ],
+  "Posterior septal branches of sphenopalatine artery": [
+   "Kiesselbach plexus supply",
+   "Epistaxis"
+  ],
+  "Anterior septal branches of anterior ethmoidal artery": [
+   "Kiesselbach plexus supply",
+   "Epistaxis"
+  ],
+  "Greater palatine artery": [
+   "Kiesselbach plexus supply",
+   "Epistaxis"
+  ],
+  "Middle cerebral artery (M1 segment)": [
+   "MCA"
+  ],
+  "Insular branches of middle cerebral artery (M2 segment)": [
+   "MCA"
+  ],
+  "Middle cerebral artery (M3 segment)": [
+   "MCA"
+  ],
+  "Rectus femoris muscle": [
+   "Quadriceps",
+   "Quads"
+  ],
+  "Vastus lateralis muscle": [
+   "Quadriceps",
+   "Quads"
+  ],
+  "Vastus intermedius muscle": [
+   "Quadriceps",
+   "Quads"
+  ],
+  "Radial collateral ligament": [
+   "Lateral collateral ligament of elbow"
+  ],
+  "Pelvic diaphragm": [
+   "Pelvic floor"
+  ],
+  "Cranium": [
+   "Skull"
+  ],
+  "Intervertebral symphysis": [
+   "Disks"
+  ],
+  "Annular ligament of radius": [
+   "Nursemaid's elbow"
+  ],
+  "Groove for ulnar nerve": [
+   "Cubital tunnel"
+  ],
+  "Radial nerve": [
+   "Wrist drop",
+   "Saturday night palsy"
+  ],
+  "Superior gluteal nerve": [
+   "Trendelenburg gait"
+  ],
+  "Gluteus medius muscle": [
+   "Trendelenburg gait"
+  ],
+  "Anserine bursa": [
+   "Pes anserinus"
+  ],
+  "Sartorius muscle": [
+   "Pes anserinus"
+  ],
+  "Gracilis muscle": [
+   "Pes anserinus"
+  ],
+  "Semitendinosus muscle": [
+   "Pes anserinus"
+  ],
+  "Subcutaneous prepatellar bursa": [
+   "Housemaid's knee"
+  ],
+  "Talocalcaneal interosseous ligament": [
+   "Subtalar joint"
+  ],
+  "Fifth metacarpal bone": [
+   "Boxer's fracture"
+  ],
+  "Fifth metatarsal bone": [
+   "Jones fracture"
+  ],
+  "Middle meningeal artery": [
+   "Epidural hematoma"
+  ],
+  "Supraclavicular nodes": [
+   "Virchow node"
+  ],
+  "Cardia": [
+   "Lower esophageal sphincter"
+  ],
+  "Levator ani": [
+   "Puborectalis"
+  ]
+ },
+ "absent": [
+  {
+   "name": "Phrenic nerve",
+   "terms": [
+    "C3-C5 nerve to diaphragm"
+   ],
+   "see": [
+    "Diaphragm"
+   ]
+  },
+  {
+   "name": "Recurrent laryngeal nerve",
+   "terms": [
+    "RLN"
+   ],
+   "see": [
+    "Vagus nerve (X)",
+    "Posterior crico-arytenoid muscle"
+   ]
+  },
+  {
+   "name": "Superior laryngeal nerve",
+   "terms": [
+    "SLN"
+   ],
+   "see": [
+    "Vagus nerve (X)"
+   ]
+  },
+  {
+   "name": "Inferior gluteal nerve",
+   "terms": [],
+   "see": [
+    "Gluteus maximus muscle"
+   ]
+  },
+  {
+   "name": "Splanchnic nerves",
+   "terms": [
+    "Greater splanchnic nerve"
+   ],
+   "see": [
+    "Sympathetic trunk"
+   ]
+  },
+  {
+   "name": "Greater occipital nerve",
+   "terms": [],
+   "see": [
+    "Occipitalis muscle"
+   ]
+  },
+  {
+   "name": "Cervical plexus",
+   "terms": [
+    "Ansa cervicalis",
+    "Great auricular nerve",
+    "Lesser occipital nerve"
+   ],
+   "see": [
+    "Sternocleidomastoid muscle"
+   ]
+  },
+  {
+   "name": "Uterus",
+   "terms": [
+    "Womb",
+    "Cervix of uterus",
+    "Endometrium"
+   ],
+   "see": []
+  },
+  {
+   "name": "Ovary",
+   "terms": [
+    "Ovaries"
+   ],
+   "see": []
+  },
+  {
+   "name": "Uterine tube",
+   "terms": [
+    "Fallopian tube"
+   ],
+   "see": []
+  },
+  {
+   "name": "Vagina",
+   "terms": [],
+   "see": []
+  },
+  {
+   "name": "Caecum",
+   "terms": [
+    "Cecum"
+   ],
+   "see": [
+    "Ascending colon"
+   ],
+   "merged": true
+  },
+  {
+   "name": "Sinoatrial node",
+   "terms": [
+    "SA node"
+   ],
+   "see": [
+    "Right atrium"
+   ]
+  },
+  {
+   "name": "Atrioventricular node",
+   "terms": [
+    "AV node",
+    "Bundle of His",
+    "Purkinje fibers"
+   ],
+   "see": [
+    "Right atrium"
+   ]
+  },
+  {
+   "name": "Posterior interventricular artery",
+   "terms": [
+    "PDA",
+    "Posterior descending artery"
+   ],
+   "see": [
+    "Right coronary artery"
+   ]
+  },
+  {
+   "name": "Carpal tunnel",
+   "terms": [
+    "Tunnel of wrist"
+   ],
+   "see": [
+    "Flexor retinaculum of wrist",
+    "Median nerve"
+   ]
+  },
+  {
+   "name": "Thoracic duct",
+   "terms": [],
+   "see": []
+  },
+  {
+   "name": "Cystic duct",
+   "terms": [],
+   "see": [
+    "Bile duct",
+    "Gallbladder"
+   ]
+  },
+  {
+   "name": "Internal acoustic meatus",
+   "terms": [
+    "IAC",
+    "Internal auditory canal"
+   ],
+   "see": [
+    "Temporal bone"
+   ]
+  },
+  {
+   "name": "External acoustic meatus",
+   "terms": [
+    "Ear canal"
+   ],
+   "see": [
+    "Tympanic membrane"
+   ]
+  },
+  {
+   "name": "Internal capsule",
+   "terms": [],
+   "see": [
+    "Lentiform nucleus",
+    "Thalamus"
+   ]
+  },
+  {
+   "name": "Substantia nigra",
+   "terms": [],
+   "see": [
+    "Midbrain"
+   ]
+  },
+  {
+   "name": "Ileum",
+   "terms": [
+    "Terminal ileum"
+   ],
+   "see": [
+    "Jejunum"
+   ],
+   "merged": true
+  },
+  {
+   "name": "Rectum",
+   "terms": [
+    "Anal canal"
+   ],
+   "see": [
+    "Sigmoid colon"
+   ],
+   "merged": true
+  },
+  {
+   "name": "Common hepatic duct",
+   "terms": [],
+   "see": [
+    "Bile duct"
+   ],
+   "merged": true
+  },
+  {
+   "name": "Patellar ligament",
+   "terms": [
+    "Patellar tendon"
+   ],
+   "see": [
+    "Patella",
+    "Tibial tuberosity"
+   ]
+  },
+  {
+   "name": "Quadriceps tendon",
+   "terms": [],
+   "see": [
+    "Rectus femoris muscle",
+    "Patella"
+   ]
+  },
+  {
+   "name": "Superior thyroid artery",
+   "terms": [],
+   "see": [
+    "External carotid artery"
+   ]
+  },
+  {
+   "name": "Lingual artery",
+   "terms": [],
+   "see": [
+    "External carotid artery"
+   ]
+  },
+  {
+   "name": "Transverse ligament of atlas",
+   "terms": [],
+   "see": [
+    "Dens axis"
+   ]
+  },
+  {
+   "name": "Alar ligament",
+   "terms": [],
+   "see": [
+    "Dens axis"
+   ]
+  },
+  {
+   "name": "Middle cerebellar peduncle",
+   "terms": [],
+   "see": [
+    "Pons"
+   ]
+  },
+  {
+   "name": "Stapedius",
+   "terms": [],
+   "see": [
+    "Stapes"
+   ]
+  },
+  {
+   "name": "Trigeminal ganglion",
+   "terms": [
+    "Gasserian ganglion"
+   ],
+   "see": [
+    "Trigeminal nerve (V)"
+   ]
+  },
+  {
+   "name": "Jugular foramen",
+   "terms": [],
+   "see": [
+    "Jugular notch of occipital bone"
+   ]
+  },
+  {
+   "name": "Superior orbital fissure",
+   "terms": [],
+   "see": [
+    "Sphenoid bone"
+   ]
+  },
+  {
+   "name": "Subthalamic nucleus",
+   "terms": [
+    "STN"
+   ],
+   "see": [
+    "Thalamus"
+   ]
+  }
+ ]
+}

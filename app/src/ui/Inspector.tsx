@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import * as st from '../store';
 import { cmd } from '../controller';
+import { idsNamed, type MuscleFacts, type NerveFacts } from '../data/study';
 import { isGroup, isLandmark, isStructure, sideLabel, type Atlas, type Definition, type Structure, type Landmark, type Group } from '../data/atlas';
 import { SYSTEM_BY_KEY, LAYER_LABEL } from '../data/layers';
 import { Icon } from './icons';
@@ -8,7 +9,7 @@ import { Icon } from './icons';
 export function Inspector() {
   const a = st.atlas.value;
   const id = st.focusNode.value;
-  if (!a || !id) return null;
+  if (!a || !id || st.quiz.value) return null; // the quiz panel sits here, and this would show its answers
   const n = a.get(id);
   if (!n) return null;
   const sel = st.selection.value;
@@ -23,6 +24,7 @@ export function Inspector() {
 }
 
 function Header({ kicker, color, name, chips, latin, ta2, onClose }: { kicker: string; color: string; name: string; chips?: preact.ComponentChildren; latin?: string; ta2?: number; onClose: () => void }) {
+  const also = st.atlas.value!.study.aliases[name];
   return (
     <header class="insp-head">
       <div class="kicker"><span class="swatch" style={{ background: color }} />{kicker}
@@ -31,6 +33,7 @@ function Header({ kicker, color, name, chips, latin, ta2, onClose }: { kicker: s
       <h2>{name}</h2>
       {chips && <div class="chips-row">{chips}</div>}
       {latin && <div class="latin"><i>{latin}</i>{ta2 ? <span class="ta2" title="Terminologia Anatomica 2nd edition ID">TA2 {ta2}</span> : null}</div>}
+      {also && <div class="also">Also: {also.join(', ')}</div>}
     </header>
   );
 }
@@ -52,6 +55,7 @@ function StructureView({ a, s }: { a: Atlas; s: Structure }) {
   const sys = SYSTEM_BY_KEY[s.system];
   const isAttach = s.kind !== 'structure';
   const lms = a.landmarksByHost.get(s.id) ?? [];
+  const muscle = a.study.muscle.get(s.name), nerve = a.study.nerve.get(s.name);
   const other = s.side ? a.byName.get(s.name)?.find((x) => x.side && x.side !== s.side) : undefined;
   return (
     <>
@@ -75,6 +79,7 @@ function StructureView({ a, s }: { a: Atlas; s: Structure }) {
           ? <Action icon="eye" label="Show" k="H" run={() => { st.unhide([s.id]); st.select([s.id]); }} />
           : <Action icon="eyeOff" label="Hide" k="H" run={() => cmd.hideSelection()} />}
         <Action icon="target" label={st.isolated.value && (!st.selection.value.length || (st.isolated.value.size === st.selection.value.length && st.selection.value.every((x) => st.isolated.value!.has(x)))) ? 'Exit isolate' : 'Isolate'} k="I" run={() => cmd.isolateSelection()} />
+        <Action icon="scalpel" label="Uncover" k="U" run={() => cmd.uncover()} />
         {other && <Action icon="flip" label={`Add ${other.side === 'L' ? 'left' : 'right'}`} run={() => st.select([...new Set([...st.selection.value, other.id])], s.id)} />}
       </div>
       {isAttach && s.muscles && s.muscles.length > 0 && (
@@ -84,31 +89,105 @@ function StructureView({ a, s }: { a: Atlas; s: Structure }) {
           {s.parent && <><h4>On</h4><LinkRow a={a} id={s.parent} /></>}
         </div>
       )}
-      {s.attach && s.attach.length > 0 && <Attachments a={a} s={s} />}
+      {muscle ? <MuscleBlock a={a} m={muscle} s={s} /> : s.attach && s.attach.length > 0 && <Attachments a={a} s={s} />}
+      {nerve && <NerveBlock a={a} name={s.name} n={nerve} side={s.side} />}
       {lms.length > 0 && <Landmarks lms={lms} bony={s.layer.startsWith('skeletal')} />}
       <Description a={a} defKey={s.def} />
     </>
   );
 }
 
-function Attachments({ a, s }: { a: Atlas; s: Structure }) {
-  const items = s.attach!.map((id) => a.byId.get(id) as Structure).filter(Boolean);
-  const bones = (kind: 'origin' | 'insertion') => {
-    const out = new Map<string, string>();
-    for (const x of items) if (x.kind === kind && x.parent) {
-      const host = a.byId.get(x.parent);
-      if (host) out.set(host.id, host.name);
-    }
-    return [...out.entries()];
+/** The five things asked about any muscle. Origin and insertion keep the colours of the areas drawn on the bone. */
+function MuscleBlock({ a, m, s }: { a: Atlas; m: MuscleFacts; s?: Structure }) {
+  const bones = s ? attachedBones(a, s) : { origin: [], insertion: [] };
+  return (
+    <div class="block">
+      <div class="block-head">
+        <h4>Key facts</h4>
+        {s?.attach && s.attach.length > 0 && <AttachToggle />}
+      </div>
+      <dl class="facts">
+        <dt><span class="att-dot origin" />Origin</dt><dd>{m.origin}<BoneLinks bones={bones.origin} /></dd>
+        <dt><span class="att-dot insertion" />Insertion</dt><dd>{m.insertion}<BoneLinks bones={bones.insertion} /></dd>
+        <dt>Action</dt><dd>{m.action}</dd>
+        <dt>Nerve</dt>
+        <dd>{m.nerve.map((n) => {
+          const t = n.link ? idsNamed(a, n.link, s?.side) : null;
+          return (
+            <div key={n.name}>
+              {t ? <button class="link" title={`Show the ${n.link} with this muscle`} onClick={() => cmd.reveal([...t.ids, ...(s ? [s.id] : [])], t.node)}>{n.name}</button> : n.name}
+              {n.roots && <span class="roots">{n.roots}</span>}
+            </div>
+          );
+        })}</dd>
+        {m.clinical && <><dt>Clinical</dt><dd>{m.clinical}</dd></>}
+      </dl>
+    </div>
+  );
+}
+
+function BoneLinks({ bones }: { bones: [string, string][] }) {
+  if (!bones.length) return null;
+  return <div class="bone-links">{bones.slice(0, 4).map(([id, name]) => <button key={id} class="link" onClick={() => cmd.reveal([id])}>{name}</button>)}{bones.length > 4 && <span class="count">+{bones.length - 4}</span>}</div>;
+}
+
+function NerveBlock({ a, name, n, side }: { a: Atlas; name: string; n: NerveFacts; side: Structure['side'] }) {
+  const muscles = a.study.suppliedBy(name, a);
+  const showAll = () => {
+    const self = idsNamed(a, name, side);
+    const ids = muscles.flatMap((m) => idsNamed(a, m, side)?.ids ?? []);
+    cmd.reveal([...new Set([...(self?.ids ?? []), ...ids])], self?.node);
   };
-  const o = bones('origin'), i = bones('insertion');
+  return (
+    <>
+      <div class="block">
+        <h4>Key facts</h4>
+        <dl class="facts">
+          {!n.roots.startsWith('CN') ? <><dt>Roots</dt><dd>{n.roots}</dd></> : !name.includes('(') && <><dt>Part of</dt><dd>{n.roots}</dd></>}
+          {n.motor && <><dt>Motor</dt><dd>{n.motor}</dd></>}
+          {n.sensory && <><dt>Sensory</dt><dd>{n.sensory}</dd></>}
+          {n.injury && <><dt>Lesion</dt><dd>{n.injury}</dd></>}
+        </dl>
+      </div>
+      {muscles.length > 0 && (
+        <div class="block">
+          <div class="block-head">
+            <h4>Muscles supplied <span class="count">{muscles.length}</span></h4>
+            <button class="mini-toggle" onClick={showAll}><Icon name="eye" size={13} />Show all</button>
+          </div>
+          <div class="link-list">{muscles.map((m) => { const t = idsNamed(a, m, side); return t && <LinkRow key={m} a={a} id={t.node} ids={t.ids} />; })}</div>
+        </div>
+      )}
+    </>
+  );
+}
+
+function AttachToggle() {
+  const on = st.attachmentsOn.value;
+  return (
+    <button class={'mini-toggle' + (on ? ' on' : '')} title="Attachment areas on the bone: red origin, blue insertion" onClick={() => (st.attachmentsOn.value = !on)}>
+      <Icon name={on ? 'eye' : 'eyeOff'} size={13} />{on ? 'On bone' : 'Hidden'}
+    </button>
+  );
+}
+
+function attachedBones(a: Atlas, s: Structure): Record<'origin' | 'insertion', [string, string][]> {
+  const out = { origin: new Map<string, string>(), insertion: new Map<string, string>() };
+  for (const id of s.attach ?? []) {
+    const x = a.byId.get(id) as Structure | undefined;
+    const host = x?.parent ? a.byId.get(x.parent) : undefined;
+    if (x && host && x.kind !== 'structure') out[x.kind].set(host.id, host.name);
+  }
+  return { origin: [...out.origin], insertion: [...out.insertion] };
+}
+
+function Attachments({ a, s }: { a: Atlas; s: Structure }) {
+  const { origin: o, insertion: i } = attachedBones(a, s);
   return (
     <div class="block">
       <div class="block-head">
         <h4>Attachments</h4>
-        <button class={'mini-toggle' + (st.attachmentsOn.value ? ' on' : '')} onClick={() => (st.attachmentsOn.value = !st.attachmentsOn.value)}>
-          <Icon name={st.attachmentsOn.value ? 'eye' : 'eyeOff'} size={13} />{st.attachmentsOn.value ? 'Shown' : 'Hidden'}
-        </button>
+        <AttachToggle />
       </div>
       {o.length > 0 && <div class="att"><span class="att-dot origin" />Origin<div class="att-list">{o.map(([id, name]) => <LinkRow key={id} a={a} id={id} label={name} />)}</div></div>}
       {i.length > 0 && <div class="att"><span class="att-dot insertion" />Insertion<div class="att-list">{i.map(([id, name]) => <LinkRow key={id} a={a} id={id} label={name} />)}</div></div>}
@@ -172,6 +251,8 @@ function GroupView({ a, g }: { a: Atlas; g: Group }) {
           ? <Action icon="eye" label="Show all" run={() => st.unhide(desc)} />
           : <Action icon="eyeOff" label="Hide all" run={() => { st.hide(desc); st.notify(`Hid ${g.name}`, { label: 'Undo', run: st.undo }); }} />}
       </div>
+      {a.study.muscle.has(g.name) && <MuscleBlock a={a} m={a.study.muscle.get(g.name)!} />}
+      {a.study.nerve.has(g.name) && <NerveBlock a={a} name={g.name} n={a.study.nerve.get(g.name)!} side="" />}
       <div class="block">
         <h4>Contains</h4>
         <div class="link-list">{kids.slice(0, 60).map((k) => <LinkRow key={k} a={a} id={k} />)}</div>
@@ -191,18 +272,19 @@ function MultiList({ a, ids }: { a: Atlas; ids: string[] }) {
   );
 }
 
-function LinkRow({ a, id, label }: { a: Atlas; id: string; label?: string }) {
+/** ids narrows a group to some of its members, such as one side. */
+function LinkRow({ a, id, label, ids }: { a: Atlas; id: string; label?: string; ids?: string[] }) {
   const n = a.byId.get(id);
   if (!n) return null;
   const s = isStructure(n) ? n : null;
   const sys = SYSTEM_BY_KEY[(s?.system ?? (n as Group).system ?? 'skeletal') as keyof typeof SYSTEM_BY_KEY];
   return (
-    <button class="link-row" onClick={() => (s ? cmd.reveal([id]) : cmd.reveal(a.descendants(id).slice(0, 600), id))}
+    <button class="link-row" onClick={() => (s ? cmd.reveal([id]) : cmd.reveal((ids ?? a.descendants(id)).slice(0, 600), id))}
       onMouseEnter={() => s && (st.hovered.value = { id, x: -1, y: -1 })} onMouseLeave={() => (st.hovered.value = null)}>
       <span class="swatch sm" style={{ background: sys?.color }} />
       <span class="lr-name">{label ?? n.name}</span>
       {s?.side && <span class="side-mini">{s.side}</span>}
-      {!s && <span class="count">{a.descendants(id).length}</span>}
+      {!s && <span class="count">{(ids ?? a.descendants(id)).length}</span>}
     </button>
   );
 }
@@ -244,7 +326,7 @@ function Description({ a, defKey }: { a: Atlas; defKey?: string }) {
       ))}
       <div class="desc-foot">
         {rest.length > 0 && <button class="link" onClick={() => setMore(!more)}>{more ? 'Show less' : 'Read more'}</button>}
-        {def.url && <a class="link src" href={def.url} target="_blank" rel="noreferrer">Wikipedia · CC BY-SA <Icon name="link" size={12} /></a>}
+        {def.url && <a class="link src" href={def.url} target="_blank" rel="noreferrer">{def.url.includes('wikipedia.org') ? 'Wikipedia · CC BY-SA' : 'Source'} <Icon name="link" size={12} /></a>}
       </div>
     </div>
   );

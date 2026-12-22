@@ -62,6 +62,13 @@ export class LabelLayer {
   }
 
   /** Recompute which labels to show (call after visibility / selection / camera rest). */
+  private marker: { p: THREE.Vector3; owner: string } | null = null;
+  /** A bare ring on one point: the quiz pointing at a landmark without naming it. */
+  setMarker(m: { p: THREE.Vector3; owner: string } | null) {
+    this.marker = m;
+    this.refresh();
+  }
+
   private pending = 0;
   refresh() {
     cancelAnimationFrame(this.pending);
@@ -244,21 +251,42 @@ export class LabelLayer {
         sides[side].push(x);
       }
       const H2 = 30;
+      const boxes: { x0: number; x1: number; y: number }[] = [];
       for (const side of ['l', 'r'] as const) {
         const col = sides[side].sort((a, b) => a.s.y - b.s.y);
         const ys = col.map((x) => x.s.y - 34);
         for (let i = 0; i < ys.length; i++) ys[i] = Math.max(ys[i], i ? ys[i - 1] + H2 : top);
         for (let i = ys.length - 1; i >= 0; i--) ys[i] = Math.min(ys[i], i < ys.length - 1 ? ys[i + 1] - H2 : bottom);
         col.forEach((x, i) => {
-          const y = ys[i];
           const tx = side === 'r' ? Math.min(maxR - x.w, x.s.x + 40) : Math.max(minL + x.w, x.s.x - 40);
+          const x0 = side === 'r' ? tx : tx - x.w, x1 = x0 + x.w;
+          // in a narrow view the two columns can meet in the middle: take the nearest row clear of other labels and of the anchors
+          const blocked = (y: number) =>
+            boxes.some((b) => x0 < b.x1 && x1 > b.x0 && Math.abs(b.y - y) < H2) ||
+            cs.some((o) => o.s.x > x0 - 6 && o.s.x < x1 + 6 && Math.abs(o.s.y - y) < H2 / 2 + 6);
+          let y = ys[i];
+          for (let d = 0; d < H; d += 6) {
+            const free = [ys[i] - d, ys[i] + d].find((v) => v >= top && v <= bottom && !blocked(v));
+            if (free !== undefined) { y = free; break; }
+          }
+          boxes.push({ x0, x1, y });
           x.node.style.transform = side === 'r' ? `translate(${tx}px, ${y}px) translate(0, -50%)` : `translate(${tx}px, ${y}px) translate(-100%, -50%)`;
           const ex = side === 'r' ? tx - 2 : tx + 2;
           const kx = side === 'r' ? ex - 10 : ex + 10;
-          lines += `<path d="M${x.s.x},${x.s.y} L${kx},${y} L${ex},${y}" class="callout"/>`;
+          // a label held over its own anchor by the panels is joined from its near edge instead of its side
+          const over = side === 'r' ? x.s.x > kx : x.s.x < kx;
+          lines += over
+            ? `<path d="M${x.s.x},${x.s.y} L${Math.min(x1 - 8, Math.max(x0 + 8, x.s.x))},${y + Math.sign(x.s.y - y) * 13}" class="callout"/>`
+            : `<path d="M${x.s.x},${x.s.y} L${kx},${y} L${ex},${y}" class="callout"/>`;
           dots += `<circle cx="${x.s.x}" cy="${x.s.y}" r="3.6" class="callout"/>`;
         });
       }
+    }
+
+    if (this.marker) {
+      const e = v.entries.get(this.marker.owner);
+      const s = v.project(e ? this.marker.p.clone().add(e.root.position).sub(e.basePos) : this.marker.p);
+      if (!s.behind) dots += `<circle cx="${s.x}" cy="${s.y}" r="11" class="quiz-ring"/><circle cx="${s.x}" cy="${s.y}" r="3.6" class="landmark"/>`;
     }
 
     for (const [k, n] of this.nodes) if (!used.has(k)) { n.remove(); this.nodes.delete(k); }

@@ -529,6 +529,38 @@ def clean_def(txt):
 used = set(r.get("def") for r in structs_out) | set(r.get("def") for r in lms_out) | set(g.get("def") for g in groups_out)
 defs_out = {k: clean_def(v) for k, v in DEFS.items() if k in used}
 
+# Reviewed corrections (tools/definition_fixes.json): articles about the wrong subject are dropped or swapped for the
+# right one, and sections that are not human anatomy (other species, etymology, culture) are left out.
+DFIX = json.load(open(os.path.join(ROOT, "tools", "definition_fixes.json")))
+skip_headings = set(DFIX["drop_headings"])
+for k, (old, new) in DFIX["replace"].items():
+    first = defs_out[k]["s"][0]["p"]
+    assert old in first[0], k
+    first[0] = first[0].replace(old, new)
+def is_title(p):
+    """Leftover article titles ("/CIRCLE OF WILLIS"), editor's notes and stray characters before the text."""
+    return len(p) < 2 or p.startswith("!") or (not p.startswith("-") and not re.search(r"[a-z]", p))
+for k in list(defs_out):
+    d = defs_out[k]
+    d["s"] = [x for x in d["s"] if x["h"] not in skip_headings]
+    if d["s"]:
+        body = d["s"][0]["p"]
+        while body and is_title(body[0]):
+            body.pop(0)
+    for x in d["s"]:
+        x["p"] = [p for p in x["p"] if not p.startswith("== ")]
+    d["s"] = [x for x in d["s"] if x["p"]]
+    if not d["s"] or k in DFIX["drop"]:
+        del defs_out[k]
+remap = {k: v for k, v in DFIX["use"].items() if v in defs_out}
+for r in structs_out + groups_out + lms_out:
+    if r.get("def") in remap:
+        r["def"] = remap[r["def"]]
+    if r.get("def") and r["def"] not in defs_out:
+        del r["def"]
+for k in remap:
+    defs_out.pop(k, None)
+
 atlas = {
     "version": 1,
     "units": "m",

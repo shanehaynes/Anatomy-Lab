@@ -125,14 +125,23 @@ export function notify(text: string, action?: { label: string; run: () => void }
 export const hiddenCount = computed(() => hidden.value.size);
 
 // ---------------------------------------------------------------- quiz
+export type QuizMode = 'identify' | 'locate' | 'landmark' | 'nerve';
 export interface QuizState {
-  mode: 'identify' | 'locate';
-  target: string; // structure id
-  name: string;
+  mode: QuizMode;
+  target: string; // structure id (for a landmark question, the bone it is on)
+  landmark?: string; // landmark id
+  subject: string; // name of the structure or landmark asked about
+  name: string; // the correct answer
   choices: string[];
   answered: null | { correct: boolean; picked: string };
   score: number;
   total: number;
   streak: number;
+  /** asked again because it was missed earlier */
+  repeat: boolean;
 }
+export interface QuizMiss { key: string; subject: string; answer?: string; target: string; landmark?: string }
 export const quiz = signal<QuizState | null>(null);
+/** what this session got wrong, listed when the quiz ends */
+export const quizMisses = signal<QuizMiss[]>([]);
+export const quizSummary = signal<{ score: number; total: number; misses: QuizMiss[] } | null>(null);
