@@ -54,6 +54,7 @@ export function SearchPalette() {
   const [q, setQ] = useState('');
   const [i, setI] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
   const index = useMemo(() => (a ? buildIndex(a) : []), [a]);
   const search = useMemo(() => createSearch(index), [index]);
   useEffect(() => { if (open) inputRef.current?.focus(); else { setQ(''); setI(0); } }, [open]);
@@ -65,6 +66,7 @@ export function SearchPalette() {
   }, [q, a]);
   const hits = useMemo(() => search(q).filter((h) => !(h.guess && absent.length)), [q, search, absent]);
   const results = hits.map((h) => h.item);
+  useEffect(() => { (listRef.current?.children[i] as HTMLElement | undefined)?.scrollIntoView({ block: 'nearest' }); }, [i, q]);
   if (!open || !a) return null;
   const choose = (it: Item, side?: string) => {
     st.searchOpen.value = false;
@@ -79,13 +81,14 @@ export function SearchPalette() {
   };
   return (
     <div class="overlay" onClick={() => (st.searchOpen.value = false)}>
-      <div class="palette" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Search">
+      <div class="palette" onClick={(e) => e.stopPropagation()} role="dialog" aria-modal="true" aria-label="Search">
         <div class="palette-input">
           <Icon name="search" size={18} />
-          <input autoFocus ref={inputRef} placeholder="Search names, abbreviations, landmarks, Latin…" value={q}
+          <input autoFocus ref={inputRef} aria-label="Search structures" role="combobox" aria-expanded={results.length > 0} aria-controls="search-results" aria-activedescendant={results.length ? `search-result-${i}` : undefined}
+            placeholder="Search names, abbreviations, landmarks, Latin…" value={q}
             onInput={(e) => { setQ((e.target as HTMLInputElement).value); setI(0); }}
             onKeyDown={(e) => {
-              if (e.key === 'ArrowDown') { e.preventDefault(); setI(Math.min(i + 1, results.length - 1)); }
+              if (e.key === 'ArrowDown') { e.preventDefault(); setI(Math.max(0, Math.min(i + 1, results.length - 1))); }
               if (e.key === 'ArrowUp') { e.preventDefault(); setI(Math.max(i - 1, 0)); }
               if (e.key === 'Enter' && results[i]) choose(results[i]);
               if (e.key === 'Escape') { e.stopPropagation(); st.searchOpen.value = false; }
@@ -93,9 +96,11 @@ export function SearchPalette() {
           <span class="kbd">esc</span>
         </div>
         {results.length > 0 && (
-          <ul class="results" role="listbox">
+          <ul ref={listRef} id="search-results" class="results" role="listbox">
             {results.map((r, k) => (
-              <li key={r.key} class={k === i ? 'on' : ''} onMouseEnter={() => setI(k)} onClick={() => choose(r)} role="option" aria-selected={k === i}>
+              <li key={r.key} class={k === i ? 'on' : ''} id={`search-result-${k}`}
+                // not mouseenter: scrolling the list under a resting pointer would steal the selection
+                onMouseMove={(e) => { if (k !== i && (e.movementX || e.movementY)) setI(k); }} onClick={() => choose(r)} role="option" aria-selected={k === i}>
                 <span class={'res-ico ' + r.type}>{r.type === 'landmark' ? <Icon name="pin" size={14} /> : r.type === 'group' ? <Icon name="tree" size={14} /> : <span class="swatch" style={{ background: r.color }} />}</span>
                 <span class="res-main">
                   <span class="res-name">{r.name}</span>

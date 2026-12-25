@@ -26,6 +26,7 @@ const FIRST: Record<string, string> = {
   hamstrings: 'Posterior compartment of thigh', celiac: 'Coeliac trunk', SMA: 'Superior mesenteric artery', appendix: 'Vermiform appendix',
   'mitral valve': 'Left atrioventricular valve', pituitary: 'Hypophysis', deltoid: 'Deltoid muscle', supraspinatus: 'Supraspinatus muscle',
   aorta: 'Aorta', femur: 'Femur', 'median nerve': 'Median nerve', 'arteria femoralis': 'Femoral artery', supraspinatis: 'Supraspinatus muscle',
+  wrist: 'Radiocarpal joint', S1: 'Sacrum', 'wrist drop': 'Radial nerve',
 };
 for (const [q, want] of Object.entries(FIRST)) {
   test(`"${q}" finds ${want} first`, () => assert.equal(search(q)[0]?.item.name, want));

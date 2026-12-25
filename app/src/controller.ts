@@ -14,8 +14,6 @@ let atlasRef: Atlas;
 /** head, trunk, upper, lower: the body regions each structure belongs to */
 export const regionOf = new Map<string, Set<string>>();
 const lastPick = new Map<string, THREE.Vector3>();
-/** structures revealed on demand (selected from search while their layer is off) */
-export const revealed = signal<ReadonlySet<string>>(new Set());
 
 export const loadTick = signal(0);
 export const insets = signal({ left: 0, right: 0, top: 64, bottom: 84 });
@@ -71,7 +69,7 @@ function bindEffects() {
     const hid = st.hidden.value, iso = st.isolated.value, ghost = st.isolateMode.value === 'ghost';
     const sel = new Set(st.selection.value);
     const hov = st.hovered.value?.id;
-    const rev = revealed.value;
+    const rev = st.revealed.value;
     const q = st.quiz.value;
     const att = new Set<string>();
     if (st.attachmentsOn.value) for (const id of sel) for (const a of (atlasRef.byId.get(id) as Structure | undefined)?.attach ?? []) att.add(a);
@@ -291,7 +289,7 @@ export const cmd = {
     if (iso && ids.some((i) => !iso.has(i))) st.isolate([...iso, ...ids]);
     batch(() => {
       const notShown = ids.filter((i) => viewer.entries.get(i)?.state === 'hidden');
-      if (notShown.length) revealed.value = new Set([...revealed.value, ...notShown]);
+      if (notShown.length) st.revealed.value = new Set([...st.revealed.value, ...notShown]);
       st.select(ids, node ?? ids[0]);
     });
     // turn to the side the structure can be seen from: a gluteal muscle is no use from the front
@@ -311,7 +309,7 @@ export const cmd = {
   resetAll() {
     batch(() => {
       st.showAll();
-      revealed.value = new Set();
+      st.revealed.value = new Set();
       st.explode.value = 0;
       st.section.value = { ...st.section.value, axis: 'none' };
       st.regionFilter.value = 'all';
@@ -358,18 +356,22 @@ export function frameIds(ids: string[], from?: THREE.Vector3) {
 
 // ------------------------------------------------------------------ keyboard
 /** Enter and Space belong to a focused button; the quiz only takes them when nothing else would. */
-const onButton = (t: HTMLElement | null, k: string) => (k === 'Enter' || k === ' ') && !!t?.closest?.('button:not(:disabled), a');
+const onButton = (t: HTMLElement | null, k: string) => (k === 'Enter' || k === ' ') && !!t?.closest?.('button:not(:disabled), a, input');
+/** Sliders and checkboxes keep the focus after a click but do not take letters or digits. */
+const typing = (t: HTMLElement | null) => !!t?.matches?.('textarea, input:not([type=range]):not([type=checkbox])');
 
 function bindKeys() {
   window.addEventListener('keydown', (ev) => {
     const t = ev.target as HTMLElement;
-    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA') && ev.key !== 'Escape') return;
+    if (typing(t) && ev.key !== 'Escape') return;
     const k = ev.key;
+    // nothing behind an open dialog should react
+    if ((st.helpOpen.value || st.searchOpen.value) && k !== 'Escape' && !(k === '?' && st.helpOpen.value)) return;
     const mod = ev.metaKey || ev.ctrlKey;
     if (mod && k.toLowerCase() === 'k') { ev.preventDefault(); st.searchOpen.value = true; return; }
     if (mod && k.toLowerCase() === 'z') { ev.preventDefault(); ev.shiftKey ? st.redo() : st.undo(); return; }
     if (mod) return;
-    if (!st.searchOpen.value && !st.helpOpen.value && !onButton(t, k) && quizKey(k, ev.repeat)) { ev.preventDefault(); return; }
+    if (!onButton(t, k) && quizKey(k, ev.repeat)) { ev.preventDefault(); return; }
     switch (k) {
       case '/': ev.preventDefault(); st.searchOpen.value = true; break;
       case 'Escape':

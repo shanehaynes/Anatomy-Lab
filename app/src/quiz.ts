@@ -4,6 +4,7 @@ import type { QuizMiss, QuizMode } from './store';
 import { frameIds, insets, regionOf, viewer } from './controller';
 import type { Atlas, Structure } from './data/atlas';
 import type { NerveRef } from './data/study';
+import { fairOption, type Spot } from './data/landmarks';
 
 const WRONG_ANSWERS = 3;
 
@@ -226,8 +227,17 @@ function nerveDistractors(a: Atlas, t: Candidate): string[] {
 }
 
 function landmarkDistractors(a: Atlas, t: Candidate, cands: Candidate[]): string[] {
-  const host = (a.landmarksByHost.get(t.id) ?? []).filter((l) => !l.variant).map((l) => l.name);
-  return pickFrom(t.answer, [host, cands.filter((c) => c.layer === t.layer).map((c) => c.answer), cands.map((c) => c.answer)]);
+  const spot = (id: string): Spot => { const l = a.landmarkById.get(id)!; return { name: l.name, host: (a.byId.get(l.host) as Structure).name, p: l.p }; };
+  const target = spot(t.landmark!);
+  const near = Math.min(0.008, (viewer.entries.get(t.id)?.radius ?? 0.1) * 0.1);
+  const fair = (ids: string[]) => ids.map(spot).filter((s) => fairOption(target, s, near)).map((s) => s.name);
+  const host = (a.landmarksByHost.get(t.id) ?? []).filter((l) => !l.variant).map((l) => l.id);
+  return pickFrom(t.answer, [
+    fair(host),
+    fair(cands.filter((c) => c.layer === t.layer).map((c) => c.landmark!)),
+    fair(cands.map((c) => c.landmark!)),
+    fair(a.landmarks.filter((l) => !l.variant).map((l) => l.id)),
+  ]);
 }
 
 function nameDistractors(a: Atlas, t: Candidate, cands: Candidate[]): string[] {

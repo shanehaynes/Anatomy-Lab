@@ -24,7 +24,7 @@ export function fold(s: string): string {
     .trim();
 }
 /** "Supraspinatus muscle" should count as an exact match for "supraspinatus". */
-const bare = (s: string) => s.replace(/ (muscles?|bone|nerve|gland)\b.*$/, '');
+const bare = (s: string) => s.replace(/ (muscles?|bone|nerve|gland|joint)\b.*$/, '');
 
 interface Term { text: string; words: string[] }
 const term = (s: string): Term => { const text = fold(s); return { text, words: text.split(' ') }; };
@@ -45,7 +45,7 @@ export function createSearch<T extends SearchEntry>(items: T[]) {
     const level = item.name.match(/\(([CTLS]\d{1,2})\b/)?.[1];
     return {
       item, name: term(item.name), latin: item.latin ? term(item.latin) : null,
-      alt: [...(level ? [level] : []), ...(item.aliases ?? []), ...(item.related ?? [])].map((raw) => ({ raw, t: term(raw), level: raw === level })),
+      alt: [...(level ? [level] : []), ...(item.aliases ?? []), ...(item.related ?? [])].map((raw) => ({ raw, t: term(raw), level: raw === level, related: !!item.related?.includes(raw) })),
     };
   });
   const fuse = new Fuse(items, { keys: ['name', 'latin', 'aliases'], threshold: 0.28, ignoreLocation: true, minMatchCharLength: 3 });
@@ -58,7 +58,8 @@ export function createSearch<T extends SearchEntry>(items: T[]) {
     for (const r of rows) {
       let score = rank(q, r.name), via: string | undefined;
       for (const a of r.alt) {
-        const s = rank(q, a.t) + 0.5;
+        // "wrist" is a poor match for "Wrist drop": part of a condition's name ranks below any structure's own name
+        const m = rank(q, a.t), s = m + (a.related && m > 1 ? 5 : 0.5);
         if (s < score) { score = s; via = a.level ? undefined : a.raw; }
       }
       if (r.latin) {

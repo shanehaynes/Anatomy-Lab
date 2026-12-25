@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import * as st from '../store';
 import { contextMenu, cmd, hoverPos, viewer } from '../controller';
 import { sideLabel, type Structure } from '../data/atlas';
@@ -105,11 +105,25 @@ const SHORTCUTS: [string, string][] = [
 ];
 
 export function Help() {
-  if (!st.helpOpen.value) return null;
+  const open = st.helpOpen.value;
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const before = document.activeElement as HTMLElement | null;
+    box.current?.querySelector('button')?.focus();
+    return () => before?.focus?.();
+  }, [open]);
+  if (!open) return null;
+  const keepFocus = (e: KeyboardEvent) => {
+    if (e.key !== 'Tab') return;
+    const stops = box.current!.querySelectorAll<HTMLElement>('button, a[href]');
+    const first = stops[0], last = stops[stops.length - 1];
+    if (e.shiftKey ? document.activeElement === first : document.activeElement === last) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+  };
   return (
     <div class="overlay" onClick={() => (st.helpOpen.value = false)}>
-      <div class="help" onClick={(e) => e.stopPropagation()}>
-        <header><h2>Using AnatomyLab</h2><button class="icon-btn" onClick={() => (st.helpOpen.value = false)}><Icon name="x" /></button></header>
+      <div class="help" ref={box} role="dialog" aria-modal="true" aria-labelledby="help-title" onKeyDown={keepFocus} onClick={(e) => e.stopPropagation()}>
+        <header><h2 id="help-title">Using AnatomyLab</h2><button class="icon-btn" title="Close" aria-label="Close help" onClick={() => (st.helpOpen.value = false)}><Icon name="x" /></button></header>
         <div class="help-grid">
           <div>
             <h4>Navigate</h4>
@@ -119,14 +133,14 @@ export function Help() {
           </div>
           <div>
             <h4>Dissecting</h4>
-            <p>Use <b>Dissection depth</b> to peel the body layer by layer, the scalpel to remove single structures, <b>Isolate</b> to study one structure in context, and <b>Cross-section</b> to cut through the body in a standard plane. Everything is undoable.</p>
+            <p>Use <b>Dissection depth</b> to peel the body layer by layer, the scalpel to remove single structures, <b>Isolate</b> to study one structure in context, and <b>Cross-section</b> to cut through the body in a standard plane. Undo (⌘Z) reverses removing, restoring and isolating.</p>
             <h4>Accuracy</h4>
             <p>Structure names follow <i>Terminologia Anatomica</i> (TA2); Latin terms and TA2 IDs are shown where the name matches TA2 exactly. Models are from a single adult male body and show typical anatomy; normal variation exists. Structures marked <b>Variant</b> are inconstant.</p>
             <p style={{ marginTop: '8px' }}>Muscle and nerve facts were drafted and cross-checked with AI against standard anatomy teaching, not reviewed by an anatomist. Where they differ from your course, follow your course.</p>
             <h4>Imaging convention</h4>
             <p>Axial sections are viewed from the feet, as on CT and MRI: the patient's right is on the left of the screen. The compass at the bottom right shows the current orientation.</p>
             <h4>Credits</h4>
-            <p class="fine">3D models: <a href="https://www.z-anatomy.com" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" target="_blank" rel="noreferrer">BodyParts3D</a> © The Database Center for Life Science (CC BY-SA 2.1 JP). Descriptions: Wikipedia (CC BY-SA). Terminology: TA2, FIPAT.</p>
+            <p class="fine">3D models: <a href="https://www.z-anatomy.com" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noreferrer">BodyParts3D</a> © The Database Center for Life Science (CC BY-SA 2.1 JP). Descriptions: Wikipedia (CC BY-SA). Terminology: TA2, FIPAT.</p>
           </div>
         </div>
       </div>
