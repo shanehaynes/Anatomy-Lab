@@ -1,5 +1,5 @@
 import { signal, computed, batch } from '@preact/signals';
-import type { Atlas, SystemKey } from './data/atlas';
+import { isStructure, type Atlas, type Structure, type SystemKey } from './data/atlas';
 import { SYSTEMS, DEPTHS } from './data/layers';
 import type { ColorMode } from './engine/palette';
 
@@ -16,10 +16,39 @@ export const depth = signal<string>('superficial');
 export const regionFilter = signal<string>('all');
 export const sideFilter = signal<'both' | 'L' | 'R'>('both');
 
+/** structures shown on demand (picked in search while their layer is off), until the layers are next changed */
+export const revealed = signal<ReadonlySet<string>>(new Set());
+function unreveal(off: (s: Structure) => boolean) {
+  const keep = [...revealed.value].filter((id) => { const s = atlas.value?.byId.get(id); return !(isStructure(s) && off(s)); });
+  if (keep.length !== revealed.value.size) revealed.value = new Set(keep);
+}
+export function setSystem(key: string, on: boolean) {
+  batch(() => {
+    systemOn.value = { ...systemOn.value, [key]: on };
+    if (!on) unreveal((s) => s.system === key);
+  });
+}
+export function setLayer(key: string, on: boolean) {
+  batch(() => {
+    layerOn.value = { ...layerOn.value, [key]: on };
+    if (!on) unreveal((s) => s.layer === key);
+  });
+}
+export function setRegion(key: string) {
+  batch(() => { regionFilter.value = key; revealed.value = new Set(); });
+}
+export function setSide(side: 'both' | 'L' | 'R') {
+  batch(() => {
+    sideFilter.value = side;
+    if (side !== 'both') unreveal((s) => !!s.side && s.side !== side);
+  });
+}
+
 export function applyDepth(key: string) {
   const d = DEPTHS.find((x) => x.key === key)!;
   batch(() => {
     depth.value = key;
+    revealed.value = new Set();
     hideSuperficial.value = !!d.hideSuperficial;
     const on: Record<string, boolean> = {};
     for (const s of SYSTEMS) on[s.key] = d.systems.includes(s.key as SystemKey);
@@ -44,12 +73,16 @@ function pushHistory() {
   if (undoStack.length > 200) undoStack.shift();
   redoStack.length = 0;
   historySize.value = { undo: undoStack.length, redo: 0 };
-  // a toast's "Undo" refers to the action that raised it; once anything else is recorded it would undo that instead
+  dropToast();
+}
+/** A toast's "Undo" refers to the action that raised it; once the history has moved it would undo something else. */
+function dropToast() {
   if (toast.value?.action) toast.value = null;
 }
 export function undo() {
   const s = undoStack.pop();
   if (!s) return;
+  dropToast();
   redoStack.push(snap());
   batch(() => { hidden.value = s.hidden; isolated.value = s.isolated; });
   historySize.value = { undo: undoStack.length, redo: redoStack.length };
@@ -57,6 +90,7 @@ export function undo() {
 export function redo() {
   const s = redoStack.pop();
   if (!s) return;
+  dropToast();
   undoStack.push(snap());
   batch(() => { hidden.value = s.hidden; isolated.value = s.isolated; });
   historySize.value = { undo: undoStack.length, redo: redoStack.length };
@@ -125,14 +159,23 @@ export function notify(text: string, action?: { label: string; run: () => void }
 export const hiddenCount = computed(() => hidden.value.size);
 
 // ---------------------------------------------------------------- quiz
+export type QuizMode = 'identify' | 'locate' | 'landmark' | 'nerve';
 export interface QuizState {
-  mode: 'identify' | 'locate';
-  target: string; // structure id
-  name: string;
+  mode: QuizMode;
+  target: string; // structure id (for a landmark question, the bone it is on)
+  landmark?: string; // landmark id
+  subject: string; // name of the structure or landmark asked about
+  name: string; // the correct answer
   choices: string[];
   answered: null | { correct: boolean; picked: string };
   score: number;
   total: number;
   streak: number;
+  /** asked again because it was missed earlier */
+  repeat: boolean;
 }
+export interface QuizMiss { key: string; subject: string; answer?: string; target: string; landmark?: string }
 export const quiz = signal<QuizState | null>(null);
+/** what this session got wrong, listed when the quiz ends */
+export const quizMisses = signal<QuizMiss[]>([]);
+export const quizSummary = signal<{ score: number; total: number; misses: QuizMiss[] } | null>(null);

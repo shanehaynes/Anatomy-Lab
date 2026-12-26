@@ -1,3 +1,5 @@
+import { Study, type StudyFile } from './study';
+
 export type Vec3 = [number, number, number];
 export type Side = 'L' | 'R' | '';
 export type SystemKey =
@@ -76,15 +78,19 @@ export class Atlas {
   bySystem = new Map<string, Structure[]>();
   /** structures sharing a display name (e.g. left + right femur) */
   byName = new Map<string, Structure[]>();
+  groupByName = new Map<string, Group>();
   private descCache = new Map<string, string[]>();
   private defs: Record<string, Definition> | null = null;
   private defsPromise: Promise<Record<string, Definition>> | null = null;
 
-  constructor(f: AtlasFile) {
+  study: Study;
+
+  constructor(f: AtlasFile, study: StudyFile) {
+    this.study = new Study(study);
     this.structures = f.structures;
     this.groups = f.groups;
     this.landmarks = f.landmarks;
-    for (const g of f.groups) this.byId.set(g.id, g);
+    for (const g of f.groups) { this.byId.set(g.id, g); this.groupByName.set(g.name, g); }
     for (const s of f.structures) {
       this.byId.set(s.id, s);
       push(this.byLayer, s.layer, s);
@@ -146,8 +152,9 @@ function push<K, V>(m: Map<K, V[]>, k: K, v: V) {
 }
 
 export async function loadAtlas(): Promise<Atlas> {
-  const f = (await (await fetch('./data/atlas.json')).json()) as AtlasFile;
-  return new Atlas(f);
+  const get = async <T,>(url: string) => (await (await fetch(url)).json()) as T;
+  const [f, study] = await Promise.all([get<AtlasFile>('./data/atlas.json'), get<StudyFile>('./data/study.json')]);
+  return new Atlas(f, study);
 }
 
 export const sideLabel = (s: Side) => (s === 'L' ? 'Left' : s === 'R' ? 'Right' : '');

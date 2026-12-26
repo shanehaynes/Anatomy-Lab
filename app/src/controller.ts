@@ -5,15 +5,15 @@ import { LabelLayer, type LabelItem } from './engine/labels';
 import { isLandmark, isStructure, type Atlas, type Structure } from './data/atlas';
 import { REGION_FILTERS } from './data/layers';
 import * as st from './store';
+import { forgetView, quizAnswer, quizKey, quizRecheck, quizStop } from './quiz';
 
 export const contextMenu = signal<{ x: number; y: number; id: string } | null>(null);
 export let viewer: Viewer;
 export let labels: LabelLayer;
 let atlasRef: Atlas;
-const regionOf = new Map<string, Set<string>>();
+/** head, trunk, upper, lower: the body regions each structure belongs to */
+export const regionOf = new Map<string, Set<string>>();
 const lastPick = new Map<string, THREE.Vector3>();
-/** structures revealed on demand (selected from search while their layer is off) */
-export const revealed = signal<ReadonlySet<string>>(new Set());
 
 export const loadTick = signal(0);
 export const insets = signal({ left: 0, right: 0, top: 64, bottom: 84 });
@@ -38,6 +38,7 @@ export function initController(container: HTMLElement, atlas: Atlas) {
     insets: () => insets.value,
   });
   if (import.meta.env.DEV) (window as any).__app = { viewer, st, cmd, atlas, labels };
+  viewer.onViewSet = forgetView;
   bindPointer(viewer.renderer.domElement);
   bindKeys();
   bindEffects();
@@ -68,7 +69,7 @@ function bindEffects() {
     const hid = st.hidden.value, iso = st.isolated.value, ghost = st.isolateMode.value === 'ghost';
     const sel = new Set(st.selection.value);
     const hov = st.hovered.value?.id;
-    const rev = revealed.value;
+    const rev = st.revealed.value;
     const q = st.quiz.value;
     const att = new Set<string>();
     if (st.attachmentsOn.value) for (const id of sel) for (const a of (atlasRef.byId.get(id) as Structure | undefined)?.attach ?? []) att.add(a);
@@ -90,13 +91,14 @@ function bindEffects() {
         else state = vis && ghost && s.system === 'skeletal' ? 'ghost' : 'hidden';
       }
       let highlight: Appearance['highlight'] = 0;
-      if (q && q.target === id && q.mode === 'identify') highlight = 2;
-      else if (q?.answered && q.target === id) highlight = 3;
+      if (q?.target === id && q.mode !== 'landmark' && q.answered) highlight = 3;
+      else if (q?.target === id && (q.mode === 'identify' || q.mode === 'nerve')) highlight = 2;
       else if (sel.has(id)) highlight = 2;
       else if (hov === id) highlight = 1;
       const opacity = s.system === 'insertions' ? 1 : sop[s.system] ?? 1;
       return { state, opacity, highlight };
     });
+    if (q && !q.answered) requestAnimationFrame(quizRecheck);
     if (st.explode.peek() > 0) viewer.setExplode(st.explode.peek(), st.selection.peek().length > 1 ? st.selection.peek() : null);
     labels?.refresh();
   });
@@ -126,7 +128,8 @@ function bindEffects() {
     const q = st.quiz.value;
     const callouts: LabelItem[] = [];
     if (!q) {
-      for (const id of sel.slice(0, 8)) {
+      // past a handful, boxes would cover the anatomy: name only the structure in focus (the panel lists the rest)
+      for (const id of sel.length > 5 ? sel.filter((x) => x === focus) : sel) {
         const s = atlasRef.byId.get(id);
         if (!isStructure(s)) continue;
         // a bone showing its landmark column is already named by the inspector; its callout would collide
@@ -137,6 +140,12 @@ function bindEffects() {
         const a = picked ? picked.clone() : e.center.clone();
         callouts.push({ key: 'c:' + id, id, kind: 'structure', text: s.name, anchor: a, owner: id, dynamic: !picked });
       }
+    }
+    const quizLm = q?.landmark ? atlasRef.landmarkById.get(q.landmark) : undefined;
+    labels.setMarker(quizLm ? { p: new THREE.Vector3(...quizLm.p), owner: quizLm.host } : null);
+    if (q?.answered) { // name what was asked about, on the model
+      const e = viewer.entries.get(q.target);
+      if (e) callouts.push({ key: 'c:' + (q.landmark ?? q.target), id: q.landmark ?? q.target, kind: quizLm ? 'landmark' : 'structure', text: q.subject, anchor: quizLm ? new THREE.Vector3(...quizLm.p) : e.center.clone(), owner: q.target, dynamic: !quizLm });
     }
     labels.setCallouts(callouts);
     const pins = [];
@@ -183,7 +192,7 @@ function bindPointer(el: HTMLCanvasElement) {
     if (moved || !quick) return;
     const hit = viewer.pick(ev.clientX, ev.clientY);
     if (b === 2) {
-      if (st.quiz.value && !st.quiz.value.answered) return; // the context menu title would give the answer away
+      if (st.quiz.value) return; // the context menu title would give the answer away
       if (hit) {
         storePick(hit.id, hit.point);
         if (!st.selection.value.includes(hit.id)) st.select([hit.id]);
@@ -197,7 +206,7 @@ function bindPointer(el: HTMLCanvasElement) {
       if (hit) quizAnswer(hit.id);
       return;
     }
-    if (q && !q.answered) return; // selecting would open the inspector with the answer
+    if (q) return; // the quiz panel takes the inspector's place
     if (!hit) {
       if (!ev.shiftKey) st.clearSelection();
       return;
@@ -221,7 +230,7 @@ function bindPointer(el: HTMLCanvasElement) {
   el.addEventListener('dblclick', (ev) => {
     const hit = viewer.pick(ev.clientX, ev.clientY);
     if (hit) {
-      viewer.controls.setOrbitPoint(hit.point.x, hit.point.y, hit.point.z);
+      forgetView();
       frameIds([hit.id]);
     }
   });
@@ -272,6 +281,7 @@ export const cmd = {
   },
   /** select from search / tree: make sure it is visible, then fly to it */
   reveal(ids: string[], node?: string) {
+    if (st.quiz.value) quizStop(); // looking something up ends the quiz; its results wait behind the inspector
     const hiddenByUser = ids.filter((i) => st.hidden.value.has(i));
     // unhide first and let the appearance effect run, so what is still hidden is hidden by filters only
     if (hiddenByUser.length) st.unhide(hiddenByUser);
@@ -279,10 +289,19 @@ export const cmd = {
     if (iso && ids.some((i) => !iso.has(i))) st.isolate([...iso, ...ids]);
     batch(() => {
       const notShown = ids.filter((i) => viewer.entries.get(i)?.state === 'hidden');
-      if (notShown.length) revealed.value = new Set([...revealed.value, ...notShown]);
+      if (notShown.length) st.revealed.value = new Set([...st.revealed.value, ...notShown]);
       st.select(ids, node ?? ids[0]);
     });
-    requestAnimationFrame(() => frameIds(ids));
+    // turn to the side the structure can be seen from: a gluteal muscle is no use from the front
+    requestAnimationFrame(() => frameIds(ids, viewer.clearestDirection(ids)));
+  },
+  /** Remove whatever visible structures cover the current targets from this viewpoint. */
+  uncover() {
+    const ids = targets();
+    const blockers = ids.length ? viewer.occluders(ids) : [];
+    if (!blockers.length) { st.notify('Nothing in front'); return; }
+    st.hide(blockers);
+    st.notify(`Removed ${blockers.length} overlying structure${blockers.length > 1 ? 's' : ''}`, { label: 'Undo', run: st.undo });
   },
   frame(ids: string[]) {
     frameIds(ids);
@@ -290,7 +309,7 @@ export const cmd = {
   resetAll() {
     batch(() => {
       st.showAll();
-      revealed.value = new Set();
+      st.revealed.value = new Set();
       st.explode.value = 0;
       st.section.value = { ...st.section.value, axis: 'none' };
       st.regionFilter.value = 'all';
@@ -306,95 +325,53 @@ function sameSet(a: ReadonlySet<string>, b: string[]) {
   return a.size === b.length && b.every((x) => a.has(x));
 }
 
-// ------------------------------------------------------------------ quiz
-const recentQuiz: string[] = [];
-export function quizStart(mode: 'identify' | 'locate') {
-  const prev = st.quiz.value;
-  const ins = insets.value;
-  const W = viewer.container.clientWidth, H = viewer.container.clientHeight;
-  const free = Math.max(1, (W - ins.left - ins.right) * (H - ins.top - ins.bottom));
-  // ask only about what the student can actually see from here, weighted toward prominent structures
-  const vis = viewer.visibilityScan();
-  const seen = new Map<string, { id: string; area: number; layer: string; system: string }>();
-  for (const [id, r] of vis) {
-    const e = viewer.entries.get(id);
-    if (!e || e.state !== 'normal' || e.s.kind !== 'structure' || e.s.layer.startsWith('regions')) continue;
-    if (r.x < ins.left || r.x > W - ins.right || r.y < ins.top || r.y > H - ins.bottom) continue;
-    if (r.area < Math.max(400, free * 0.0015)) continue;
-    const cur = seen.get(e.s.name);
-    if (!cur || cur.area < r.area) seen.set(e.s.name, { id, area: r.area, layer: e.s.layer, system: e.s.system });
+/** Where the current section lies, in the terms used on a report: vertebral level, or distance from the midline. */
+export function sectionLevel(axis: string, pos: number): string {
+  const { min, max } = viewer.bodyBox;
+  if (axis === 'sagittal') {
+    const cm = Math.abs(min.x + (max.x - min.x) * pos) * 100;
+    return cm < 0.5 ? 'Midline' : `${cm.toFixed(0)} cm ${pos > 0.5 ? 'left' : 'right'} of midline`;
   }
-  const cands = [...seen.entries()].map(([name, v]) => ({ name, ...v }));
-  if (cands.length < 4) {
-    st.notify('Show more of the body (zoom out or add layers) to start a quiz');
-    return;
-  }
-  const fresh = cands.filter((c) => !recentQuiz.includes(c.name));
-  const pool = fresh.length >= 4 ? fresh : cands;
-  let r = Math.random() * pool.reduce((a, c) => a + Math.sqrt(c.area), 0);
-  const target = pool.find((c) => (r -= Math.sqrt(c.area)) <= 0) ?? pool[0];
-  recentQuiz.push(target.name);
-  if (recentQuiz.length > 12) recentQuiz.shift();
-  // distractors: same layer first (visible ones, then the rest of that layer), then same system
-  const byLayer = (l: string) => [...new Set(atlasRef.structures.filter((x) => x.kind === 'structure' && x.layer === l).map((x) => x.name))];
-  const tiers = [
-    cands.filter((c) => c.layer === target.layer).map((c) => c.name),
-    byLayer(target.layer),
-    cands.filter((c) => c.system === target.system).map((c) => c.name),
-    cands.map((c) => c.name),
-  ];
-  const picks: string[] = [];
-  for (const t of tiers) {
-    for (const n of shuffle(t)) {
-      if (picks.length >= 3) break;
-      if (n !== target.name && !picks.includes(n)) picks.push(n);
-    }
-  }
-  st.quiz.value = {
-    mode, target: target.id, name: target.name, choices: shuffle([target.name, ...picks]), answered: null,
-    score: prev?.score ?? 0, total: prev?.total ?? 0, streak: prev?.streak ?? 0,
-  };
-  st.clearSelection();
-  // small targets: move closer along the current viewing direction so the highlight is unmistakable
-  if (mode === 'identify' && target.area < free * 0.01) {
-    const e = viewer.entries.get(target.id)!;
-    const c = e.center.clone().add(e.root.position).sub(e.basePos);
-    viewer.controls.fitToSphere(new THREE.Sphere(c, Math.max(e.radius * 3, 0.1)), true);
-  }
-}
-export function quizAnswer(pickedIdOrName: string) {
-  const q = st.quiz.value;
-  if (!q || q.answered) return;
-  const pickedName = q.mode === 'locate' ? (atlasRef.byId.get(pickedIdOrName) as Structure).name : pickedIdOrName;
-  const correct = pickedName === q.name;
-  st.quiz.value = { ...q, answered: { correct, picked: pickedName }, score: q.score + (correct ? 1 : 0), total: q.total + 1, streak: correct ? q.streak + 1 : 0 };
-  if (q.mode === 'locate') frameIds([q.target]);
-}
-export function quizStop() {
-  st.quiz.value = null;
-}
-function shuffle<T>(a: T[]): T[] {
-  const b = [...a];
-  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
-  return b;
+  if (axis !== 'axial') return '';
+  const y = min.y + (max.y - min.y) * pos;
+  const box = (name: string) => atlasRef.byName.get(name)?.[0]?.bbox;
+  const discs = atlasRef.structures
+    .filter((s) => s.name.startsWith('Intervertebral disc '))
+    .map((s) => { const [upper, lower] = s.name.slice(20).split('-'); return { upper, lower, y: (s.bbox[0][1] + s.bbox[1][1]) / 2 }; })
+    .sort((a, b) => b.y - a.y);
+  if (!discs.length) return '';
+  const at = discs.find((d) => Math.abs(d.y - y) < 0.004);
+  if (at) return `${at.upper}/${at.lower} disc level`;
+  if (y > discs[0].y) return y < (box('Atlas (C1)')?.[1][1] ?? 0) ? 'C1-C2 level' : 'Head';
+  const above = discs.findLast((d) => d.y > y)!;
+  if (above.lower !== 'S1') return `${above.lower} level`;
+  return y > (box('Sacrum')?.[0][1] ?? Infinity) ? 'Sacral level' : 'Below the sacrum';
 }
 
 /** Frame a selection; leave room beside bones whose landmark labels will be shown. */
-export function frameIds(ids: string[]) {
+export function frameIds(ids: string[], from?: THREE.Vector3) {
   const pins = st.landmarksOn.value && ids.some((id) => atlasRef.landmarksByHost.get(id)?.length);
-  viewer.frame(ids, true, pins ? 190 : 0);
+  viewer.frame(ids, true, pins ? 190 : 0, from);
 }
 
 // ------------------------------------------------------------------ keyboard
+/** Enter and Space belong to a focused button; the quiz only takes them when nothing else would. */
+const onButton = (t: HTMLElement | null, k: string) => (k === 'Enter' || k === ' ') && !!t?.closest?.('button:not(:disabled), a, input');
+/** Sliders and checkboxes keep the focus after a click but do not take letters or digits. */
+const typing = (t: HTMLElement | null) => !!t?.matches?.('textarea, input:not([type=range]):not([type=checkbox])');
+
 function bindKeys() {
   window.addEventListener('keydown', (ev) => {
     const t = ev.target as HTMLElement;
-    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA') && ev.key !== 'Escape') return;
+    if (typing(t) && ev.key !== 'Escape') return;
     const k = ev.key;
+    // nothing behind an open dialog should react
+    if ((st.helpOpen.value || st.searchOpen.value) && k !== 'Escape' && !(k === '?' && st.helpOpen.value)) return;
     const mod = ev.metaKey || ev.ctrlKey;
     if (mod && k.toLowerCase() === 'k') { ev.preventDefault(); st.searchOpen.value = true; return; }
     if (mod && k.toLowerCase() === 'z') { ev.preventDefault(); ev.shiftKey ? st.redo() : st.undo(); return; }
     if (mod) return;
+    if (!onButton(t, k) && quizKey(k, ev.repeat)) { ev.preventDefault(); return; }
     switch (k) {
       case '/': ev.preventDefault(); st.searchOpen.value = true; break;
       case 'Escape':
@@ -402,8 +379,9 @@ function bindKeys() {
         else if (st.helpOpen.value) st.helpOpen.value = false;
         else if (contextMenu.value) contextMenu.value = null;
         else if (st.quiz.value) quizStop();
+        else if (st.quizSummary.value && !st.focusNode.value) st.quizSummary.value = null;
         else if (st.tool.value === 'dissect') st.tool.value = 'select';
-        else if (st.selection.value.length) st.clearSelection();
+        else if (st.selection.value.length || st.focusNode.value) st.clearSelection();
         else if (st.isolated.value) st.isolate(null);
         break;
       case 'h': cmd.hideSelection(); break;
@@ -411,6 +389,7 @@ function bindKeys() {
       case 'H': st.showAll(); break;
       case 'i': cmd.isolateSelection(); break;
       case 'f': cmd.focusSelection(); break;
+      case 'u': cmd.uncover(); break;
       case 'l': st.labelsOn.value = !st.labelsOn.value; break;
       case 'b': st.landmarksOn.value = !st.landmarksOn.value; break;
       case 'd': st.tool.value = st.tool.value === 'dissect' ? 'select' : 'dissect'; break;

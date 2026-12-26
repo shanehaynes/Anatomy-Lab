@@ -1,0 +1,1256 @@
+{
+  "muscles": [
+    {
+      "of": [
+        "Frontalis muscle"
+      ],
+      "origin": "Epicranial aponeurosis",
+      "insertion": "Skin and subcutaneous tissue of eyebrows and forehead",
+      "action": "Elevates eyebrows; wrinkles forehead",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Forehead is spared in a central (UMN) facial lesion because of bilateral cortical input, but paralyzed in Bell palsy (LMN)."
+    },
+    {
+      "of": [
+        "Occipitalis muscle"
+      ],
+      "origin": "Lateral two thirds of superior nuchal line",
+      "insertion": "Epicranial aponeurosis",
+      "action": "Retracts scalp",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Supplied by the posterior auricular branch of CN VII."
+    },
+    {
+      "of": [
+        "Epicranius muscle"
+      ],
+      "origin": "Occipital belly: superior nuchal line; frontal belly: epicranial aponeurosis",
+      "insertion": "Occipital belly: epicranial aponeurosis; frontal belly: skin of eyebrows and forehead",
+      "action": "Moves scalp; elevates eyebrows and wrinkles forehead",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Scalp wounds gape when the aponeurosis is cut coronally, because the two bellies pull in opposite directions."
+    },
+    {
+      "of": [
+        "Temporoparietalis muscle"
+      ],
+      "origin": "Temporal fascia above ear",
+      "insertion": "Lateral border of epicranial aponeurosis",
+      "action": "Tenses scalp",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Orbital part of orbicularis oculi"
+      ],
+      "origin": "Medial orbital margin and medial palpebral ligament",
+      "insertion": "Loops around orbital margin back to its origin; skin around orbit",
+      "action": "Closes eyelids tightly (squinting, forced closure)",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Tested by asking the patient to screw the eyes shut against resistance (CN VII)."
+    },
+    {
+      "of": [
+        "Palpebral part of orbicularis oculi"
+      ],
+      "origin": "Medial palpebral ligament",
+      "insertion": "Lateral palpebral raphe",
+      "action": "Closes eyelids gently (blinking); aids tear drainage",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Efferent limb of the corneal reflex (afferent CN V1). Paralysis leaves the cornea exposed and at risk of ulceration."
+    },
+    {
+      "of": [
+        "Corrugator supercilii"
+      ],
+      "origin": "Medial end of superciliary arch",
+      "insertion": "Skin above middle of eyebrow",
+      "action": "Draws eyebrow medially and down, producing vertical frown lines",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Procerus muscle"
+      ],
+      "origin": "Nasal bone and upper lateral nasal cartilage",
+      "insertion": "Skin of lower forehead between eyebrows",
+      "action": "Pulls medial eyebrow down, wrinkling skin over dorsum of nose",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Nasalis muscle"
+      ],
+      "origin": "Maxilla above canine and incisor teeth",
+      "insertion": "Aponeurosis over bridge of nose; alar cartilage",
+      "action": "Transverse part compresses nostril; alar part flares it",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Nasal flaring is a sign of respiratory distress, especially in infants."
+    },
+    {
+      "of": [
+        "Depressor septi nasi"
+      ],
+      "origin": "Incisive fossa of maxilla",
+      "insertion": "Mobile part of nasal septum",
+      "action": "Pulls nasal septum down",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Levator labii superioris alaeque nasi"
+      ],
+      "origin": "Frontal process of maxilla",
+      "insertion": "Major alar cartilage and upper lip",
+      "action": "Elevates upper lip; dilates nostril",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Levator labii superioris"
+      ],
+      "origin": "Infra-orbital margin of maxilla, above infra-orbital foramen",
+      "insertion": "Skin of upper lip",
+      "action": "Elevates and everts upper lip; deepens nasolabial fold",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Zygomaticus minor muscle"
+      ],
+      "origin": "Anterior part of zygomatic bone",
+      "insertion": "Skin of upper lip, medial to angle of mouth",
+      "action": "Elevates upper lip; deepens nasolabial fold",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Zygomaticus major muscle"
+      ],
+      "origin": "Lateral part of zygomatic bone",
+      "insertion": "Angle of mouth (modiolus)",
+      "action": "Draws angle of mouth up and laterally (smiling)",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Loss of smile with flattened nasolabial fold and drooping mouth occurs in both UMN and LMN facial lesions."
+    },
+    {
+      "of": [
+        "Levator anguli oris"
+      ],
+      "origin": "Canine fossa of maxilla, below infra-orbital foramen",
+      "insertion": "Angle of mouth (modiolus)",
+      "action": "Elevates angle of mouth",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Risorius muscle"
+      ],
+      "origin": "Parotid fascia and buccal skin",
+      "insertion": "Angle of mouth (modiolus)",
+      "action": "Draws angle of mouth laterally",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Sustained facial spasm in tetanus gives risus sardonicus."
+    },
+    {
+      "of": [
+        "Orbicularis oris muscle"
+      ],
+      "origin": "Maxilla and mandible near midline; modiolus at angle of mouth",
+      "insertion": "Skin and mucous membrane of lips",
+      "action": "Closes and protrudes lips (kissing, whistling)",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Weakness causes drooling and trouble with labial sounds and whistling."
+    },
+    {
+      "of": [
+        "Buccinator"
+      ],
+      "origin": "Alveolar processes of maxilla and mandible opposite molars; pterygomandibular raphe",
+      "insertion": "Angle of mouth (modiolus) and orbicularis oris",
+      "action": "Presses cheek against molars, keeping food between teeth; expels air (blowing)",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Motor supply is CN VII; the buccal nerve (CN V3) pierces it but is only sensory. Paralysis lets food collect in the vestibule. Pierced by the parotid duct."
+    },
+    {
+      "of": [
+        "Depressor anguli oris"
+      ],
+      "origin": "Oblique line of mandible",
+      "insertion": "Angle of mouth (modiolus)",
+      "action": "Pulls angle of mouth down and laterally",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Supplied by the marginal mandibular branch, at risk in submandibular surgery."
+    },
+    {
+      "of": [
+        "Depressor labii inferioris"
+      ],
+      "origin": "Mandible between symphysis and mental foramen",
+      "insertion": "Skin of lower lip",
+      "action": "Pulls lower lip down and laterally",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Marginal mandibular branch injury gives an asymmetric lower lip when smiling or crying."
+    },
+    {
+      "of": [
+        "Mentalis muscle"
+      ],
+      "origin": "Incisive fossa of mandible",
+      "insertion": "Skin of chin",
+      "action": "Raises and protrudes lower lip; wrinkles chin (pouting)",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Platysma"
+      ],
+      "origin": "Fascia over upper pectoralis major and deltoid",
+      "insertion": "Lower border of mandible, skin of lower face, angle of mouth",
+      "action": "Tenses skin of neck; depresses mandible and angle of mouth",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Supplied by the cervical branch of CN VII. Neck trauma that breaches platysma counts as penetrating and needs surgical assessment."
+    },
+    {
+      "of": [
+        "Superficial part of masseter"
+      ],
+      "origin": "Maxillary process of zygomatic bone and anterior two thirds of zygomatic arch",
+      "insertion": "Angle and lower lateral surface of ramus of mandible",
+      "action": "Elevates and protrudes mandible",
+      "nerve": [
+        {
+          "name": "Masseteric nerve (CN V3)",
+          "link": "Anterior division of mandibular nerve"
+        }
+      ],
+      "clinical": "Jaw-jerk reflex tests CN V3 (afferent and efferent). Palpate with teeth clenched to test it."
+    },
+    {
+      "of": [
+        "Deep part of masseter"
+      ],
+      "origin": "Medial surface of zygomatic arch and its posterior third",
+      "insertion": "Upper lateral surface of ramus and coronoid process of mandible",
+      "action": "Elevates and retracts mandible",
+      "nerve": [
+        {
+          "name": "Masseteric nerve (CN V3)",
+          "link": "Anterior division of mandibular nerve"
+        }
+      ],
+      "clinical": "Spasm (trismus) is an early sign of tetanus and also occurs with peritonsillar abscess."
+    },
+    {
+      "of": [
+        "Temporalis muscle"
+      ],
+      "origin": "Temporal fossa and deep surface of temporal fascia",
+      "insertion": "Coronoid process and anterior border of ramus of mandible",
+      "action": "Elevates mandible; posterior fibers retract it",
+      "nerve": [
+        {
+          "name": "Deep temporal nerves (CN V3)",
+          "link": "Anterior division of mandibular nerve"
+        }
+      ],
+      "clinical": "Overlying scalp tenderness and jaw claudication suggest giant cell arteritis."
+    },
+    {
+      "of": [
+        "Superior head of lateral pterygoid muscle"
+      ],
+      "origin": "Infratemporal surface and crest of greater wing of sphenoid",
+      "insertion": "Capsule and articular disc of temporomandibular joint; pterygoid fovea",
+      "action": "Pulls articular disc and head of mandible forward; stabilizes them during jaw closure",
+      "nerve": [
+        {
+          "name": "Nerve to lateral pterygoid (CN V3)",
+          "link": "Anterior division of mandibular nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Inferior head of lateral pterygoid muscle"
+      ],
+      "origin": "Lateral surface of lateral pterygoid plate",
+      "insertion": "Pterygoid fovea on neck of mandible",
+      "action": "Protrudes and depresses mandible; acting alone, swings jaw to opposite side",
+      "nerve": [
+        {
+          "name": "Nerve to lateral pterygoid (CN V3)",
+          "link": "Anterior division of mandibular nerve"
+        }
+      ],
+      "clinical": "Only muscle of mastication that opens the jaw. In a CN V3 lesion the opened jaw deviates toward the weak side."
+    },
+    {
+      "of": [
+        "Medial pterygoid muscle"
+      ],
+      "origin": "Medial surface of lateral pterygoid plate, pyramidal process of palatine bone, maxillary tuberosity",
+      "insertion": "Medial surface of ramus and angle of mandible",
+      "action": "Elevates and protrudes mandible; acting alone, swings jaw to opposite side",
+      "nerve": [
+        {
+          "name": "Nerve to medial pterygoid (CN V3)",
+          "link": "Mandibular nerve"
+        }
+      ],
+      "clinical": "Forms a sling around the ramus with masseter. Its nerve leaves the main trunk of V3, not the anterior division."
+    },
+    {
+      "of": [
+        "Superior rectus muscle"
+      ],
+      "origin": "Common tendinous ring",
+      "insertion": "Superior sclera, anterior to equator",
+      "action": "Elevates, adducts and intorts eye",
+      "nerve": [
+        {
+          "name": "Oculomotor nerve (CN III)",
+          "link": "Oculomotor nerve (III)"
+        }
+      ],
+      "clinical": "Test by looking out (abducted), then up. Supplied by the superior division of CN III."
+    },
+    {
+      "of": [
+        "Inferior rectus muscle"
+      ],
+      "origin": "Common tendinous ring",
+      "insertion": "Inferior sclera, anterior to equator",
+      "action": "Depresses, adducts and extorts eye",
+      "nerve": [
+        {
+          "name": "Oculomotor nerve (CN III)",
+          "link": "Oculomotor nerve (III)"
+        }
+      ],
+      "clinical": "Test by looking out (abducted), then down. Entrapment in an orbital floor blow-out fracture limits upgaze and causes vertical diplopia."
+    },
+    {
+      "of": [
+        "Medial rectus muscle"
+      ],
+      "origin": "Common tendinous ring",
+      "insertion": "Medial sclera, anterior to equator",
+      "action": "Adducts eye",
+      "nerve": [
+        {
+          "name": "Oculomotor nerve (CN III)",
+          "link": "Oculomotor nerve (III)"
+        }
+      ],
+      "clinical": "Failed adduction on lateral gaze with preserved convergence indicates internuclear ophthalmoplegia (MLF lesion)."
+    },
+    {
+      "of": [
+        "Lateral rectus muscle"
+      ],
+      "origin": "Common tendinous ring",
+      "insertion": "Lateral sclera, anterior to equator",
+      "action": "Abducts eye",
+      "nerve": [
+        {
+          "name": "Abducens nerve (CN VI)",
+          "link": "Abducens nerve (VI)"
+        }
+      ],
+      "clinical": "Palsy gives esotropia and horizontal diplopia worse on looking to the affected side; may be a false localizing sign of raised ICP."
+    },
+    {
+      "of": [
+        "Superior oblique muscle"
+      ],
+      "origin": "Body of sphenoid, above and medial to optic canal; tendon turns through trochlea",
+      "insertion": "Posterolateral superior sclera, deep to superior rectus",
+      "action": "Depresses, abducts and intorts eye",
+      "nerve": [
+        {
+          "name": "Trochlear nerve (CN IV)",
+          "link": "Trochlear nerve (IV)"
+        }
+      ],
+      "clinical": "Test by looking in (adducted), then down. Palsy gives vertical diplopia worse on stairs or reading, with head tilt away from the lesion."
+    },
+    {
+      "of": [
+        "Inferior oblique muscle"
+      ],
+      "origin": "Anterior medial floor of orbit, lateral to lacrimal groove",
+      "insertion": "Posterolateral sclera, deep to lateral rectus",
+      "action": "Elevates, abducts and extorts eye",
+      "nerve": [
+        {
+          "name": "Oculomotor nerve (CN III)",
+          "link": "Oculomotor nerve (III)"
+        }
+      ],
+      "clinical": "Test by looking in (adducted), then up. Its nerve (inferior division of CN III) also carries parasympathetic fibers to the ciliary ganglion."
+    },
+    {
+      "of": [
+        "Levator palpebrae superioris"
+      ],
+      "origin": "Lesser wing of sphenoid, above optic canal",
+      "insertion": "Superior tarsus and skin of upper eyelid",
+      "action": "Elevates upper eyelid",
+      "nerve": [
+        {
+          "name": "Oculomotor nerve (CN III)",
+          "link": "Oculomotor nerve (III)"
+        }
+      ],
+      "clinical": "CN III palsy causes marked ptosis. Horner syndrome causes mild ptosis from loss of the sympathetic superior tarsal muscle."
+    },
+    {
+      "of": [
+        "Genioglossus muscle"
+      ],
+      "origin": "Superior mental spine of mandible",
+      "insertion": "Entire dorsum of tongue; body of hyoid",
+      "action": "Protrudes tongue; depresses its center",
+      "nerve": [
+        {
+          "name": "Hypoglossal nerve (CN XII)",
+          "link": "Hypoglossal nerve (XII)"
+        }
+      ],
+      "clinical": "Tongue deviates toward the side of a CN XII (LMN) lesion on protrusion. Relaxation in sleep or anesthesia can obstruct the airway."
+    },
+    {
+      "of": [
+        "Hyoglossus muscle"
+      ],
+      "origin": "Body and greater horn of hyoid",
+      "insertion": "Side of tongue",
+      "action": "Depresses and retracts tongue",
+      "nerve": [
+        {
+          "name": "Hypoglossal nerve (CN XII)",
+          "link": "Hypoglossal nerve (XII)"
+        }
+      ],
+      "clinical": "Lingual artery runs deep to it; CN XII and the lingual nerve run superficial."
+    },
+    {
+      "of": [
+        "Palatopharyngeus muscle"
+      ],
+      "origin": "Hard palate and palatine aponeurosis",
+      "insertion": "Posterior border of thyroid cartilage; side of pharynx",
+      "action": "Elevates and shortens pharynx in swallowing; tenses soft palate",
+      "nerve": [
+        {
+          "name": "Vagus nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "Forms the palatopharyngeal arch, posterior to the palatine tonsil."
+    },
+    {
+      "of": [
+        "Superior pharyngeal constrictor"
+      ],
+      "origin": "Pterygoid hamulus, pterygomandibular raphe, posterior mylohyoid line of mandible, side of tongue",
+      "insertion": "Median pharyngeal raphe and pharyngeal tubercle of occipital bone",
+      "action": "Constricts upper pharynx in swallowing",
+      "nerve": [
+        {
+          "name": "Vagus nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "Forms most of the tonsillar bed. Supplied through the pharyngeal plexus."
+    },
+    {
+      "of": [
+        "Middle pharyngeal constrictor"
+      ],
+      "origin": "Stylohyoid ligament and greater and lesser horns of hyoid",
+      "insertion": "Median pharyngeal raphe",
+      "action": "Constricts middle pharynx in swallowing",
+      "nerve": [
+        {
+          "name": "Vagus nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "CN IX and stylopharyngeus pass between the superior and middle constrictors."
+    },
+    {
+      "of": [
+        "Inferior pharyngeal constrictor"
+      ],
+      "origin": "Oblique line of thyroid cartilage and side of cricoid cartilage",
+      "insertion": "Median pharyngeal raphe; cricopharyngeal part loops around pharyngo-esophageal junction",
+      "action": "Constricts lower pharynx; cricopharyngeal part acts as upper esophageal sphincter",
+      "nerve": [
+        {
+          "name": "Vagus nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "Zenker diverticulum herniates through Killian triangle, between its thyropharyngeal and cricopharyngeal parts."
+    },
+    {
+      "of": [
+        "Stylopharyngeus muscle"
+      ],
+      "origin": "Medial side of base of styloid process",
+      "insertion": "Posterior and superior borders of thyroid cartilage; pharyngeal wall",
+      "action": "Elevates pharynx and larynx in swallowing and speech",
+      "nerve": [
+        {
+          "name": "Glossopharyngeal nerve (CN IX)",
+          "link": "Glossopharyngeal nerve (IX)"
+        }
+      ],
+      "clinical": "Only muscle supplied by CN IX; derived from the third pharyngeal arch."
+    },
+    {
+      "of": [
+        "Straight part of cricothyroid muscle"
+      ],
+      "origin": "Anterolateral cricoid cartilage",
+      "insertion": "Inferior border of thyroid cartilage",
+      "action": "Tilts cricoid and thyroid cartilages together, tensing and lengthening vocal ligament (raises pitch)",
+      "nerve": [
+        {
+          "name": "External laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "External laryngeal nerve runs with the superior thyroid artery and is at risk in thyroidectomy; injury causes loss of high pitch and vocal fatigue."
+    },
+    {
+      "of": [
+        "Oblique part of cricothyroid muscle"
+      ],
+      "origin": "Anterolateral cricoid cartilage",
+      "insertion": "Inferior horn of thyroid cartilage",
+      "action": "Slides thyroid cartilage forward on cricoid, tensing and lengthening vocal ligament (raises pitch)",
+      "nerve": [
+        {
+          "name": "External laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "External laryngeal nerve runs with the superior thyroid artery and is at risk in thyroidectomy; injury causes loss of high pitch and vocal fatigue."
+    },
+    {
+      "of": [
+        "Posterior crico-arytenoid muscle"
+      ],
+      "origin": "Posterior surface of cricoid lamina",
+      "insertion": "Muscular process of arytenoid cartilage",
+      "action": "Abducts vocal folds, opening rima glottidis",
+      "nerve": [
+        {
+          "name": "Recurrent laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "Only abductor of the vocal folds. Bilateral recurrent laryngeal nerve injury can cause stridor and airway obstruction."
+    },
+    {
+      "of": [
+        "Lateral crico-arytenoid muscle"
+      ],
+      "origin": "Arch of cricoid cartilage",
+      "insertion": "Muscular process of arytenoid cartilage",
+      "action": "Adducts vocal folds",
+      "nerve": [
+        {
+          "name": "Recurrent laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Transverse arytenoid muscle"
+      ],
+      "origin": "Posterior surface of one arytenoid cartilage",
+      "insertion": "Posterior surface of opposite arytenoid cartilage",
+      "action": "Draws arytenoids together, closing posterior rima glottidis",
+      "nerve": [
+        {
+          "name": "Recurrent laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "Only unpaired intrinsic laryngeal muscle."
+    },
+    {
+      "of": [
+        "Ary-epiglottic part of oblique arytenoid muscle"
+      ],
+      "origin": "Apex of arytenoid cartilage",
+      "insertion": "Lateral border of epiglottis, within ary-epiglottic fold",
+      "action": "Narrows laryngeal inlet in swallowing",
+      "nerve": [
+        {
+          "name": "Recurrent laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "External part of thyro-arytenoid muscle"
+      ],
+      "origin": "Inner surface of thyroid cartilage near midline",
+      "insertion": "Anterolateral surface of arytenoid cartilage",
+      "action": "Shortens and relaxes vocal ligament (lowers pitch); assists adduction",
+      "nerve": [
+        {
+          "name": "Recurrent laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ],
+      "clinical": "Unilateral recurrent laryngeal nerve injury (thyroid surgery, lung apex or aortic arch disease) causes hoarseness."
+    },
+    {
+      "of": [
+        "Thyro-epiglottic part of thyro-arytenoid muscle"
+      ],
+      "origin": "Inner surface of thyroid cartilage near midline",
+      "insertion": "Lateral margin of epiglottis and ary-epiglottic fold",
+      "action": "Widens laryngeal inlet",
+      "nerve": [
+        {
+          "name": "Recurrent laryngeal nerve (CN X)",
+          "link": "Vagus nerve (X)"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Anterior belly of digastric muscle"
+      ],
+      "origin": "Digastric fossa of mandible",
+      "insertion": "Intermediate tendon, held to body and greater horn of hyoid by fascial sling",
+      "action": "Depresses mandible against resistance; elevates hyoid",
+      "nerve": [
+        {
+          "name": "Nerve to mylohyoid (CN V3)",
+          "link": "Nerve to mylohyoid muscle"
+        }
+      ],
+      "clinical": "First pharyngeal arch, so CN V3; the posterior belly is second arch, so CN VII."
+    },
+    {
+      "of": [
+        "Posterior belly of digastric muscle"
+      ],
+      "origin": "Mastoid notch of temporal bone",
+      "insertion": "Intermediate tendon, held to body and greater horn of hyoid by fascial sling",
+      "action": "Elevates and retracts hyoid; helps depress mandible",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Landmark for the carotid sheath vessels, which pass deep to it."
+    },
+    {
+      "of": [
+        "Digastric muscle"
+      ],
+      "origin": "Anterior belly: digastric fossa of mandible; posterior belly: mastoid notch of temporal bone",
+      "insertion": "Intermediate tendon, held to body and greater horn of hyoid by fascial sling",
+      "action": "Depresses mandible against resistance; elevates and steadies hyoid in swallowing and speech",
+      "nerve": [
+        {
+          "name": "Nerve to mylohyoid (CN V3, anterior belly)",
+          "link": "Nerve to mylohyoid muscle"
+        },
+        {
+          "name": "Facial nerve (CN VII, posterior belly)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Dual supply reflects dual origin: first arch (anterior belly), second arch (posterior belly)."
+    },
+    {
+      "of": [
+        "Stylohyoid muscle"
+      ],
+      "origin": "Styloid process of temporal bone",
+      "insertion": "Body of hyoid",
+      "action": "Elevates and retracts hyoid, lengthening floor of mouth",
+      "nerve": [
+        {
+          "name": "Facial nerve (CN VII)",
+          "link": "Facial nerve (VII)"
+        }
+      ],
+      "clinical": "Usually split at its insertion by the digastric intermediate tendon."
+    },
+    {
+      "of": [
+        "Mylohyoid muscle"
+      ],
+      "origin": "Mylohyoid line of mandible",
+      "insertion": "Median raphe and body of hyoid",
+      "action": "Elevates hyoid, floor of mouth and tongue in swallowing and speech",
+      "nerve": [
+        {
+          "name": "Nerve to mylohyoid (CN V3)",
+          "link": "Nerve to mylohyoid muscle"
+        }
+      ],
+      "clinical": "Forms the floor of the mouth. Infection from lower molar roots below its line spreads to the submandibular space (Ludwig angina)."
+    },
+    {
+      "of": [
+        "Geniohyoid muscle"
+      ],
+      "origin": "Inferior mental spine of mandible",
+      "insertion": "Body of hyoid",
+      "action": "Pulls hyoid forward and up; widens pharynx; helps depress mandible",
+      "nerve": [
+        {
+          "name": "C1 via hypoglossal nerve",
+          "roots": "C1"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Sternohyoid muscle"
+      ],
+      "origin": "Manubrium and medial end of clavicle",
+      "insertion": "Body of hyoid",
+      "action": "Depresses hyoid after swallowing",
+      "nerve": [
+        {
+          "name": "Ansa cervicalis",
+          "roots": "C1-C3"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Omohyoid muscle"
+      ],
+      "origin": "Superior border of scapula near suprascapular notch",
+      "insertion": "Inferior border of hyoid",
+      "action": "Depresses, retracts and steadies hyoid",
+      "nerve": [
+        {
+          "name": "Ansa cervicalis",
+          "roots": "C1-C3"
+        }
+      ],
+      "clinical": "Inferior belly divides the posterior triangle; the intermediate tendon crosses the internal jugular vein, a guide in neck dissection."
+    },
+    {
+      "of": [
+        "Sternothyroid muscle"
+      ],
+      "origin": "Posterior surface of manubrium and first costal cartilage",
+      "insertion": "Oblique line of thyroid cartilage",
+      "action": "Depresses larynx and hyoid",
+      "nerve": [
+        {
+          "name": "Ansa cervicalis",
+          "roots": "C2, C3"
+        }
+      ],
+      "clinical": "Its attachment to the oblique line limits upward spread of a thyroid mass, so goiters extend down behind the sternum."
+    },
+    {
+      "of": [
+        "Thyrohyoid muscle"
+      ],
+      "origin": "Oblique line of thyroid cartilage",
+      "insertion": "Inferior border of body and greater horn of hyoid",
+      "action": "Depresses hyoid; elevates larynx when hyoid is fixed",
+      "nerve": [
+        {
+          "name": "C1 via hypoglossal nerve",
+          "roots": "C1"
+        }
+      ],
+      "clinical": "Only infrahyoid muscle not supplied by the ansa cervicalis."
+    },
+    {
+      "of": [
+        "Sternocleidomastoid muscle"
+      ],
+      "origin": "Sternal head: manubrium; clavicular head: medial third of clavicle",
+      "insertion": "Mastoid process and lateral half of superior nuchal line",
+      "action": "One side: tilts head to same side, turns face to opposite side; both: flex neck",
+      "nerve": [
+        {
+          "name": "Accessory nerve (CN XI)",
+          "link": "Accessory nerve (XI)"
+        }
+      ],
+      "clinical": "Weakness impairs turning the face to the opposite side. Fibrosis or shortening in infants causes congenital torticollis. C2-C3 carry its proprioception."
+    },
+    {
+      "of": [
+        "Scalenus anterior muscle"
+      ],
+      "origin": "Anterior tubercles of transverse processes of C3-C6",
+      "insertion": "Scalene tubercle of first rib",
+      "action": "Elevates first rib; laterally flexes neck",
+      "nerve": [
+        {
+          "name": "Anterior rami of cervical nerves",
+          "roots": "C4-C6"
+        }
+      ],
+      "clinical": "Subclavian vein and phrenic nerve lie anterior; subclavian artery and brachial plexus posterior, where they may be compressed (thoracic outlet syndrome)."
+    },
+    {
+      "of": [
+        "Scalenus medius muscle"
+      ],
+      "origin": "Posterior tubercles of transverse processes of C2-C7",
+      "insertion": "First rib, posterior to groove for subclavian artery",
+      "action": "Elevates first rib; laterally flexes neck",
+      "nerve": [
+        {
+          "name": "Anterior rami of cervical nerves",
+          "roots": "C3-C8"
+        }
+      ],
+      "clinical": "Brachial plexus roots emerge between it and scalenus anterior, the target of an interscalene block. Long thoracic nerve pierces it."
+    },
+    {
+      "of": [
+        "Scalenus posterior muscle"
+      ],
+      "origin": "Posterior tubercles of transverse processes of C4-C6",
+      "insertion": "Second rib",
+      "action": "Elevates second rib; laterally flexes neck",
+      "nerve": [
+        {
+          "name": "Anterior rami of cervical nerves",
+          "roots": "C6-C8"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Longus colli muscle"
+      ],
+      "origin": "Bodies of C5-T3 and transverse processes of C3-C5",
+      "insertion": "Anterior tubercle of atlas, bodies of C2-C4, transverse processes of C5-C6",
+      "action": "Flexes neck; assists rotation and lateral flexion",
+      "nerve": [
+        {
+          "name": "Anterior rami of cervical nerves",
+          "roots": "C2-C6"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Longus capitis muscle"
+      ],
+      "origin": "Anterior tubercles of transverse processes of C3-C6",
+      "insertion": "Basilar part of occipital bone",
+      "action": "Flexes head and upper neck",
+      "nerve": [
+        {
+          "name": "Anterior rami of cervical nerves",
+          "roots": "C1-C3"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Rectus capitis anterior muscle"
+      ],
+      "origin": "Lateral mass of atlas",
+      "insertion": "Basilar part of occipital bone, anterior to occipital condyle",
+      "action": "Flexes head at atlanto-occipital joint",
+      "nerve": [
+        {
+          "name": "Anterior rami of cervical nerves",
+          "roots": "C1, C2"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Rectus capitis lateralis muscle"
+      ],
+      "origin": "Transverse process of atlas",
+      "insertion": "Jugular process of occipital bone",
+      "action": "Laterally flexes and steadies head",
+      "nerve": [
+        {
+          "name": "Anterior rami of cervical nerves",
+          "roots": "C1, C2"
+        }
+      ]
+    }
+  ],
+  "nerves": [
+    {
+      "of": [
+        "Olfactory nerve (I)"
+      ],
+      "roots": "CN I",
+      "sensory": "Smell, from olfactory epithelium through cribriform plate",
+      "injury": "Cribriform plate fracture: anosmia, sometimes with CSF rhinorrhea. Test each nostril separately with a familiar smell."
+    },
+    {
+      "of": [
+        "Optic nerve (II)"
+      ],
+      "roots": "CN II",
+      "sensory": "Vision; afferent limb of pupillary light reflex",
+      "injury": "Nerve lesion: monocular visual loss and relative afferent pupillary defect. Optic chiasm lesion (pituitary tumor): bitemporal hemianopia. Raised ICP: papilledema."
+    },
+    {
+      "of": [
+        "Oculomotor nerve (III)"
+      ],
+      "roots": "CN III",
+      "motor": "Superior, inferior and medial recti, inferior oblique, levator palpebrae superioris; parasympathetic to sphincter pupillae and ciliary muscle",
+      "injury": "Ptosis, eye turned down and out, diplopia. Dilated pupil suggests compression (posterior communicating artery aneurysm, uncal herniation); pupil sparing suggests diabetic ischemia."
+    },
+    {
+      "of": [
+        "Trochlear nerve (IV)"
+      ],
+      "roots": "CN IV",
+      "motor": "Superior oblique",
+      "injury": "Often head trauma: vertical diplopia worse looking down and in (stairs, reading), head tilted away from the lesion. Only cranial nerve to leave the dorsal brainstem; longest intracranial course."
+    },
+    {
+      "of": [
+        "Trigeminal nerve (V)"
+      ],
+      "roots": "CN V",
+      "motor": "Via V3: muscles of mastication, mylohyoid, anterior belly of digastric, tensor tympani, tensor veli palatini",
+      "sensory": "Face, anterior scalp, cornea, nasal and oral cavities, teeth, dura; general sensation of anterior two thirds of tongue",
+      "injury": "Facial numbness, lost corneal reflex (V1 afferent), jaw deviation toward the lesion. Trigeminal neuralgia: brief stabbing pain, usually V2 or V3."
+    },
+    {
+      "of": [
+        "Sensory root of trigeminal nerve"
+      ],
+      "branchOf": "Trigeminal nerve (V)",
+      "roots": "CN V",
+      "sensory": "All trigeminal sensation from V1, V2 and V3; cell bodies in trigeminal ganglion",
+      "injury": "Vascular compression near the pons, often by the superior cerebellar artery, causes trigeminal neuralgia."
+    },
+    {
+      "of": [
+        "Motor root of trigeminal nerve"
+      ],
+      "branchOf": "Trigeminal nerve (V)",
+      "roots": "CN V",
+      "motor": "Muscles of mastication and other first pharyngeal arch muscles; its fibers all travel in V3",
+      "injury": "Weak bite, wasted masseter and temporalis, jaw deviates toward the lesion on opening."
+    },
+    {
+      "of": [
+        "Ophthalmic nerve"
+      ],
+      "branchOf": "Trigeminal nerve (V)",
+      "roots": "CN V1",
+      "sensory": "Forehead, anterior scalp, upper eyelid, cornea, dorsum and tip of nose; exits by superior orbital fissure",
+      "injury": "Lost corneal reflex (afferent limb). Herpes zoster on the tip of the nose (Hutchinson sign) warns of eye involvement."
+    },
+    {
+      "of": [
+        "Maxillary nerve"
+      ],
+      "branchOf": "Trigeminal nerve (V)",
+      "roots": "CN V2",
+      "sensory": "Lower eyelid, cheek, side of nose, upper lip, upper teeth and gums, palate, maxillary sinus; exits by foramen rotundum",
+      "injury": "Orbital floor or zygomatic fracture can damage its infra-orbital branch: numb cheek, upper lip and upper gum."
+    },
+    {
+      "of": [
+        "Meningeal branch of maxillary nerve"
+      ],
+      "branchOf": "Maxillary nerve",
+      "roots": "CN V2",
+      "sensory": "Dura of anterior part of middle cranial fossa"
+    },
+    {
+      "of": [
+        "Mandibular nerve"
+      ],
+      "branchOf": "Trigeminal nerve (V)",
+      "roots": "CN V3",
+      "motor": "Muscles of mastication, mylohyoid, anterior belly of digastric, tensor tympani, tensor veli palatini",
+      "sensory": "Lower face, lower lip, chin, temple, lower teeth and gums, inner cheek, anterior two thirds of tongue (general sensation)",
+      "injury": "Lesion at foramen ovale: numb lower face, weak chewing, jaw deviates toward the lesion, reduced jaw jerk."
+    },
+    {
+      "of": [
+        "Anterior division of mandibular nerve"
+      ],
+      "branchOf": "Mandibular nerve",
+      "roots": "CN V3",
+      "motor": "Masseter, temporalis, lateral pterygoid",
+      "sensory": "Skin and mucosa of cheek, via buccal nerve (its only sensory branch)"
+    },
+    {
+      "of": [
+        "Posterior division of mandibular nerve"
+      ],
+      "branchOf": "Mandibular nerve",
+      "roots": "CN V3",
+      "motor": "Mylohyoid and anterior belly of digastric, via nerve to mylohyoid",
+      "sensory": "Via auriculotemporal, lingual and inferior alveolar nerves: temple, anterior tongue, lower teeth, lower lip and chin"
+    },
+    {
+      "of": [
+        "Buccal nerve"
+      ],
+      "branchOf": "Anterior division of mandibular nerve",
+      "roots": "CN V3",
+      "sensory": "Skin and mucosa of cheek; buccal gum beside lower molars",
+      "injury": "Purely sensory. Buccinator is supplied by the buccal branch of CN VII, a common exam trap."
+    },
+    {
+      "of": [
+        "Lingual nerve"
+      ],
+      "branchOf": "Posterior division of mandibular nerve",
+      "roots": "CN V3",
+      "motor": "Carries chorda tympani parasympathetics to submandibular ganglion for submandibular and sublingual glands",
+      "sensory": "General sensation of anterior two thirds of tongue, floor of mouth, lingual gums; carries taste fibers of chorda tympani",
+      "injury": "At risk in lower third molar extraction: numb anterior tongue, with loss of taste if damaged after chorda tympani joins."
+    },
+    {
+      "of": [
+        "Inferior alveolar nerve"
+      ],
+      "branchOf": "Posterior division of mandibular nerve",
+      "roots": "CN V3",
+      "motor": "Mylohyoid and anterior belly of digastric, via nerve to mylohyoid",
+      "sensory": "Lower teeth and gums; lower lip and chin via mental nerve",
+      "injury": "Mandibular fracture or third molar surgery: numb lower teeth, lip and chin. Dental block targets it at the mandibular foramen."
+    },
+    {
+      "of": [
+        "Nerve to mylohyoid muscle"
+      ],
+      "branchOf": "Inferior alveolar nerve",
+      "roots": "CN V3",
+      "motor": "Mylohyoid, anterior belly of digastric"
+    },
+    {
+      "of": [
+        "Mental nerve"
+      ],
+      "branchOf": "Inferior alveolar nerve",
+      "roots": "CN V3",
+      "sensory": "Skin of chin; skin and mucosa of lower lip",
+      "injury": "Fracture of the body of the mandible: numb chin and lower lip. Numb chin without trauma may signal malignancy."
+    },
+    {
+      "of": [
+        "Abducens nerve (VI)"
+      ],
+      "roots": "CN VI",
+      "motor": "Lateral rectus",
+      "injury": "Esotropia with horizontal diplopia worse on looking to the affected side. Vulnerable to raised ICP (false localizing sign) and usually first affected in cavernous sinus disease."
+    },
+    {
+      "of": [
+        "Facial nerve (VII)"
+      ],
+      "roots": "CN VII",
+      "motor": "Muscles of facial expression, stapedius, stylohyoid, posterior belly of digastric; parasympathetic to lacrimal, submandibular and sublingual glands",
+      "sensory": "Taste from anterior two thirds of tongue; small area of skin around external ear",
+      "injury": "Bell palsy (LMN): whole half of face weak, including forehead, with possible hyperacusis, dry eye and taste loss. UMN lesion: contralateral lower face only."
+    },
+    {
+      "of": [
+        "Chorda tympani"
+      ],
+      "branchOf": "Facial nerve (VII)",
+      "roots": "CN VII",
+      "motor": "Parasympathetic to submandibular and sublingual glands, relayed in submandibular ganglion",
+      "sensory": "Taste from anterior two thirds of tongue",
+      "injury": "Middle ear disease or surgery: loss of taste on anterior two thirds of tongue and reduced salivation on that side."
+    },
+    {
+      "of": [
+        "Vestibulocochlear nerve (VIII)"
+      ],
+      "roots": "CN VIII",
+      "sensory": "Hearing and balance",
+      "injury": "Vestibular schwannoma at the internal acoustic meatus: unilateral sensorineural hearing loss, tinnitus, imbalance; may also compress CN V and VII. Bilateral tumors suggest NF2."
+    },
+    {
+      "of": [
+        "Cochlear nerve"
+      ],
+      "branchOf": "Vestibulocochlear nerve (VIII)",
+      "roots": "CN VIII",
+      "sensory": "Hearing, from spiral organ of cochlea",
+      "injury": "Sensorineural hearing loss and tinnitus: Weber lateralizes to the better ear; air conduction exceeds bone conduction on Rinne."
+    },
+    {
+      "of": [
+        "Vestibular nerve"
+      ],
+      "branchOf": "Vestibulocochlear nerve (VIII)",
+      "roots": "CN VIII",
+      "sensory": "Balance and head motion, from semicircular ducts, utricle and saccule",
+      "injury": "Vertigo, nausea and nystagmus with the fast phase away from the lesion. Vestibular neuritis spares hearing."
+    },
+    {
+      "of": [
+        "Glossopharyngeal nerve (IX)"
+      ],
+      "roots": "CN IX",
+      "motor": "Stylopharyngeus; parasympathetic to parotid gland via otic ganglion",
+      "sensory": "Taste and general sensation of posterior third of tongue; oropharynx, tonsil, middle ear; carotid body and sinus",
+      "injury": "Lost gag reflex (afferent limb) and taste on posterior third of tongue. Jugular foramen lesions affect CN IX, X and XI together."
+    },
+    {
+      "of": [
+        "Vagus nerve (X)"
+      ],
+      "roots": "CN X",
+      "motor": "Muscles of larynx, pharynx (not stylopharyngeus) and soft palate (not tensor veli palatini); parasympathetic to thoracic organs and gut to splenic flexure",
+      "sensory": "Larynx, laryngopharynx, external acoustic meatus, thoracic and abdominal organs; aortic arch receptors; taste from epiglottis",
+      "injury": "Uvula deviates away from the lesion; hoarseness, dysphagia, lost gag (efferent limb). Recurrent laryngeal injury in thyroid surgery, or left-sided chest disease: hoarseness."
+    },
+    {
+      "of": [
+        "Accessory nerve (XI)"
+      ],
+      "roots": "CN XI",
+      "motor": "Sternocleidomastoid, trapezius",
+      "injury": "Posterior triangle surgery (node biopsy): drooping shoulder, weak shrug and difficulty raising arm above horizontal. More proximal lesions also weaken turning the face to the opposite side."
+    },
+    {
+      "of": [
+        "Hypoglossal nerve (XII)"
+      ],
+      "roots": "CN XII",
+      "motor": "All intrinsic and extrinsic tongue muscles except palatoglossus (CN X)",
+      "injury": "LMN lesion: tongue deviates toward the lesion on protrusion, with wasting and fasciculations. UMN lesion: deviates away from the lesion. At risk in carotid endarterectomy."
+    }
+  ]
+}

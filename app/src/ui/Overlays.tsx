@@ -1,6 +1,6 @@
-import { useEffect } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import * as st from '../store';
-import { contextMenu, cmd, hoverPos, quizAnswer, quizStart, quizStop } from '../controller';
+import { contextMenu, cmd, hoverPos, viewer } from '../controller';
 import { sideLabel, type Structure } from '../data/atlas';
 import { SYSTEM_BY_KEY } from '../data/layers';
 import { Icon } from './icons';
@@ -39,37 +39,9 @@ export function ContextMenu() {
       {item('target', 'Isolate', () => cmd.isolateSelection(), 'I')}
       {item('focus', 'Focus', () => cmd.focusSelection(), 'F')}
       {parent && item('tree', `Select “${parent.name}”`, () => cmd.reveal(a.descendants(parent.id).slice(0, 600), parent.id))}
-      {item('eyeOff', 'Hide everything in front', () => hideInFront(s.id))}
+      {item('scalpel', 'Uncover (remove what is in front)', () => cmd.uncover(), 'U')}
     </div>
   );
-}
-
-/** Remove every visible structure that occludes the chosen one from the current viewpoint. */
-import { viewer } from '../controller';
-import * as THREE from 'three';
-function hideInFront(id: string) {
-  const e = viewer.entries.get(id);
-  if (!e) return;
-  const blockers = new Set<string>();
-  const ray = new THREE.Raycaster();
-  const pts = [e.center];
-  const pos = e.meshes[0].geometry.getAttribute('position');
-  for (let i = 0; i < pos.count; i += Math.max(1, Math.floor(pos.count / 40))) pts.push(new THREE.Vector3().fromBufferAttribute(pos, i).applyMatrix4(e.meshes[0].matrixWorld));
-  for (const p of pts) {
-    const dir = p.clone().sub(viewer.camera.position);
-    const d = dir.length();
-    ray.set(viewer.camera.position, dir.normalize());
-    ray.far = d - 0.002;
-    for (const h of ray.intersectObjects(viewer.pickables, false)) {
-      if (viewer.sectionActive && viewer.clipPlane.distanceToPoint(h.point) < 0) continue;
-      const hid = viewer.meshToId.get(h.object);
-      if (hid && hid !== id) blockers.add(hid);
-    }
-  }
-  if (blockers.size) {
-    st.hide([...blockers]);
-    st.notify(`Removed ${blockers.size} overlying structure${blockers.size > 1 ? 's' : ''}`, { label: 'Undo', run: st.undo });
-  } else st.notify('Nothing in front');
 }
 
 export function Toast() {
@@ -121,6 +93,7 @@ const SHORTCUTS: [string, string][] = [
   ['H  /  ⇧H', 'Hide selection / restore all'],
   ['I', 'Isolate selection'],
   ['F', 'Focus selection'],
+  ['U', 'Uncover: remove what is in front'],
   ['1 – 6', 'Dissection depth'],
   ['L', 'Labels'],
   ['B', 'Landmarks'],
@@ -128,14 +101,29 @@ const SHORTCUTS: [string, string][] = [
   ['⌘Z  /  ⇧⌘Z', 'Undo / redo'],
   ['0', 'Reset view'],
   ['Esc', 'Clear / exit'],
+  ['1 – 4, Enter', 'In a quiz: answer, next'],
 ];
 
 export function Help() {
-  if (!st.helpOpen.value) return null;
+  const open = st.helpOpen.value;
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const before = document.activeElement as HTMLElement | null;
+    box.current?.querySelector('button')?.focus();
+    return () => before?.focus?.();
+  }, [open]);
+  if (!open) return null;
+  const keepFocus = (e: KeyboardEvent) => {
+    if (e.key !== 'Tab') return;
+    const stops = box.current!.querySelectorAll<HTMLElement>('button, a[href]');
+    const first = stops[0], last = stops[stops.length - 1];
+    if (e.shiftKey ? document.activeElement === first : document.activeElement === last) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+  };
   return (
     <div class="overlay" onClick={() => (st.helpOpen.value = false)}>
-      <div class="help" onClick={(e) => e.stopPropagation()}>
-        <header><h2>Using AnatomyLab</h2><button class="icon-btn" onClick={() => (st.helpOpen.value = false)}><Icon name="x" /></button></header>
+      <div class="help" ref={box} role="dialog" aria-modal="true" aria-labelledby="help-title" onKeyDown={keepFocus} onClick={(e) => e.stopPropagation()}>
+        <header><h2 id="help-title">Using AnatomyLab</h2><button class="icon-btn" title="Close" aria-label="Close help" onClick={() => (st.helpOpen.value = false)}><Icon name="x" /></button></header>
         <div class="help-grid">
           <div>
             <h4>Navigate</h4>
@@ -145,11 +133,14 @@ export function Help() {
           </div>
           <div>
             <h4>Dissecting</h4>
-            <p>Use <b>Dissection depth</b> to peel the body layer by layer, the scalpel to remove single structures, <b>Isolate</b> to study one structure in context, and <b>Cross-section</b> to cut through the body in a standard plane. Everything is undoable.</p>
+            <p>Use <b>Dissection depth</b> to peel the body layer by layer, the scalpel to remove single structures, <b>Isolate</b> to study one structure in context, and <b>Cross-section</b> to cut through the body in a standard plane. Undo (⌘Z) reverses removing, restoring and isolating.</p>
             <h4>Accuracy</h4>
             <p>Structure names follow <i>Terminologia Anatomica</i> (TA2); Latin terms and TA2 IDs are shown where the name matches TA2 exactly. Models are from a single adult male body and show typical anatomy; normal variation exists. Structures marked <b>Variant</b> are inconstant.</p>
+            <p style={{ marginTop: '8px' }}>Muscle and nerve facts were drafted and cross-checked with AI against standard anatomy teaching, not reviewed by an anatomist. Where they differ from your course, follow your course.</p>
+            <h4>Imaging convention</h4>
+            <p>Axial sections are viewed from the feet, as on CT and MRI: the patient's right is on the left of the screen. The compass at the bottom right shows the current orientation.</p>
             <h4>Credits</h4>
-            <p class="fine">3D models: <a href="https://www.z-anatomy.com" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/" target="_blank" rel="noreferrer">BodyParts3D</a> © The Database Center for Life Science (CC BY-SA 2.1 JP). Descriptions: Wikipedia (CC BY-SA). Terminology: TA2, FIPAT.</p>
+            <p class="fine">3D models: <a href="https://www.z-anatomy.com" target="_blank" rel="noreferrer">Z-Anatomy</a> (CC BY-SA 4.0), derived from <a href="https://lifesciencedb.jp/bp3d/" target="_blank" rel="noreferrer">BodyParts3D</a> © The Database Center for Life Science (CC BY-SA 2.1 JP). Descriptions: Wikipedia (CC BY-SA). Terminology: TA2, FIPAT.</p>
           </div>
         </div>
       </div>
@@ -157,40 +148,23 @@ export function Help() {
   );
 }
 
-export function QuizPanel() {
-  const q = st.quiz.value;
-  const a = st.atlas.value;
-  if (!q || !a) return null;
-  const target = a.byId.get(q.target) as Structure;
+/** Which way is which: the letters printed at the edges of every CT and MRI. */
+export function Compass() {
+  const [d, setD] = useState({ left: 'R', right: 'L', top: 'S', bottom: 'I' });
+  const ready = !!st.atlas.value;
+  useEffect(() => {
+    if (!viewer) return;
+    const off = viewer.onRender(() => {
+      const n = viewer.screenDirections();
+      setD((o) => (o.left === n.left && o.top === n.top && o.right === n.right && o.bottom === n.bottom ? o : n));
+    });
+    return () => { off(); };
+  }, [ready]);
+  if (!ready) return null;
+  const word: Record<string, string> = { L: "patient's left", R: "patient's right", S: 'superior', I: 'inferior', A: 'anterior', P: 'posterior' };
   return (
-    <div class="quiz">
-      <div class="quiz-head">
-        <div class="seg small">
-          <button class={q.mode === 'identify' ? 'on' : ''} onClick={() => quizStart('identify')}>Name it</button>
-          <button class={q.mode === 'locate' ? 'on' : ''} onClick={() => quizStart('locate')}>Find it</button>
-        </div>
-        <span class="score">{q.score}/{q.total}{q.streak > 1 ? ` · ${q.streak} in a row` : ''}</span>
-        <button class="icon-btn" onClick={quizStop} aria-label="End quiz"><Icon name="x" size={16} /></button>
-      </div>
-      {q.mode === 'identify' ? (
-        <>
-          <p class="quiz-q">What is the highlighted structure?</p>
-          <div class="choices">
-            {q.choices.map((c) => {
-              const state = q.answered ? (c === q.name ? ' right' : c === q.answered.picked ? ' wrong' : ' dim') : '';
-              return <button key={c} class={'choice' + state} disabled={!!q.answered} onClick={() => quizAnswer(c)}>{c}</button>;
-            })}
-          </div>
-        </>
-      ) : (
-        <p class="quiz-q">Click the <b>{q.name}</b>{target.side ? ' (either side)' : ''}.</p>
-      )}
-      {q.answered && (
-        <div class={'quiz-fb ' + (q.answered.correct ? 'ok' : 'bad')}>
-          <span>{q.answered.correct ? 'Correct.' : q.mode === 'locate' ? `That was the ${q.answered.picked}.` : `It is the ${q.name}.`}</span>
-          <button class="btn primary" onClick={() => quizStart(q.mode)} autoFocus>Next</button>
-        </div>
-      )}
+    <div class="compass" role="img" aria-label={`Screen left is ${word[d.left]}, screen top is ${word[d.top]}`} title={`Screen left: ${word[d.left]} · top: ${word[d.top]}`}>
+      <span class="n">{d.top}</span><span class="w">{d.left}</span><span class="e">{d.right}</span><span class="s">{d.bottom}</span>
     </div>
   );
 }

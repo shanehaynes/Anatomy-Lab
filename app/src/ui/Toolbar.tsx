@@ -1,6 +1,6 @@
 import { useState } from 'preact/hooks';
 import * as st from '../store';
-import { cmd, viewer } from '../controller';
+import { cmd, sectionLevel, viewer } from '../controller';
 import { Icon } from './icons';
 
 type Pop = null | 'views' | 'section' | 'explode';
@@ -32,7 +32,11 @@ export function Toolbar() {
             <button class="icon-btn" title="Flip side kept" onClick={() => (st.section.value = { ...sec, flip: !sec.flip })}><Icon name="flip" size={16} /></button>
           </div>
           <div class="pop-foot">
-            <span class="fine">{sec.axis === 'axial' ? 'Transverse plane' : sec.axis === 'sagittal' ? 'Sagittal plane' : sec.axis === 'coronal' ? 'Frontal (coronal) plane' : 'Pick a plane'}</span>
+            <span class="fine">{sec.axis === 'none' ? 'Pick a plane' : sec.axis === 'coronal' ? 'Frontal (coronal) plane' : <b class="level">{sectionLevel(sec.axis, sec.pos)}</b>}</span>
+            {sec.axis !== 'none' && <button class="link" title="Square-on, oriented like a CT or MRI slice" onClick={() => {
+              if (sec.flip) st.section.value = { ...sec, flip: false };
+              requestAnimationFrame(() => viewer.viewCut(true));
+            }}>View as CT / MRI</button>}
             {sec.axis !== 'none' && <button class="link" onClick={() => (st.section.value = { ...sec, axis: 'none' })}>Remove</button>}
           </div>
         </div>

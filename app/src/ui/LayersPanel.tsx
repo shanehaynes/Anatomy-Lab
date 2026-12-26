@@ -5,6 +5,7 @@ import { SYSTEMS, DEPTHS, REGION_FILTERS } from '../data/layers';
 import { Icon } from './icons';
 import { cmd } from '../controller';
 import { isStructure, type Atlas } from '../data/atlas';
+import { fold } from '../data/search';
 
 const tab = signal<'layers' | 'browse'>('layers');
 
@@ -41,12 +42,12 @@ function LayersTab() {
       <Section title="Focus">
         <div class="chips">
           {REGION_FILTERS.map((r) => (
-            <button key={r.key} class={'chip' + (st.regionFilter.value === r.key ? ' on' : '')} onClick={() => (st.regionFilter.value = r.key)}>{r.label}</button>
+            <button key={r.key} class={'chip' + (st.regionFilter.value === r.key ? ' on' : '')} onClick={() => st.setRegion(r.key)}>{r.label}</button>
           ))}
         </div>
         <div class="seg small" style={{ marginTop: '8px' }}>
           {(['R', 'both', 'L'] as const).map((s) => (
-            <button key={s} class={st.sideFilter.value === s ? 'on' : ''} onClick={() => (st.sideFilter.value = s)}>{s === 'both' ? 'Both sides' : s === 'L' ? 'Left only' : 'Right only'}</button>
+            <button key={s} class={st.sideFilter.value === s ? 'on' : ''} onClick={() => st.setSide(s)}>{s === 'both' ? 'Both sides' : s === 'L' ? 'Left only' : 'Right only'}</button>
           ))}
         </div>
       </Section>
@@ -82,7 +83,7 @@ function SystemRow({ sys }: { sys: (typeof SYSTEMS)[number] }) {
   const [open, setOpen] = useState(false);
   const on = st.systemOn.value[sys.key];
   const op = st.systemOpacity.value[sys.key] ?? 1;
-  const toggle = () => (st.systemOn.value = { ...st.systemOn.value, [sys.key]: !on });
+  const toggle = () => st.setSystem(sys.key, !on);
   return (
     <div class={'sys' + (on ? '' : ' off')}>
       <div class="sys-row">
@@ -100,7 +101,7 @@ function SystemRow({ sys }: { sys: (typeof SYSTEMS)[number] }) {
         <div class="sys-body">
           {sys.layers.map((l) => (
             <label key={l.key} class="check">
-              <input type="checkbox" checked={!!st.layerOn.value[l.key]} onChange={(e) => (st.layerOn.value = { ...st.layerOn.value, [l.key]: (e.target as HTMLInputElement).checked })} />
+              <input type="checkbox" checked={!!st.layerOn.value[l.key]} onChange={(e) => st.setLayer(l.key, (e.target as HTMLInputElement).checked)} />
               <span class="box"><Icon name="check" size={12} /></span>
               {l.label}
             </label>
@@ -145,11 +146,11 @@ function BrowseTab() {
   const sorted = roots.filter((r) => r.system !== 'insertions').sort((x, y) => order.indexOf(x.system ?? '') - order.indexOf(y.system ?? ''));
   const matches = useMemo(() => {
     if (q.trim().length < 2) return null;
-    const ql = q.toLowerCase();
+    const ql = fold(q);
     const set = new Set<string>();
     for (const n of [...a.structures, ...a.groups]) {
       if (isStructure(n) && n.kind !== 'structure') continue;
-      if (n.name.toLowerCase().includes(ql)) {
+      if (ql && [n.name, ...(a.study.aliases[n.name] ?? [])].some((t) => fold(t).includes(ql))) {
         set.add(n.id);
         for (const anc of a.ancestors(n.id)) set.add(anc.id);
       }
@@ -160,10 +161,11 @@ function BrowseTab() {
     <div class="browse">
       <div class="input-wrap">
         <Icon name="search" size={15} />
-        <input placeholder="Filter hierarchy…" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} />
+        <input aria-label="Filter hierarchy" placeholder="Filter hierarchy…" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} />
       </div>
       <div class="tree">
-        {sorted.map((r) => <TreeNode key={r.id} atlas={a} id={r.id} depth={0} filter={matches} />)}
+        {matches?.size === 0 && <div class="empty">No matches for “{q.trim()}”.</div>}
+        {sorted.filter((r) => !matches || matches.has(r.id)).map((r) => <TreeNode key={r.id} atlas={a} id={r.id} depth={0} filter={matches} />)}
       </div>
     </div>
   );

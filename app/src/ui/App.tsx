@@ -1,13 +1,15 @@
 import { useEffect, useRef } from 'preact/hooks';
 import { effect } from '@preact/signals';
 import * as st from '../store';
-import { initController, insets, quizStart, viewer } from '../controller';
+import { initController, insets, viewer } from '../controller';
+import { quizStart, quizStop } from '../quiz';
 import { loadAtlas } from '../data/atlas';
 import { LayersPanel } from './LayersPanel';
 import { Inspector } from './Inspector';
 import { Toolbar } from './Toolbar';
 import { SearchPalette } from './Search';
-import { Tooltip, ContextMenu, Toast, Loader, Help, QuizPanel, Logo } from './Overlays';
+import { Tooltip, ContextMenu, Toast, Loader, Help, Compass, Logo } from './Overlays';
+import { QuizPanel } from './Quiz';
 import { Icon } from './icons';
 
 export function App() {
@@ -43,7 +45,7 @@ export function App() {
 
   // keep label layout clear of the floating panels
   useEffect(() => effect(() => {
-    insets.value = { left: st.panelOpen.value.layers ? 316 : 16, right: st.focusNode.value || st.quiz.value ? 376 : 16, top: 70, bottom: 90 };
+    insets.value = { left: st.panelOpen.value.layers ? 316 : 16, right: st.focusNode.value || st.quiz.value || st.quizSummary.value ? 376 : 16, top: 70, bottom: 90 };
     viewer?.setInsets(insets.value);
   }), []);
 
@@ -55,6 +57,7 @@ export function App() {
       <Inspector />
       <Toolbar />
       <QuizPanel />
+      <Compass />
       <Tooltip />
       <ContextMenu />
       <SearchPalette />
@@ -90,7 +93,7 @@ function TopBar() {
         <span class="kbd">⌘K</span>
       </button>
       <div class="tb-right">
-        <button class={'pill-btn' + (st.quiz.value ? ' on' : '')} onClick={() => (st.quiz.value ? (st.quiz.value = null) : quizStart('identify'))} title="Quiz yourself on what is visible">
+        <button class={'pill-btn' + (st.quiz.value ? ' on' : '')} onClick={() => (st.quiz.value ? quizStop() : quizStart('identify'))} title="Quiz yourself on what is visible">
           <Icon name="cap" size={17} />Quiz
         </button>
         <button class="icon-btn" title="Help & shortcuts (?)" onClick={() => (st.helpOpen.value = true)}><Icon name="help" size={18} /></button>

@@ -1,0 +1,1259 @@
+{
+  "muscles": [
+    {
+      "of": [
+        "Iliopsoas muscle"
+      ],
+      "origin": "Psoas major: T12-L5 vertebrae and discs; iliacus: iliac fossa",
+      "insertion": "Lesser trochanter of femur",
+      "action": "Chief flexor of hip; flexes trunk when the thigh is fixed",
+      "nerve": [
+        {
+          "name": "Femoral nerve (iliacus)",
+          "roots": "L2, L3",
+          "link": "Femoral nerve"
+        },
+        {
+          "name": "Anterior rami of lumbar nerves (psoas major)",
+          "roots": "L1, L2, L3",
+          "link": "Anterior rami of lumbar nerves"
+        }
+      ],
+      "clinical": "Hip flexion tests L2-L3. Thomas test shows a flexion contracture. Pain on passive hip extension (psoas sign) suggests retrocecal appendicitis or psoas abscess."
+    },
+    {
+      "of": [
+        "Psoas major"
+      ],
+      "origin": "Sides of T12-L5 vertebral bodies and intervening discs; transverse processes of lumbar vertebrae",
+      "insertion": "Lesser trochanter of femur",
+      "action": "Flexes hip with iliacus; flexes lumbar spine laterally; helps flex trunk from supine",
+      "nerve": [
+        {
+          "name": "Anterior rami of lumbar nerves",
+          "roots": "L1, L2, L3",
+          "link": "Anterior rami of lumbar nerves"
+        }
+      ],
+      "clinical": "Lumbar plexus forms within it. Spinal infection can track under its fascia as a psoas abscess and point in the groin."
+    },
+    {
+      "of": [
+        "Iliacus muscle"
+      ],
+      "origin": "Iliac fossa, iliac crest, ala of sacrum and anterior sacro-iliac ligaments",
+      "insertion": "Lesser trochanter of femur, with psoas major tendon",
+      "action": "Flexes hip; stabilizes hip joint",
+      "nerve": [
+        {
+          "name": "Femoral nerve",
+          "roots": "L2, L3",
+          "link": "Femoral nerve"
+        }
+      ],
+      "clinical": "Iliacus hematoma, as in anticoagulated patients, can compress the femoral nerve."
+    },
+    {
+      "of": [
+        "Gluteus maximus muscle"
+      ],
+      "origin": "Ilium behind posterior gluteal line, dorsal sacrum and coccyx, sacrotuberous ligament",
+      "insertion": "Iliotibial tract; gluteal tuberosity of femur",
+      "action": "Extends flexed hip; laterally rotates thigh; steadies hip and knee through iliotibial tract",
+      "nerve": [
+        {
+          "name": "Inferior gluteal nerve",
+          "roots": "L5, S1, S2",
+          "link": "Sacral plexus"
+        }
+      ],
+      "clinical": "Weakness makes rising from a chair and climbing stairs difficult; the trunk lurches backward at heel strike."
+    },
+    {
+      "of": [
+        "Gluteus medius muscle"
+      ],
+      "origin": "Outer ilium between anterior and posterior gluteal lines",
+      "insertion": "Lateral surface of greater trochanter",
+      "action": "Abducts and medially rotates thigh; keeps pelvis level in single-leg stance",
+      "nerve": [
+        {
+          "name": "Superior gluteal nerve",
+          "roots": "L4, L5, S1",
+          "link": "Superior gluteal nerve"
+        }
+      ],
+      "clinical": "Trendelenburg sign: standing on the weak side lets the opposite pelvis drop. Inject in the superolateral buttock to avoid the sciatic nerve."
+    },
+    {
+      "of": [
+        "Gluteus minimus muscle"
+      ],
+      "origin": "Outer ilium between anterior and inferior gluteal lines",
+      "insertion": "Anterior surface of greater trochanter",
+      "action": "Abducts and medially rotates thigh; keeps pelvis level in single-leg stance",
+      "nerve": [
+        {
+          "name": "Superior gluteal nerve",
+          "roots": "L4, L5, S1",
+          "link": "Superior gluteal nerve"
+        }
+      ],
+      "clinical": "Weakness contributes to a positive Trendelenburg sign."
+    },
+    {
+      "of": [
+        "Tensor fasciae latae"
+      ],
+      "origin": "Anterior superior iliac spine and anterior iliac crest",
+      "insertion": "Iliotibial tract, which attaches to lateral condyle of tibia (Gerdy tubercle)",
+      "action": "Flexes, abducts and medially rotates thigh; tenses fascia lata",
+      "nerve": [
+        {
+          "name": "Superior gluteal nerve",
+          "roots": "L4, L5, S1",
+          "link": "Superior gluteal nerve"
+        }
+      ],
+      "clinical": "Tight iliotibial tract causes lateral knee pain in runners; Ober test assesses tightness."
+    },
+    {
+      "of": [
+        "Piriformis muscle"
+      ],
+      "origin": "Anterior surface of S2-S4 sacral segments; sacrotuberous ligament",
+      "insertion": "Superior border of greater trochanter",
+      "action": "Laterally rotates extended thigh; abducts flexed thigh",
+      "nerve": [
+        {
+          "name": "Nerve to piriformis",
+          "roots": "S1, S2",
+          "link": "Nerve to piriformis muscle"
+        }
+      ],
+      "clinical": "Key gluteal landmark: superior gluteal vessels and nerve leave above it; sciatic, inferior gluteal and pudendal nerves leave below it."
+    },
+    {
+      "of": [
+        "Obturator internus"
+      ],
+      "origin": "Pelvic surface of obturator membrane and surrounding bone",
+      "insertion": "Medial surface of greater trochanter, near trochanteric fossa",
+      "action": "Laterally rotates extended thigh; abducts flexed thigh",
+      "nerve": [
+        {
+          "name": "Nerve to obturator internus",
+          "roots": "L5, S1",
+          "link": "Sacral plexus"
+        }
+      ],
+      "clinical": "Turns through the lesser sciatic foramen. Pain on medial rotation of the flexed hip (obturator sign) suggests a pelvic appendix."
+    },
+    {
+      "of": [
+        "Superior gemellus muscle"
+      ],
+      "origin": "Ischial spine",
+      "insertion": "Medial surface of greater trochanter, with obturator internus tendon",
+      "action": "Laterally rotates extended thigh; abducts flexed thigh",
+      "nerve": [
+        {
+          "name": "Nerve to obturator internus",
+          "roots": "L5, S1",
+          "link": "Sacral plexus"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Inferior gemellus muscle"
+      ],
+      "origin": "Ischial tuberosity",
+      "insertion": "Medial surface of greater trochanter, with obturator internus tendon",
+      "action": "Laterally rotates extended thigh; abducts flexed thigh",
+      "nerve": [
+        {
+          "name": "Nerve to quadratus femoris",
+          "roots": "L5, S1",
+          "link": "Nerve to quadratus femoris muscle"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Quadratus femoris muscle"
+      ],
+      "origin": "Lateral border of ischial tuberosity",
+      "insertion": "Quadrate tubercle on intertrochanteric crest",
+      "action": "Laterally rotates thigh",
+      "nerve": [
+        {
+          "name": "Nerve to quadratus femoris",
+          "roots": "L5, S1",
+          "link": "Nerve to quadratus femoris muscle"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Sartorius muscle"
+      ],
+      "origin": "Anterior superior iliac spine",
+      "insertion": "Superior part of medial surface of tibia (pes anserinus)",
+      "action": "Flexes, abducts and laterally rotates thigh; flexes knee",
+      "nerve": [
+        {
+          "name": "Femoral nerve",
+          "roots": "L2, L3",
+          "link": "Femoral nerve"
+        }
+      ],
+      "clinical": "Lateral border of the femoral triangle and roof of the adductor canal."
+    },
+    {
+      "of": [
+        "Rectus femoris muscle"
+      ],
+      "origin": "Anterior inferior iliac spine and ilium above acetabulum",
+      "insertion": "Quadriceps tendon to patella, then patellar ligament to tibial tuberosity",
+      "action": "Extends knee; flexes hip",
+      "nerve": [
+        {
+          "name": "Femoral nerve",
+          "roots": "L2, L3, L4",
+          "link": "Femoral nerve"
+        }
+      ],
+      "clinical": "Only quadriceps head that crosses the hip. Patellar reflex tests L3-L4."
+    },
+    {
+      "of": [
+        "Vastus lateralis muscle"
+      ],
+      "origin": "Greater trochanter and lateral lip of linea aspera",
+      "insertion": "Quadriceps tendon to patella, then patellar ligament to tibial tuberosity",
+      "action": "Extends knee",
+      "nerve": [
+        {
+          "name": "Femoral nerve",
+          "roots": "L2, L3, L4",
+          "link": "Femoral nerve"
+        }
+      ],
+      "clinical": "Preferred intramuscular injection site in infants. Patellar reflex tests L3-L4."
+    },
+    {
+      "of": [
+        "Vastus medialis muscle"
+      ],
+      "origin": "Intertrochanteric line and medial lip of linea aspera",
+      "insertion": "Quadriceps tendon to patella, then patellar ligament to tibial tuberosity",
+      "action": "Extends knee; lower oblique fibers resist lateral displacement of patella",
+      "nerve": [
+        {
+          "name": "Femoral nerve",
+          "roots": "L2, L3, L4",
+          "link": "Femoral nerve"
+        }
+      ],
+      "clinical": "Weakness of the lower fibers may contribute to lateral patellar maltracking."
+    },
+    {
+      "of": [
+        "Vastus intermedius muscle"
+      ],
+      "origin": "Anterior and lateral surfaces of femoral shaft",
+      "insertion": "Quadriceps tendon to patella, then patellar ligament to tibial tuberosity",
+      "action": "Extends knee",
+      "nerve": [
+        {
+          "name": "Femoral nerve",
+          "roots": "L2, L3, L4",
+          "link": "Femoral nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Pectineus muscle"
+      ],
+      "origin": "Superior ramus of pubis (pecten pubis)",
+      "insertion": "Pectineal line of femur, below lesser trochanter",
+      "action": "Adducts and flexes thigh",
+      "nerve": [
+        {
+          "name": "Femoral nerve",
+          "roots": "L2, L3",
+          "link": "Femoral nerve"
+        }
+      ],
+      "clinical": "Forms part of the floor of the femoral triangle. May also receive a branch of the obturator nerve."
+    },
+    {
+      "of": [
+        "Adductor longus"
+      ],
+      "origin": "Body of pubis, below pubic crest",
+      "insertion": "Middle third of linea aspera",
+      "action": "Adducts thigh",
+      "nerve": [
+        {
+          "name": "Obturator nerve",
+          "roots": "L2, L3, L4",
+          "link": "Anterior branch of obturator nerve"
+        }
+      ],
+      "clinical": "Medial border of the femoral triangle and a common site of groin strain."
+    },
+    {
+      "of": [
+        "Adductor brevis"
+      ],
+      "origin": "Body and inferior ramus of pubis",
+      "insertion": "Pectineal line and proximal linea aspera",
+      "action": "Adducts thigh; weakly flexes it",
+      "nerve": [
+        {
+          "name": "Obturator nerve",
+          "roots": "L2, L3, L4",
+          "link": "Anterior branch of obturator nerve"
+        }
+      ],
+      "clinical": "Lies between the anterior and posterior branches of the obturator nerve."
+    },
+    {
+      "of": [
+        "Adductor magnus"
+      ],
+      "origin": "Adductor part: inferior pubic and ischial rami; hamstring part: ischial tuberosity",
+      "insertion": "Adductor part: gluteal tuberosity, linea aspera, medial supracondylar line; hamstring part: adductor tubercle",
+      "action": "Adducts thigh; adductor part flexes and hamstring part extends it",
+      "nerve": [
+        {
+          "name": "Obturator nerve (adductor part)",
+          "roots": "L2, L3, L4",
+          "link": "Posterior branch of obturator nerve"
+        },
+        {
+          "name": "Tibial division of sciatic nerve (hamstring part)",
+          "roots": "L4",
+          "link": "Sciatic nerve"
+        }
+      ],
+      "clinical": "Femoral vessels pass through its distal gap, the adductor hiatus, to become the popliteal vessels."
+    },
+    {
+      "of": [
+        "Adductor minimus"
+      ],
+      "origin": "Inferior ramus of pubis",
+      "insertion": "Medial to gluteal tuberosity and proximal linea aspera",
+      "action": "Adducts thigh",
+      "nerve": [
+        {
+          "name": "Obturator nerve",
+          "roots": "L2, L3, L4",
+          "link": "Posterior branch of obturator nerve"
+        }
+      ],
+      "clinical": "Usually described as the uppermost part of adductor magnus rather than a separate muscle."
+    },
+    {
+      "of": [
+        "Gracilis muscle"
+      ],
+      "origin": "Body and inferior ramus of pubis",
+      "insertion": "Superior part of medial surface of tibia (pes anserinus)",
+      "action": "Adducts thigh; flexes and medially rotates leg",
+      "nerve": [
+        {
+          "name": "Obturator nerve",
+          "roots": "L2, L3",
+          "link": "Anterior branch of obturator nerve"
+        }
+      ],
+      "clinical": "Expendable, so often harvested for tendon grafts or muscle flaps."
+    },
+    {
+      "of": [
+        "Obturator externus"
+      ],
+      "origin": "Outer surface of obturator membrane and surrounding bone",
+      "insertion": "Trochanteric fossa of femur",
+      "action": "Laterally rotates thigh; steadies femoral head in acetabulum",
+      "nerve": [
+        {
+          "name": "Obturator nerve",
+          "roots": "L3, L4",
+          "link": "Posterior branch of obturator nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Semitendinosus muscle"
+      ],
+      "origin": "Ischial tuberosity",
+      "insertion": "Superior part of medial surface of tibia (pes anserinus)",
+      "action": "Extends hip; flexes and medially rotates leg",
+      "nerve": [
+        {
+          "name": "Tibial division of sciatic nerve",
+          "roots": "L5, S1, S2",
+          "link": "Sciatic nerve"
+        }
+      ],
+      "clinical": "Commonly harvested for anterior cruciate ligament reconstruction."
+    },
+    {
+      "of": [
+        "Semimembranosus muscle"
+      ],
+      "origin": "Ischial tuberosity",
+      "insertion": "Posterior part of medial condyle of tibia",
+      "action": "Extends hip; flexes and medially rotates leg",
+      "nerve": [
+        {
+          "name": "Tibial division of sciatic nerve",
+          "roots": "L5, S1, S2",
+          "link": "Sciatic nerve"
+        }
+      ],
+      "clinical": "The bursa between its tendon and the medial head of gastrocnemius can distend as a popliteal (Baker) cyst."
+    },
+    {
+      "of": [
+        "Long head of biceps femoris"
+      ],
+      "origin": "Ischial tuberosity",
+      "insertion": "Lateral side of head of fibula",
+      "action": "Flexes and laterally rotates leg; extends hip",
+      "nerve": [
+        {
+          "name": "Tibial division of sciatic nerve",
+          "roots": "L5, S1, S2",
+          "link": "Sciatic nerve"
+        }
+      ],
+      "clinical": "The hamstring most often strained in sprinting."
+    },
+    {
+      "of": [
+        "Short head of biceps femoris"
+      ],
+      "origin": "Linea aspera and lateral supracondylar line of femur",
+      "insertion": "Lateral side of head of fibula",
+      "action": "Flexes and laterally rotates leg",
+      "nerve": [
+        {
+          "name": "Common fibular division of sciatic nerve",
+          "roots": "L5, S1, S2",
+          "link": "Sciatic nerve"
+        }
+      ],
+      "clinical": "Only thigh muscle supplied by the common fibular division. Denervation on EMG places a foot-drop lesion above the fibular neck."
+    },
+    {
+      "of": [
+        "Tibialis anterior muscle"
+      ],
+      "origin": "Lateral condyle and superior half of lateral surface of tibia; interosseous membrane",
+      "insertion": "Medial cuneiform and base of first metatarsal",
+      "action": "Dorsiflexes ankle; inverts foot; supports medial arch",
+      "nerve": [
+        {
+          "name": "Deep fibular nerve",
+          "roots": "L4, L5",
+          "link": "Deep fibular nerve"
+        }
+      ],
+      "clinical": "Weakness causes foot drop with a high-stepping gait. Dorsiflexion tests L4-L5."
+    },
+    {
+      "of": [
+        "Extensor hallucis longus"
+      ],
+      "origin": "Middle part of anterior surface of fibula; interosseous membrane",
+      "insertion": "Dorsal base of distal phalanx of great toe",
+      "action": "Extends great toe; dorsiflexes ankle",
+      "nerve": [
+        {
+          "name": "Deep fibular nerve",
+          "roots": "L5, S1",
+          "link": "Deep fibular nerve"
+        }
+      ],
+      "clinical": "Great toe extension is the best single motor test of L5. Dorsalis pedis pulse is felt just lateral to its tendon."
+    },
+    {
+      "of": [
+        "Extensor digitorum longus"
+      ],
+      "origin": "Lateral condyle of tibia, superior anterior surface of fibula and interosseous membrane",
+      "insertion": "Middle and distal phalanges of lateral four toes, via extensor expansions",
+      "action": "Extends lateral four toes; dorsiflexes ankle",
+      "nerve": [
+        {
+          "name": "Deep fibular nerve",
+          "roots": "L5, S1",
+          "link": "Deep fibular nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Fibularis tertius muscle"
+      ],
+      "origin": "Inferior third of anterior surface of fibula; interosseous membrane",
+      "insertion": "Dorsum of base of fifth metatarsal",
+      "action": "Dorsiflexes ankle; helps evert foot",
+      "nerve": [
+        {
+          "name": "Deep fibular nerve",
+          "roots": "L5, S1",
+          "link": "Deep fibular nerve"
+        }
+      ],
+      "clinical": "The only fibularis muscle in the anterior compartment; absent in a minority of people."
+    },
+    {
+      "of": [
+        "Fibularis longus muscle"
+      ],
+      "origin": "Head and superior two thirds of lateral surface of fibula",
+      "insertion": "Plantar base of first metatarsal and medial cuneiform",
+      "action": "Everts foot; weakly plantarflexes ankle; supports transverse arch",
+      "nerve": [
+        {
+          "name": "Superficial fibular nerve",
+          "roots": "L5, S1, S2",
+          "link": "Superficial fibular nerve"
+        }
+      ],
+      "clinical": "Its tendon crosses the sole in the groove of the cuboid."
+    },
+    {
+      "of": [
+        "Fibularis brevis muscle"
+      ],
+      "origin": "Inferior two thirds of lateral surface of fibula",
+      "insertion": "Tuberosity on base of fifth metatarsal",
+      "action": "Everts foot; weakly plantarflexes ankle",
+      "nerve": [
+        {
+          "name": "Superficial fibular nerve",
+          "roots": "L5, S1, S2",
+          "link": "Superficial fibular nerve"
+        }
+      ],
+      "clinical": "Inversion injury may avulse the fifth metatarsal tuberosity at the attachment site."
+    },
+    {
+      "of": [
+        "Medial head of gastrocnemius"
+      ],
+      "origin": "Popliteal surface of femur, above medial condyle",
+      "insertion": "Posterior surface of calcaneus, via calcaneal tendon",
+      "action": "Plantarflexes ankle when knee is extended; flexes knee",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "S1, S2",
+          "link": "Tibial nerve"
+        }
+      ],
+      "clinical": "Ankle (Achilles) reflex tests S1-S2. Medial head tears cause sudden calf pain (tennis leg)."
+    },
+    {
+      "of": [
+        "Lateral head of gastrocnemius"
+      ],
+      "origin": "Lateral surface of lateral condyle of femur",
+      "insertion": "Posterior surface of calcaneus, via calcaneal tendon",
+      "action": "Plantarflexes ankle when knee is extended; flexes knee",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "S1, S2",
+          "link": "Tibial nerve"
+        }
+      ],
+      "clinical": "Ankle (Achilles) reflex tests S1-S2. Calcaneal tendon rupture gives a positive Thompson test: no plantarflexion on calf squeeze."
+    },
+    {
+      "of": [
+        "Soleus muscle"
+      ],
+      "origin": "Posterior head and superior fibula; soleal line and medial border of tibia",
+      "insertion": "Posterior surface of calcaneus, via calcaneal tendon",
+      "action": "Plantarflexes ankle regardless of knee position; steadies leg on foot in standing",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "S1, S2",
+          "link": "Tibial nerve"
+        }
+      ],
+      "clinical": "Its contraction pumps venous blood from the leg; its deep veins are a common site of thrombosis."
+    },
+    {
+      "of": [
+        "Plantaris muscle"
+      ],
+      "origin": "Inferior end of lateral supracondylar line of femur",
+      "insertion": "Posterior calcaneus, with or beside calcaneal tendon",
+      "action": "Weakly assists plantarflexion and knee flexion",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "S1, S2",
+          "link": "Tibial nerve"
+        }
+      ],
+      "clinical": "Its long, dispensable tendon is used for grafts; absent in some people."
+    },
+    {
+      "of": [
+        "Popliteus muscle"
+      ],
+      "origin": "Lateral condyle of femur; lateral meniscus",
+      "insertion": "Posterior surface of tibia above soleal line",
+      "action": "Unlocks extended knee by laterally rotating femur on fixed tibia; medially rotates tibia when foot is off the ground; weakly flexes knee",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "L4, L5, S1",
+          "link": "Tibial nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Flexor hallucis longus"
+      ],
+      "origin": "Inferior two thirds of posterior surface of fibula; interosseous membrane",
+      "insertion": "Base of distal phalanx of great toe",
+      "action": "Flexes great toe; weakly plantarflexes ankle; supports medial arch",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "S2, S3",
+          "link": "Tibial nerve"
+        }
+      ],
+      "clinical": "Its tendon grooves the talus and runs under the sustentaculum tali."
+    },
+    {
+      "of": [
+        "Flexor digitorum longus"
+      ],
+      "origin": "Medial part of posterior surface of tibia below soleal line",
+      "insertion": "Bases of distal phalanges of lateral four toes",
+      "action": "Flexes lateral four toes; plantarflexes ankle; supports longitudinal arches",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "S2, S3",
+          "link": "Tibial nerve"
+        }
+      ],
+      "clinical": "Second tendon behind the medial malleolus, between tibialis posterior and the posterior tibial artery."
+    },
+    {
+      "of": [
+        "Tibialis posterior muscle"
+      ],
+      "origin": "Interosseous membrane and adjacent posterior surfaces of tibia and fibula",
+      "insertion": "Navicular tuberosity, cuneiforms, cuboid and bases of second to fourth metatarsals",
+      "action": "Plantarflexes ankle; inverts foot; supports medial arch",
+      "nerve": [
+        {
+          "name": "Tibial nerve",
+          "roots": "L4, L5",
+          "link": "Tibial nerve"
+        }
+      ],
+      "clinical": "Tendon dysfunction causes acquired flatfoot. Inversion is spared in common fibular palsy but weak in L5 radiculopathy."
+    },
+    {
+      "of": [
+        "Extensor digitorum brevis"
+      ],
+      "origin": "Superolateral calcaneus; inferior extensor retinaculum",
+      "insertion": "Long extensor tendons of second to fourth toes",
+      "action": "Helps extend second to fourth toes",
+      "nerve": [
+        {
+          "name": "Deep fibular nerve",
+          "roots": "L5, S1",
+          "link": "Deep fibular nerve"
+        }
+      ],
+      "clinical": "Its belly forms a soft swelling on the lateral dorsum of the foot that can be mistaken for a hematoma."
+    },
+    {
+      "of": [
+        "Extensor hallucis brevis"
+      ],
+      "origin": "Superolateral calcaneus; inferior extensor retinaculum",
+      "insertion": "Dorsal base of proximal phalanx of great toe",
+      "action": "Extends great toe at metatarsophalangeal joint",
+      "nerve": [
+        {
+          "name": "Deep fibular nerve",
+          "roots": "L5, S1",
+          "link": "Deep fibular nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Abductor hallucis"
+      ],
+      "origin": "Medial tubercle of calcaneal tuberosity, flexor retinaculum and plantar aponeurosis",
+      "insertion": "Medial side of base of proximal phalanx of great toe",
+      "action": "Abducts and flexes great toe",
+      "nerve": [
+        {
+          "name": "Medial plantar nerve",
+          "roots": "S2, S3",
+          "link": "Medial plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Flexor digitorum brevis"
+      ],
+      "origin": "Medial tubercle of calcaneal tuberosity; plantar aponeurosis",
+      "insertion": "Both sides of middle phalanges of lateral four toes",
+      "action": "Flexes lateral four toes at proximal interphalangeal joints",
+      "nerve": [
+        {
+          "name": "Medial plantar nerve",
+          "roots": "S2, S3",
+          "link": "Medial plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Abductor digiti minimi of foot"
+      ],
+      "origin": "Medial and lateral tubercles of calcaneal tuberosity; plantar aponeurosis",
+      "insertion": "Lateral side of base of proximal phalanx of fifth toe",
+      "action": "Abducts and flexes fifth toe",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Quadratus plantae muscle"
+      ],
+      "origin": "Medial surface and lateral plantar margin of calcaneus",
+      "insertion": "Posterolateral margin of flexor digitorum longus tendon",
+      "action": "Assists flexor digitorum longus and straightens its oblique line of pull",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Lumbrical muscles of foot"
+      ],
+      "origin": "Tendons of flexor digitorum longus",
+      "insertion": "Medial side of extensor expansions of lateral four toes",
+      "action": "Flex metatarsophalangeal joints and extend interphalangeal joints of lateral four toes",
+      "nerve": [
+        {
+          "name": "Medial plantar nerve (first lumbrical)",
+          "roots": "S2, S3",
+          "link": "Medial plantar nerve"
+        },
+        {
+          "name": "Lateral plantar nerve (second to fourth lumbricals)",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Flexor hallucis brevis",
+        "Medial head of flexor hallucis brevis",
+        "Lateral head of flexor hallucis brevis"
+      ],
+      "origin": "Plantar surfaces of cuboid and lateral cuneiform; tibialis posterior tendon",
+      "insertion": "Medial head: medial base of proximal phalanx of great toe; lateral head: lateral base",
+      "action": "Flexes great toe at metatarsophalangeal joint",
+      "nerve": [
+        {
+          "name": "Medial plantar nerve",
+          "roots": "S2, S3",
+          "link": "Medial plantar nerve"
+        }
+      ],
+      "clinical": "The two sesamoid bones of the great toe lie in its tendons, one per head."
+    },
+    {
+      "of": [
+        "Adductor hallucis"
+      ],
+      "origin": "Oblique head: bases of second to fourth metatarsals; transverse head: plantar ligaments of third to fifth metatarsophalangeal joints",
+      "insertion": "Lateral side of base of proximal phalanx of great toe",
+      "action": "Adducts great toe; supports transverse arch",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ],
+      "clinical": "Its lateral pull on the great toe contributes to hallux valgus."
+    },
+    {
+      "of": [
+        "Oblique head of adductor hallucis"
+      ],
+      "origin": "Bases of second to fourth metatarsals; fibularis longus tendon sheath",
+      "insertion": "Lateral side of base of proximal phalanx of great toe",
+      "action": "Adducts great toe; assists its flexion",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Transverse head of adductor hallucis"
+      ],
+      "origin": "Plantar ligaments of third to fifth metatarsophalangeal joints",
+      "insertion": "Lateral side of base of proximal phalanx of great toe",
+      "action": "Adducts great toe; supports transverse arch",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Flexor digiti minimi of foot"
+      ],
+      "origin": "Base of fifth metatarsal; fibularis longus tendon sheath",
+      "insertion": "Base of proximal phalanx of fifth toe",
+      "action": "Flexes fifth toe at metatarsophalangeal joint",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ]
+    },
+    {
+      "of": [
+        "Opponens digiti minimi muscle of foot"
+      ],
+      "origin": "Base of fifth metatarsal; fibularis longus tendon sheath",
+      "insertion": "Lateral border of fifth metatarsal",
+      "action": "Draws fifth metatarsal medially and plantarward",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ],
+      "clinical": "Inconstant; usually regarded as the deep part of flexor digiti minimi brevis."
+    },
+    {
+      "of": [
+        "Plantar interossei muscles"
+      ],
+      "origin": "Medial sides of third to fifth metatarsals",
+      "insertion": "Medial sides of bases of proximal phalanges of third to fifth toes",
+      "action": "Adduct third to fifth toes toward second toe; flex metatarsophalangeal joints",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ],
+      "clinical": "PAD: plantar interossei adduct. The foot's reference axis is the second toe, not the third digit as in the hand."
+    },
+    {
+      "of": [
+        "Dorsal interossei muscles of foot"
+      ],
+      "origin": "Adjacent sides of first to fifth metatarsals",
+      "insertion": "First: medial side of second proximal phalanx; second to fourth: lateral sides of second to fourth proximal phalanges",
+      "action": "Abduct second to fourth toes from axis of second toe; flex metatarsophalangeal joints",
+      "nerve": [
+        {
+          "name": "Lateral plantar nerve",
+          "roots": "S2, S3",
+          "link": "Lateral plantar nerve"
+        }
+      ],
+      "clinical": "DAB: dorsal interossei abduct."
+    }
+  ],
+  "nerves": [
+    {
+      "of": [
+        "Lumbosacral plexus"
+      ],
+      "roots": "L1-S4",
+      "motor": "Lower limb, pelvic floor and perineum",
+      "sensory": "Lower limb, groin and perineum",
+      "injury": "Diffuse lesions, as from pelvic tumor, hematoma or diabetic amyotrophy, cause deficits spanning several nerves and roots."
+    },
+    {
+      "of": [
+        "Lumbar plexus"
+      ],
+      "branchOf": "Lumbosacral plexus",
+      "roots": "L1-L4",
+      "motor": "Iliopsoas, anterior and medial thigh; lower abdominal wall",
+      "sensory": "Groin, anterior, medial and lateral thigh, medial leg",
+      "injury": "Compressed by psoas hematoma or abscess: weak hip flexion, knee extension and thigh adduction with a reduced patellar reflex."
+    },
+    {
+      "of": [
+        "Sacral plexus"
+      ],
+      "branchOf": "Lumbosacral plexus",
+      "roots": "L4-S4",
+      "motor": "Gluteal region, posterior thigh, all of leg and foot; pelvic floor and perineum",
+      "sensory": "Buttock, posterior thigh, most of leg and foot, perineum",
+      "injury": "Damaged by pelvic tumor, sacral fracture or fetal head compression: weak hip extension and abduction, knee flexion and all foot movements."
+    },
+    {
+      "of": [
+        "Iliohypogastric nerve"
+      ],
+      "branchOf": "Lumbar plexus",
+      "roots": "L1",
+      "motor": "Internal oblique, transversus abdominis",
+      "sensory": "Superolateral buttock and skin above pubis",
+      "injury": "Appendectomy or low transverse incisions may injure it: suprapubic numbness and a weakened lower abdominal wall, which may predispose to inguinal hernia."
+    },
+    {
+      "of": [
+        "Ilio-inguinal nerve"
+      ],
+      "branchOf": "Lumbar plexus",
+      "roots": "L1",
+      "motor": "Internal oblique, transversus abdominis",
+      "sensory": "Upper medial thigh; root of penis and anterior scrotum, or mons pubis and labia majora",
+      "injury": "At risk in open inguinal hernia repair, where it lies in the inguinal canal: groin and anterior scrotal or labial numbness or pain."
+    },
+    {
+      "of": [
+        "Genitofemoral nerve"
+      ],
+      "branchOf": "Lumbar plexus",
+      "roots": "L1, L2",
+      "motor": "Cremaster",
+      "sensory": "Skin over femoral triangle; anterior scrotum or labia majora",
+      "injury": "Injured in hernia repair or retroperitoneal surgery: groin pain and loss of the cremasteric reflex. Runs on the anterior surface of psoas major."
+    },
+    {
+      "of": [
+        "Genital branch of genitofemoral nerve"
+      ],
+      "branchOf": "Genitofemoral nerve",
+      "roots": "L1, L2",
+      "motor": "Cremaster",
+      "sensory": "Anterior scrotum, or mons pubis and labia majora",
+      "injury": "Efferent limb of the cremasteric reflex; at risk in the inguinal canal during hernia repair."
+    },
+    {
+      "of": [
+        "Femoral branch of genitofemoral nerve"
+      ],
+      "branchOf": "Genitofemoral nerve",
+      "roots": "L1, L2",
+      "sensory": "Skin over femoral triangle",
+      "injury": "Contributes to the afferent limb of the cremasteric reflex, along with the ilio-inguinal nerve."
+    },
+    {
+      "of": [
+        "Lateral femoral cutaneous nerve"
+      ],
+      "branchOf": "Lumbar plexus",
+      "roots": "L2, L3",
+      "sensory": "Anterolateral and lateral thigh",
+      "injury": "Meralgia paresthetica: compression under the inguinal ligament near the ASIS from obesity, pregnancy or tight belts. Burning lateral thigh pain without weakness."
+    },
+    {
+      "of": [
+        "Femoral nerve"
+      ],
+      "branchOf": "Lumbar plexus",
+      "roots": "L2, L3, L4",
+      "motor": "Iliacus, pectineus, sartorius, quadriceps femoris",
+      "sensory": "Anterior and medial thigh; medial leg and foot via saphenous nerve",
+      "injury": "Pelvic fracture, iliopsoas hematoma or hip surgery: weak knee extension and hip flexion, absent patellar reflex, numb anterior thigh and medial leg."
+    },
+    {
+      "of": [
+        "Anterior cutaneous branches of femoral nerve"
+      ],
+      "branchOf": "Femoral nerve",
+      "roots": "L2, L3",
+      "sensory": "Anterior and medial thigh"
+    },
+    {
+      "of": [
+        "Saphenous nerve"
+      ],
+      "branchOf": "Femoral nerve",
+      "roots": "L3, L4",
+      "sensory": "Medial leg and medial foot as far as ball of great toe",
+      "injury": "Injured in great saphenous vein stripping or harvest and in medial knee surgery: medial leg numbness or pain without weakness."
+    },
+    {
+      "of": [
+        "Infrapatellar branch of saphenous nerve"
+      ],
+      "branchOf": "Saphenous nerve",
+      "roots": "L3, L4",
+      "sensory": "Skin over anteromedial knee, below patella",
+      "injury": "Often cut in anterior or medial knee incisions, leaving numbness below the patella."
+    },
+    {
+      "of": [
+        "Medial crural cutaneous branches of saphenous nerve"
+      ],
+      "branchOf": "Saphenous nerve",
+      "roots": "L3, L4",
+      "sensory": "Medial leg"
+    },
+    {
+      "of": [
+        "Obturator nerve"
+      ],
+      "branchOf": "Lumbar plexus",
+      "roots": "L2, L3, L4",
+      "motor": "Adductors longus, brevis and magnus (adductor part), gracilis, obturator externus",
+      "sensory": "Medial thigh",
+      "injury": "Pelvic lymph node surgery, pelvic fracture or obturator hernia: weak thigh adduction and medial thigh numbness or pain. Obturator hernia pain down the medial thigh is the Howship-Romberg sign."
+    },
+    {
+      "of": [
+        "Anterior branch of obturator nerve"
+      ],
+      "branchOf": "Obturator nerve",
+      "roots": "L2, L3, L4",
+      "motor": "Adductor longus, adductor brevis, gracilis",
+      "sensory": "Medial thigh"
+    },
+    {
+      "of": [
+        "Posterior branch of obturator nerve"
+      ],
+      "branchOf": "Obturator nerve",
+      "roots": "L2, L3, L4",
+      "motor": "Obturator externus, adductor magnus (adductor part)",
+      "sensory": "Knee joint"
+    },
+    {
+      "of": [
+        "Superior gluteal nerve"
+      ],
+      "branchOf": "Sacral plexus",
+      "roots": "L4, L5, S1",
+      "motor": "Gluteus medius, gluteus minimus, tensor fasciae latae",
+      "injury": "Misplaced superomedial buttock injection or hip surgery: Trendelenburg sign, with the pelvis dropping on the side opposite the lesion. Patients lean toward the lesion to compensate."
+    },
+    {
+      "of": [
+        "Nerve to piriformis muscle"
+      ],
+      "branchOf": "Sacral plexus",
+      "roots": "S1, S2",
+      "motor": "Piriformis"
+    },
+    {
+      "of": [
+        "Nerve to quadratus femoris muscle"
+      ],
+      "branchOf": "Sacral plexus",
+      "roots": "L4, L5, S1",
+      "motor": "Quadratus femoris, inferior gemellus",
+      "sensory": "Hip joint"
+    },
+    {
+      "of": [
+        "Posterior femoral cutaneous nerve"
+      ],
+      "branchOf": "Sacral plexus",
+      "roots": "S1, S2, S3",
+      "sensory": "Inferior buttock, posterior thigh, popliteal fossa and lateral perineum"
+    },
+    {
+      "of": [
+        "Pudendal nerve"
+      ],
+      "branchOf": "Sacral plexus",
+      "roots": "S2, S3, S4",
+      "motor": "Perineal muscles, external anal sphincter, external urethral sphincter; contributes to levator ani",
+      "sensory": "Perineum, most of external genitalia, distal anal canal",
+      "injury": "Stretched in childbirth: fecal or urinary incontinence and perineal sensory loss. Compressed by prolonged cycling: perineal and genital numbness. Nerve block is placed at the ischial spine."
+    },
+    {
+      "of": [
+        "Sciatic nerve"
+      ],
+      "branchOf": "Sacral plexus",
+      "roots": "L4-S3",
+      "motor": "Hamstrings and hamstring part of adductor magnus; all leg and foot muscles via tibial and common fibular nerves",
+      "sensory": "Leg and foot except medial side, which is saphenous",
+      "injury": "Posterior hip dislocation or misplaced buttock injection: weak knee flexion, loss of ankle and foot movement, absent ankle reflex. The common fibular division is usually worse affected."
+    },
+    {
+      "of": [
+        "Tibial nerve"
+      ],
+      "branchOf": "Sciatic nerve",
+      "roots": "L4-S3",
+      "motor": "Posterior compartment of leg; most intrinsic foot muscles via plantar nerves",
+      "sensory": "Sole and heel; posterolateral leg via sural nerve",
+      "injury": "Popliteal injury: loss of plantarflexion and toe flexion, weak inversion, numb sole. Tarsal tunnel compression behind the medial malleolus: burning sole pain with plantarflexion spared."
+    },
+    {
+      "of": [
+        "Common fibular nerve"
+      ],
+      "branchOf": "Sciatic nerve",
+      "roots": "L4-S2",
+      "motor": "Anterior and lateral compartments of leg via deep and superficial branches",
+      "sensory": "Upper lateral leg; lower anterolateral leg and dorsum of foot via its branches",
+      "injury": "Compression or fracture at the fibular neck: foot drop, weak eversion, high-stepping gait and numb dorsum of foot. Inversion is spared, unlike in L5 radiculopathy."
+    },
+    {
+      "of": [
+        "Sural communicating branch of common fibular nerve"
+      ],
+      "branchOf": "Common fibular nerve",
+      "roots": "S1, S2",
+      "sensory": "Joins medial sural cutaneous nerve to form sural nerve"
+    },
+    {
+      "of": [
+        "Deep fibular nerve"
+      ],
+      "branchOf": "Common fibular nerve",
+      "roots": "L4, L5, S1",
+      "motor": "Tibialis anterior, long extensors of toes, fibularis tertius, extensors digitorum and hallucis brevis",
+      "sensory": "First web space of foot",
+      "injury": "Anterior compartment syndrome: foot drop, weak toe extension and numb first web space, with eversion preserved."
+    },
+    {
+      "of": [
+        "Muscular branches of deep fibular nerve"
+      ],
+      "branchOf": "Deep fibular nerve",
+      "roots": "L4, L5, S1",
+      "motor": "Tibialis anterior, extensor digitorum longus, extensor hallucis longus, fibularis tertius"
+    },
+    {
+      "of": [
+        "Dorsal digital branches of deep fibular nerve"
+      ],
+      "branchOf": "Deep fibular nerve",
+      "roots": "L5",
+      "sensory": "Adjacent sides of great and second toes",
+      "injury": "First web space numbness is the sensory sign of a deep fibular lesion and an early clue to anterior compartment syndrome."
+    },
+    {
+      "of": [
+        "Superficial fibular nerve"
+      ],
+      "branchOf": "Common fibular nerve",
+      "roots": "L5, S1, S2",
+      "motor": "Fibularis longus, fibularis brevis",
+      "sensory": "Lower anterolateral leg and dorsum of foot, except first web space",
+      "injury": "Lateral compartment syndrome: weak eversion and numb dorsum of foot, with dorsiflexion preserved. Entrapment where it pierces the deep fascia of the distal leg affects sensation only."
+    },
+    {
+      "of": [
+        "Medial dorsal cutaneous nerve of foot"
+      ],
+      "branchOf": "Superficial fibular nerve",
+      "roots": "L5, S1",
+      "sensory": "Medial dorsum of foot; medial side of great toe and adjacent sides of second and third toes"
+    },
+    {
+      "of": [
+        "Intermediate dorsal cutaneous nerve of foot"
+      ],
+      "branchOf": "Superficial fibular nerve",
+      "roots": "L5, S1",
+      "sensory": "Lateral dorsum of foot; adjacent sides of third to fifth toes",
+      "injury": "At risk at anterolateral ankle arthroscopy portals and in inversion sprains."
+    },
+    {
+      "of": [
+        "Dorsal digital branches of superficial fibular nerve"
+      ],
+      "branchOf": "Superficial fibular nerve",
+      "roots": "L5, S1",
+      "sensory": "Dorsum of toes, except first web space and lateral side of fifth toe"
+    },
+    {
+      "of": [
+        "Medial sural cutaneous nerve"
+      ],
+      "branchOf": "Tibial nerve",
+      "roots": "S1, S2",
+      "sensory": "Posterior leg; joins sural communicating branch to form sural nerve"
+    },
+    {
+      "of": [
+        "Sural nerve"
+      ],
+      "branchOf": "Tibial nerve",
+      "roots": "S1, S2",
+      "sensory": "Lower posterolateral leg, lateral ankle and lateral border of foot",
+      "injury": "Runs beside the small saphenous vein, so at risk in its surgery. Common choice for nerve graft and biopsy because loss leaves only lateral foot numbness."
+    },
+    {
+      "of": [
+        "Medial plantar nerve"
+      ],
+      "branchOf": "Tibial nerve",
+      "roots": "S2, S3",
+      "motor": "Abductor hallucis, flexor digitorum brevis, flexor hallucis brevis, first lumbrical",
+      "sensory": "Medial sole and plantar surface of medial three and a half toes",
+      "injury": "Compressed in the tarsal tunnel or medial arch (jogger's foot): burning medial sole pain. Counterpart of the median nerve in the hand."
+    },
+    {
+      "of": [
+        "Lateral plantar nerve"
+      ],
+      "branchOf": "Tibial nerve",
+      "roots": "S2, S3",
+      "motor": "Interossei, adductor hallucis, quadratus plantae, lateral three lumbricals, muscles of fifth toe",
+      "sensory": "Lateral sole and plantar surface of lateral one and a half toes",
+      "injury": "Compressed in the tarsal tunnel: lateral sole numbness and intrinsic foot weakness. Counterpart of the ulnar nerve in the hand."
+    }
+  ]
+}

@@ -42,7 +42,7 @@ final class BundleSchemeHandler: NSObject, WKURLSchemeHandler {
     }
 }
 
-final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
+final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKNavigationDelegate {
     var window: NSWindow!
     var web: WKWebView!
 
@@ -74,6 +74,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
         window.appearance = NSAppearance(named: .darkAqua)
         window.minSize = NSSize(width: 1000, height: 660)
         window.contentView = web
+        window.delegate = self
         window.setFrameAutosaveName("AnatomyLabMain")
         if !window.setFrameUsingName("AnatomyLabMain") { window.center() }
         window.makeKeyAndOrderFront(nil)
@@ -91,6 +92,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate {
             return
         }
         decisionHandler(.allow)
+    }
+
+    // the page keeps clear of the window buttons, which are not there in full screen
+    func windowWillEnterFullScreen(_ note: Notification) { setFullScreen(true) }
+    func windowWillExitFullScreen(_ note: Notification) { setFullScreen(false) }
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) { setFullScreen(window.styleMask.contains(.fullScreen)) }
+    private func setFullScreen(_ on: Bool) {
+        web.evaluateJavaScript("document.documentElement.classList.toggle('fullscreen', \(on))")
     }
 
     func applicationShouldTerminateAfterLastWindowClosed(_ app: NSApplication) -> Bool { true }
