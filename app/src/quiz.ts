@@ -54,15 +54,19 @@ function fromChosenView<T>(fn: () => T): T {
 
 interface Candidate { subject: string; answer: string; id: string; landmark?: string; weight: number; layer: string; system: string; small?: boolean }
 
-export function quizStart(mode: QuizMode, fewest = 4) {
+/** A new quiz, or a new mode, wants a few things to choose from. A running one goes on while anything else is left to ask. */
+export function quizStart(mode: QuizMode) {
   const a = st.atlas.value;
   if (!a) return;
   if (!st.quiz.value) chosen = null;
   const prev = st.quiz.value;
   const cands = fromChosenView(() => (mode === 'landmark' ? landmarkCandidates(a) : structureCandidates(a, mode === 'nerve')));
-  if (cands.length < fewest) {
+  const continuing = prev?.mode === mode;
+  // asking again what was just answered would test nothing, and would clear it from the missed items
+  const askable = continuing && prev.answered ? cands.filter((c) => c.subject !== prev.subject) : cands;
+  if (askable.length < (continuing ? 1 : 4)) {
     st.notify(
-      mode === 'landmark' ? 'Landmark questions need bones or organs in view' : mode === 'nerve' ? 'Nerve questions need muscles in view' : 'Show more of the body (zoom out or add layers) to start a quiz',
+      continuing ? 'Nothing else to ask in this view. Show more of the body to go on' : mode === 'landmark' ? 'Landmark questions need bones or organs in view' : mode === 'nerve' ? 'Nerve questions need muscles in view' : 'Show more of the body (zoom out or add layers) to start a quiz',
       mode === 'landmark' ? { label: 'Show bones', run: () => showThen('bones', mode) } : mode === 'nerve' ? { label: 'Show muscles', run: () => showThen('superficial', mode) } : undefined,
     );
     return;
@@ -75,11 +79,11 @@ export function quizStart(mode: QuizMode, fewest = 4) {
     for (const c of cands) muscles.set(c.answer, (muscles.get(c.answer) ?? 0) + 1);
     for (const c of cands) c.weight /= muscles.get(c.answer)!;
   }
-  const others = cands.filter((c) => c.answer !== prev?.name);
-  const fresh = (others.length ? others : cands).filter((c) => !recent.includes(c.subject));
+  const others = askable.filter((c) => c.answer !== prev?.name);
+  const fresh = (others.length ? others : askable).filter((c) => !recent.includes(c.subject));
   // bring back a missed item about every other question, but never straight away
   const due = fresh.filter((c) => missed[keyOf(mode, c.subject)]);
-  const pool = due.length && Math.random() < 0.5 ? due : fresh.length ? fresh : others.length ? others : cands;
+  const pool = due.length && Math.random() < 0.5 ? due : fresh.length ? fresh : others.length ? others : askable;
   const target = weighted(pool);
   recent.push(target.subject);
   if (recent.length > Math.min(12, cands.length - 3)) recent.splice(0, recent.length - Math.min(12, cands.length - 3));
@@ -137,7 +141,7 @@ export function quizRecheck() {
   if (!q || q.answered || canBeSeen(q)) { stuck = null; return; }
   if (stuck === q.target) return; // already said there is nothing else to ask
   stuck = q.target;
-  quizStart(q.mode, 1); // anything in view beats a question about something that is not
+  quizStart(q.mode);
 }
 let settling = 0;
 /** For sliders: wait for the drag and the camera to settle, so passing over a structure does not use up questions. */
