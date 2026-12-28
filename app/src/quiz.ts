@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import * as st from './store';
-import type { QuizMiss, QuizMode } from './store';
+import type { QuizMiss, QuizMode, QuizState } from './store';
 import { frameIds, insets, regionOf, viewer } from './controller';
 import type { Atlas, Structure } from './data/atlas';
 import type { NerveRef } from './data/study';
@@ -54,13 +54,13 @@ function fromChosenView<T>(fn: () => T): T {
 
 interface Candidate { subject: string; answer: string; id: string; landmark?: string; weight: number; layer: string; system: string; small?: boolean }
 
-export function quizStart(mode: QuizMode) {
+export function quizStart(mode: QuizMode, fewest = 4) {
   const a = st.atlas.value;
   if (!a) return;
   if (!st.quiz.value) chosen = null;
   const prev = st.quiz.value;
   const cands = fromChosenView(() => (mode === 'landmark' ? landmarkCandidates(a) : structureCandidates(a, mode === 'nerve')));
-  if (cands.length < 4) {
+  if (cands.length < fewest) {
     st.notify(
       mode === 'landmark' ? 'Landmark questions need bones or organs in view' : mode === 'nerve' ? 'Nerve questions need muscles in view' : 'Show more of the body (zoom out or add layers) to start a quiz',
       mode === 'landmark' ? { label: 'Show bones', run: () => showThen('bones', mode) } : mode === 'nerve' ? { label: 'Show muscles', run: () => showThen('superficial', mode) } : undefined,
@@ -126,13 +126,28 @@ export function quizAnswer(picked: string) {
 }
 
 let stuck: string | null = null;
-/** Changing depth, region or side can hide what is being asked about: ask something else, unscored. */
+function canBeSeen(q: QuizState): boolean {
+  if (viewer.entries.get(q.target)?.state !== 'normal') return false;
+  if (!q.landmark) return !viewer.isWhollyCutAway(q.target);
+  return !viewer.isCutAway(viewer.placed(new THREE.Vector3(...st.atlas.value!.landmarkById.get(q.landmark)!.p), q.target));
+}
+/** Changing depth, region, side or cross-section can hide what is being asked about: ask something else, unscored. */
 export function quizRecheck() {
   const q = st.quiz.value;
-  if (!q || q.answered || viewer.entries.get(q.target)?.state === 'normal') { stuck = null; return; }
+  if (!q || q.answered || canBeSeen(q)) { stuck = null; return; }
   if (stuck === q.target) return; // already said there is nothing else to ask
   stuck = q.target;
-  quizStart(q.mode);
+  quizStart(q.mode, 1); // anything in view beats a question about something that is not
+}
+let settling = 0;
+/** For sliders: wait for the drag and the camera to settle, so passing over a structure does not use up questions. */
+export function quizRecheckSoon() {
+  clearTimeout(settling);
+  settling = window.setTimeout(() => {
+    if (!viewer.hasArrived) return quizRecheckSoon();
+    stuck = null; // a new cut may have uncovered something to ask
+    quizRecheck();
+  }, 300);
 }
 
 export function quizStop() {

@@ -604,6 +604,15 @@ export class Viewer {
     this.invalidate();
   }
 
+  isCutAway(p: THREE.Vector3): boolean { return this.sectionActive && this.clipPlane.distanceToPoint(p) < 0; }
+  /** Has the section removed all of this structure? */
+  isWhollyCutAway(id: string): boolean {
+    const box = this.boxOf([id]);
+    if (!box) return false;
+    const n = this.clipPlane.normal; // the corner furthest into the kept side
+    return this.isCutAway(new THREE.Vector3(n.x > 0 ? box.max.x : box.min.x, n.y > 0 ? box.max.y : box.min.y, n.z > 0 ? box.max.z : box.min.z));
+  }
+
   /** Look at the cut surface: obliquely, or square-on as an imaging slice is displayed. */
   viewCut(squareOn = false) {
     if (!this.sectionActive) return;
@@ -671,6 +680,11 @@ export class Viewer {
     }
   }
   get isMoving() { return this.moving; }
+  /** Has the camera reached where it was sent? isMoving only covers moves made by hand. */
+  get hasArrived() {
+    const c = this.controls, a = new THREE.Vector3(), b = new THREE.Vector3();
+    return c.getPosition(a, false).distanceTo(c.getPosition(b, true)) < 0.01 && c.getTarget(a, false).distanceTo(c.getTarget(b, true)) < 0.01;
+  }
 
   invalidate() { this.needsRender = true; }
 
