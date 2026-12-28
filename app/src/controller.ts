@@ -5,7 +5,7 @@ import { LabelLayer, type LabelItem } from './engine/labels';
 import { isLandmark, isStructure, type Atlas, type Structure } from './data/atlas';
 import { REGION_FILTERS } from './data/layers';
 import * as st from './store';
-import { forgetView, quizAnswer, quizKey, quizRecheck, quizStop } from './quiz';
+import { forgetView, quizAnswer, quizKey, quizRecheck, quizRecheckSoon, quizStop } from './quiz';
 
 export const contextMenu = signal<{ x: number; y: number; id: string } | null>(null);
 export let viewer: Viewer;
@@ -112,11 +112,13 @@ function bindEffects() {
     const key = `${s.axis}:${s.flip}`;
     if (key !== lastCut && s.axis !== 'none') viewer.viewCut();
     lastCut = key;
+    quizRecheckSoon();
     labels?.refresh();
   });
   effect(() => {
     const f = st.explode.value;
     viewer.setExplode(f, st.selection.peek().length > 1 ? st.selection.peek() : null);
+    quizRecheckSoon();
     labels?.refresh();
   });
 
