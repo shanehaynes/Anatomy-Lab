@@ -2,6 +2,8 @@
 
 An interactive 3D human anatomy atlas for macOS: 3,874 labelled structures, layer-by-layer dissection, cross-sections, muscle origins and insertions, and a quiz. Built for medical and PA students: every muscle shows its origin, insertion, action, nerve and roots, and every major nerve shows what it supplies and what is lost when it is injured.
 
+**Want to change something without coding?** See [JORDAN.md](JORDAN.md).
+
 ## Run
 
 ```bash
